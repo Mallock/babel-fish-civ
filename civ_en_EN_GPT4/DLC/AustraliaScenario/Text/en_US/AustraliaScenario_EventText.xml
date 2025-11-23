@@ -1,0 +1,774 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- edited with XMLSPY v2004 rel. 2 U (http://www.xmlspy.com) by Ed Beach (Firaxis Games) -->
+<GameData>
+  <EnglishText>
+    <!-- Political Event Titles-->
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_POLITICAL_TITLE_1">
+      <Text>TUTKIMUSMATKAILIJA VALMIINA</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_POLITICAL_TITLE_2">
+      <Text>SIIRTOKAUPUNKIALUS SAAPUU</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_POLITICAL_TITLE_3">
+      <Text>KANSAN SYNTY</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_POLITICAL_TITLE_4">
+      <Text>ENSIMMÄINEN MAAILMANSOTA</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_POLITICAL_TITLE_5">
+      <Text>TOINEN MAAILMANSOTA</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_POLITICAL_TITLE_6">
+      <Text>LISÄÄ SIIRTOLAISIA</Text>
+    </Row>
+    <!-- Political Event Descriptions-->
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_POLITICAL_DESCRIPTION_1">
+      <Text>Seikkailunhaluinen tutkimusmatkailija on lähtenyt Brittiläisestä Uuden Etelä-Walesin siirtokunnasta paljastamaan Australian mantereen mysteerejä</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_POLITICAL_DESCRIPTION_2">
+      <Text>Olemme värvänneet laivan täynnä rohkeita sieluja aloittamaan uuden siirtokunnan. Meillä on suuret odotukset tälle joukolle: kaikki heistä eivät ole vankeja.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_POLITICAL_DESCRIPTION_3">
+      <Text>Nyt kun monet sukupolvet ovat eläneet ja kuolleet alkuperäisinä australialaisina, kansamme haluaa yhdistää erilliset osavaltiot yhtenäiseksi valtioksi. On aika Australia liittyä federaatioon, muodostaen uuden, Britannian riippumattoman kansakunnan</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_POLITICAL_DESCRIPTION_4">
+      <Text>Suuri sota koettelee Euroopan mannerta, ja emämaamme Britannia on joutunut sen pyörteisiin. Lähetämme joukkoja antamaan tukemme</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_POLITICAL_DESCRIPTION_5">
+      <Text>Toinen maailmansota on puhjennut ja tällä kertaa jopa kotimaamme Australia on vaarassa. Kuten pääministerimme John Curtin on muistuttanut meitä: "Vapauden liekki, jonka ensimmäiset uudisasukkaat sytyttivät tähän maahan ja jota seuraavat sukupolvet ovat pitäneet yllä, ei ole sammumaton minkään vihollisen toimesta."</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_POLITICAL_DESCRIPTION_6">
+      <Text>Sivistyksellinen edistymisesi on huomattu takaisin Englannissa. Lisää siirtolaisia on juuri saapunut toivoen tekevänsä siirtokunnastasi heidän uuden kotinsa.</Text>
+    </Row>
+    <!-- Political Event Gameplay Effects-->
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_POLITICAL_EFFECT_1">
+      <Text>Käytä tätä tiedustelijaa seuraavan neljän vuoron ajan löytääksesi parhaan paikan uudelle asutukselle.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_POLITICAL_EFFECT_2">
+      <Text>Ilmainen uudisasukas ilmestyy seuraavan vuoron alussa rannikkoruutuun, joka on lähinnä tutkimusmatkailijaasi.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_POLITICAL_EFFECT_3">
+      <Text>Kun olet suorittanut Liittovaltion siviilin, voit päivittää vahvimpaan hallitusjärjestelmään, valtionhallintoon.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_POLITICAL_EFFECT_4">
+      <Text>Voit nyt aloittaa AIF-projektin missä tahansa kaupungissasi. Jokainen tällainen panostus sotaponnisteluihimme parantaa valtiosi asemaa kansakunnassamme, ansaiten sinulle +10 [ICON_Gold] kultaa per vuoro.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_POLITICAL_EFFECT_5">
+      <Text>AIF-projektin valmistuminen on entistä tärkeämpää juuri nyt ja palkitsee sinut +20 [ICON_Gold] kultaa per vuoro.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_POLITICAL_EFFECT_6">
+      <Text>Ilmainen asukas on ilmestynyt pääkaupunkiisi. Tästä eteenpäin uudet kaupungit on rakennettava 10 ruudun sisällä yhdestä olemassa olevista kaupungeistasi.</Text>
+    </Row>
+    <!-- Danger Event Gameplay Effects-->
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_DANGER_EFFECT_1">
+      <Text>Sinun {1_UnitName} on kärsinyt {2_Damage} vahinkoa.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_DANGER_EFFECT_2">
+      <Text>Sinun {1_UnitName} on kuollut.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_DANGER_EFFECT_3">
+      <Text>Yksikkösi {1_UnitName} on menettänyt pysyvästi 1 [ICON_Movement] liikettä.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_DANGER_EFFECT_4">
+      <Text>Menetät {1_Amount} [ICON_Gold] kultaa.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_DANGER_EFFECT_5">
+      <Text>Sinun {1_UnitName} on palannut lähimpään kaupunkiin {2_CityName}.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_DANGER_EFFECT_6">
+      <Text>Lähistölläsi oleva {1_Improvement} on ryöstetty.</Text>
+    </Row>
+    <!-- Delay Event Gameplay Effects-->
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_DELAY_EFFECT_1">
+      <Text>Sinun {1_UnitName} on menettänyt {2_Movement} liikepistettä tälle vuorolle.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_DELAY_EFFECT_2">
+      <Text>Sinun {1_UnitName} ei pysty liikkumaan tällä vuorolla.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_DELAY_EFFECT_3">
+      <Text>Osa maastotiedosta lähellä {1_UnitName} on kadonnut.</Text>
+    </Row>
+    <!-- Benefit Event Gameplay Effects-->
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_BENEFIT_EFFECT_1">
+      <Text>{1_UnitName} on saapunut lähimpään kaupunkiin {2_CityName}.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_BENEFIT_EFFECT_2">
+      <Text>{1_UnitName} on saapunut {2_UnitName}n viereen.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_BENEFIT_EFFECT_3">
+      <Text>Tutkimaton alue lähellä {1_UnitName} on paljastunut.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_BENEFIT_EFFECT_4">
+      <Text>Sinun {1_UnitName} on pysyvästi saanut +1 [ICON_Movement] liikkumista.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_BENEFIT_EFFECT_5">
+      <Text>Sinun {1_UnitName} on parantunut täysin.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_BENEFIT_EFFECT_6">
+      <Text>{1_UnitName} -yksikkösi on parantunut {2_HitPoints} vahinkopisteen verran.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_BENEFIT_EFFECT_7">
+      <Text>Lähellä oleva kaupunkisi {1_CityName} on saanut 1 lisäasukkaan.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_BENEFIT_EFFECT_8">
+      <Text>Saat {1_Amount} [ICON_Gold] kultaa.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_BENEFIT_EFFECT_9">
+      <Text>Saat Eurekan teknologialle {1_TechName}.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_BENEFIT_EFFECT_10">
+      <Text>Saat inspiraation siviilille {1_CivicName}.</Text>
+    </Row>
+    <!-- Exploration Event Titles-->
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_COAST_ADJACENT_TITLE_1">
+      <Text>Joutunut hiekkasärkän virtaukseen</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_COAST_ADJACENT_TITLE_2">
+      <Text>Harmahtanut Vasten Laatikkomeduusoja</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_COAST_ADJACENT_TITLE_3">
+      <Text>Keräsi kartio-kotilon</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_COAST_ADJACENT_TITLE_4">
+      <Text>Viivästynyt Vaarallisen Usvan Vuoksi</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_COAST_ADJACENT_TITLE_5">
+      <Text>Uudelleen varusteltu alkuperäiskansojen kalastajien toimesta</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_COAST_ADJACENT_TITLE_6">
+      <Text>Kalliohyppijät Vuokrattavana</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_COAST_ADJACENT_TITLE_7">
+      <Text>Runsaiden Vesien Alue Löydetty</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_DESERT_TITLE_1">
+      <Text>Kauhistuttavan aliarvioitu veden tarve</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_DESERT_TITLE_2">
+      <Text>Laukkaavat Kamelit</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_DESERT_TITLE_3">
+      <Text>Astuin Kuoleman Adderin päälle</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_DESERT_TITLE_4">
+      <Text>Viivästynyt loputtoman pölymyrskyn takia</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_DESERT_TITLE_5">
+      <Text>Oaasi Havaittu</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_DESERT_TITLE_6">
+      <Text>Löydetty Vartioimaton Dingo-Pentue</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_GRASSLAND_TITLE_1">
+      <Text>Hyökkäyksen kohteena Rosvolaumoilta</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_GRASSLAND_TITLE_2">
+      <Text>Jäänyt metsäpalon keskelle</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_GRASSLAND_TITLE_3">
+      <Text>Ahdisteltu Dingojen toimesta</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_GRASSLAND_TITLE_4">
+      <Text>Söi Väärät Marjat</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_GRASSLAND_TITLE_5">
+      <Text>Uudelleen varusteltu majailla</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_GRASSLAND_TITLE_6">
+      <Text>Palkattavat Kulkurit</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MOUNTAINS_ADJACENT_TITLE_1">
+      <Text>Kivivyöry!</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MOUNTAINS_ADJACENT_TITLE_2">
+      <Text>Erittäin Kylmät Yöt</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MOUNTAINS_ADJACENT_TITLE_3">
+      <Text>Tarvikkeet Putosivat Rotkoon</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MOUNTAINS_ADJACENT_TITLE_4">
+      <Text>Hedelmätön Matka</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MOUNTAINS_ADJACENT_TITLE_5">
+      <Text>Etsijöitä Vuokralle</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MOUNTAINS_ADJACENT_TITLE_6">
+      <Text>Löydetty Vuoriston Lähde</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_PLAINS_TITLE_1">
+      <Text>Ajoitus Punaisen Kengurun kanssa</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_PLAINS_TITLE_2">
+      <Text>Jatkuva Kuivuus</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_PLAINS_TITLE_3">
+      <Text>Spinifex-infektio</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_PLAINS_TITLE_4">
+      <Text>Täydellinen suunnan menetys</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_PLAINS_TITLE_5">
+      <Text>Paimen Vuokrattavana</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_PLAINS_TITLE_6">
+      <Text>Johdatettu veteen Galah-parven toimesta</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_FLOODPLAINS_TITLE_1">
+      <Text>Malariasta Aiheutuvat Ongelmat</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_FLOODPLAINS_TITLE_2">
+      <Text>Nälkään Kuolleita Heinäsirkkojen Vitsauksen Vuoksi</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_FLOODPLAINS_TITLE_3">
+      <Text>Huuhtoutunut Tulvavedessä</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_FLOODPLAINS_TITLE_4">
+      <Text>Juuttunut mutalietteisiin</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_FLOODPLAINS_TITLE_5">
+      <Text>Pyydettyjä Jokirapuja Purosta</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MARSH_TITLE_1">
+      <Text>Nielaistu suola-vesikrokotiilin toimesta</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MARSH_TITLE_2">
+      <Text>Kamalat Mätänevät Haavat</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MARSH_TITLE_3">
+      <Text>Purema Harmaatorvelaisesta Hämähäkistä</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MARSH_TITLE_4">
+      <Text>Söi Väärän Kalan</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MARSH_TITLE_5">
+      <Text>Suossa eksynyt</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MARSH_TITLE_6">
+      <Text>Pelottavat Bunyip-huhut</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_OASIS_TITLE_1">
+      <Text>Loisten Sisäkkäin</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_OASIS_TITLE_2">
+      <Text>Joit Liikaa Vettä Liian Nopeasti</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_OASIS_TITLE_3">
+      <Text>Vältettiin melkein kapina</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_OASIS_TITLE_4">
+      <Text>Toipunut Billabongissa</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_OASIS_TITLE_5">
+      <Text>Rauhallinen Toipuminen</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_RAINFOREST_TITLE_1">
+      <Text>Kaikki täällä on myrkkyä</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_RAINFOREST_TITLE_2">
+      <Text>Hämmästynyt Kasuari</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_RAINFOREST_TITLE_3">
+      <Text>Sairastunut Dengue-kuumeeseen</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_RAINFOREST_TITLE_4">
+      <Text>Vaivautunut Pistävien Muurahaisparvien Takia</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_RAINFOREST_TITLE_5">
+      <Text>Paljastettu tieteellinen mysteeri</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_WOODS_TITLE_1">
+      <Text>Kiihtynyt itäinen ruskea käärme</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_WOODS_TITLE_2">
+      <Text>Poltettu koivupuusta valmistettu polttopuu</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_WOODS_TITLE_3">
+      <Text>Vihainen Alueellinen Emu</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_WOODS_TITLE_4">
+      <Text>Epäilyttävät Drop Bear -huhut</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_WOODS_TITLE_5">
+      <Text>Löydetty Emun Munapesä</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_TITLE_1">
+      <Text>Epäsuotuisa Syksy</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_TITLE_2">
+      <Text>Kärsii keripukista</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_TITLE_3">
+      <Text>Ristiriitainen Suunta</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_TITLE_4">
+      <Text>Unohdin sitoa hevoset</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_TITLE_5">
+      <Text>Löydetty oikotie</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_TITLE_6">
+      <Text>Uudelleen varustettu alkuperäiskansan klaanin toimesta</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_TITLE_7">
+      <Text>Seurattu Dingon Polku</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_TITLE_8">
+      <Text>Kiista Kilpailevien Tutkimusmatkailijoiden Kanssa</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_TITLE_9">
+      <Text>Löydetty epätarkkuuksia kartoissa</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_TITLE_10">
+      <Text>Aarre!</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_TITLE_11">
+      <Text>Alkuperäiskansojen Oppaat Vuokrattavana</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_TITLE_12">
+      <Text>Vahingossa loukattu alkuperäiskansoja</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_TITLE_13">
+      <Text>Vahingossa Sytytetty Maastopalo</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_TITLE_14">
+      <Text>Alkuperäiskansojen muuttoliike</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_TITLE_15">
+      <Text>Hedelmätön keskustelu alkuperäisväestön kanssa</Text>
+    </Row>
+    <!-- Exploration Event Descriptions-->
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_COAST_ADJACENT_DESCRIPTION_1">
+      <Text>Mikä alkoi virkistävänä pulahduksena valtameressä päättyi tragediaan.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_COAST_ADJACENT_DESCRIPTION_2">
+      <Text>Niin hauras asia, täynnä nestemäistä tuskaa.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_COAST_ADJACENT_DESCRIPTION_3">
+      <Text>Kauniin ulkokuoren sisällä piilee pieni, myrkyllinen harppuuna.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_COAST_ADJACENT_DESCRIPTION_4">
+      <Text>Se vyöryi mereltä, sakeampana kuin kanuunansavu.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_COAST_ADJACENT_DESCRIPTION_5">
+      <Text>He tunsivat paikalliset vedet ja saivat paikallisia kaloja. Me emme tehneet kumpaakaan.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_COAST_ADJACENT_DESCRIPTION_6">
+      <Text>Kuinka he kalastavat rannikon kallioilta liukastumatta? Mysteeri!</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_COAST_ADJACENT_DESCRIPTION_7">
+      <Text>Se oli upea löytö. Tarpeeksi suuri tukemaan asutusta.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_DESERT_DESCRIPTION_1">
+      <Text>Hevoset kuolivat ensimmäisinä, sekaisin janoisuudesta.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_DESERT_DESCRIPTION_2">
+      <Text>Varhaiset siirtokuntalaiset hylkäsivät heidät, ja sen jälkeen he ovat villiintyneet.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_DESERT_DESCRIPTION_3">
+      <Text>Kaikki sulautuu yhteen tuossa auringon paahtamassa maastossa. Jopa käärmeet.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_DESERT_DESCRIPTION_4">
+      <Text>Se tunkeutui kaikkeen. Päiviä myöhemmin me vieläkin pudotamme sitä jälkeemme.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_DESERT_DESCRIPTION_5">
+      <Text>Löysimme elämän saaren tuossa tuhotussa erämaassa.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_DESERT_DESCRIPTION_6">
+      <Text>Sinun täytyy ymmärtää. Se oli välttämätöntä meidän selviytymiselle.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_GRASSLAND_DESCRIPTION_1">
+      <Text>He ottivat ruokaa, mutta jättivät meille vettä. He olivat varkaita, eivät tappajia.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_GRASSLAND_DESCRIPTION_2">
+      <Text>Se paloi kuumempana kuin valimo. Kulmakarvat kärventyivät ja iho kypsyi.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_GRASSLAND_DESCRIPTION_3">
+      <Text>He vainosivat meitä päiväkausia, lopulta tappaen eksyneen laumaeläimen.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_GRASSLAND_DESCRIPTION_4">
+      <Text>Kipu kulki suolistossamme kuin kuumat hiilet.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_GRASSLAND_DESCRIPTION_5">
+      <Text>He loivat itselleen uutta elämää, syvällä metsässä.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_GRASSLAND_DESCRIPTION_6">
+      <Text>Kiertävät maanviljelijät etsivät vakituista työtä vuodenajan mukaan.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MOUNTAINS_ADJACENT_DESCRIPTION_1">
+      <Text>Oli epäonni, että leiriydyimme sen tielle.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MOUNTAINS_ADJACENT_DESCRIPTION_2">
+      <Text>Vaivaiset peitot eivät pystyneet estämään viileän tuulen pääsyä vuoristosta.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MOUNTAINS_ADJACENT_DESCRIPTION_3">
+      <Text>Taaksepäin ajatellen, meidän olisi pitänyt varastoida ne kauemmas reunasta.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MOUNTAINS_ADJACENT_DESCRIPTION_4">
+      <Text>Mikä vaikutti lupaavalta oikotieltä johti päivän hukkaan heitettyyn vaivaan.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MOUNTAINS_ADJACENT_DESCRIPTION_5">
+      <Text>Monet etsivät kultakenttiä kaukaa ja laajalta. Harvat löysivät todellisia omaisuuksia.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MOUNTAINS_ADJACENT_DESCRIPTION_6">
+      <Text>Suojaisa lähde tarjosi meille kaiken veden, mitä jaksoimme kantaa.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_PLAINS_DESCRIPTION_1">
+      <Text>Puolustukseksemme halusimme selvittää, mitä se kantoi pussissaan.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_PLAINS_DESCRIPTION_2">
+      <Text>Ahneet kasvit haluaisivat, että kuolisimme janoon ennen heitä.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_PLAINS_DESCRIPTION_3">
+      <Text>Lehtien kärjet katkesivat lihaamme, kun harjasimme niitä vasten.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_PLAINS_DESCRIPTION_4">
+      <Text>Loputtoman samankaltaisessa maastossa oli melko helppo eksyä.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_PLAINS_DESCRIPTION_5">
+      <Text>Se oli yksinäistä ja raskasta työtä, mutta he eivät panneet pahakseen olosuhteita.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_PLAINS_DESCRIPTION_6">
+      <Text>Marssimme sinne, missä he asettuivat. Kauniita lintuja. Hieman riistamaista.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_FLOODPLAINS_DESCRIPTION_1">
+      <Text>Ilmassa oli tarpeeksi hyttysiä pimentämään taivaan.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_FLOODPLAINS_DESCRIPTION_2">
+      <Text>He hävittivät maisemasta kaiken, mikä olisi voinut elättää meitä.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_FLOODPLAINS_DESCRIPTION_3">
+      <Text>Jos ei pääse korkealle maalle, voisi yksinkertaisesti kadota.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_FLOODPLAINS_DESCRIPTION_4">
+      <Text>Jotkut saappaat ja sukat hukkuivat mutaan.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_FLOODPLAINS_DESCRIPTION_5">
+      <Text>Ne ovat syötäviä keitettynä, lukuun ottamatta kuoria.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MARSH_DESCRIPTION_1">
+      <Text>Ei ollut ääntä tai huutoa. Vain väre veden pinnalla.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MARSH_DESCRIPTION_2">
+      <Text>Nuo kirotut siniraput olivat varmasti syyllisiä.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MARSH_DESCRIPTION_3">
+      <Text>Mitä pienempi olento, sitä voimakkaampi sen myrkky. Yleensä.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MARSH_DESCRIPTION_4">
+      <Text>Kaikki kalat eivät ole syötäviä. Etenkään ei tuo yksi.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MARSH_DESCRIPTION_5">
+      <Text>Maasto näyttää muuttuvan päivän aikana. Valon harhaa?</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MARSH_DESCRIPTION_6">
+      <Text>Ei ole epäilystäkään siitä, että pensashenki vaani meitä tuossa suossa.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_OASIS_DESCRIPTION_1">
+      <Text>Jopa Outbackin raikkain vesi sisältää suolistolle vaarallisia tekijöitä.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_OASIS_DESCRIPTION_2">
+      <Text>Pitkän janoisen ajan jälkeen huonot valinnat johtuvat janoon.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_OASIS_DESCRIPTION_3">
+      <Text>He kieltäytyivät lähtemästä keitaasta. Melkein tuli nyrkkitappelu.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_OASIS_DESCRIPTION_4">
+      <Text>Yksinäinen vesikuoppa kohotti mielialaamme.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_OASIS_DESCRIPTION_5">
+      <Text>Ihana päivä. Kunpa se voisi tasapainottaa kaikki muutkin päivät.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_RAINFOREST_DESCRIPTION_1">
+      <Text>Jokainen hyönteinen, eläin, kukka, juuri tai köynnös olisi voinut tappaa meidät.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_RAINFOREST_DESCRIPTION_2">
+      <Text>Ajatella, kun se ensimmäisen kerran hyppäsi ja potkaisi jalkojaan, me nauroimme.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_RAINFOREST_DESCRIPTION_3">
+      <Text>Kuume kesti jonkin aikaa, ennen kuin haava toi kohtalon sinetin.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_RAINFOREST_DESCRIPTION_4">
+      <Text>Meillä oli ainutlaatuinen epäonni majoittua muurahaispesien päälle.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_RAINFOREST_DESCRIPTION_5">
+      <Text>Tässä oudossa metsässä on ihmeitä löydettävissä.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_WOODS_DESCRIPTION_1">
+      <Text>Se paljasti pahuuden luonteensa iskiessään ilman hyvää syytä.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_WOODS_DESCRIPTION_2">
+      <Text>Emme ennakoineet räjähdystä. Jotkut luulivat sen olevan kanuunahyökkäys.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_WOODS_DESCRIPTION_3">
+      <Text>Sen raivokas nokkiminen yllätti meidät.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_WOODS_DESCRIPTION_4">
+      <Text>Emme koskaan törmänneet lihansyöjäkoalaan. Olimme onnekkaita.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_WOODS_DESCRIPTION_5">
+      <Text>Kun keltuainen syötiin raakana, sen koostumus muistutti pensasosteria.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_DESCRIPTION_1">
+      <Text>Tarvittaessa voisit ampua ontuvan hevosen. Henkilön kohdalla näin ei voi tehdä.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_DESCRIPTION_2">
+      <Text>Ihon irtoaisi suun katosta. Erittäin epämiellyttävää.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_DESCRIPTION_3">
+      <Text>Ankarat olosuhteet ja hermostuneet hermot johtavat usein riitelyyn.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_DESCRIPTION_4">
+      <Text>Yksinkertainen virhe kaupungissa. Vähemmän niin outbackissa.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_DESCRIPTION_5">
+      <Text>Vaikuttavasti mitäänsanomaton polku saattaisi joskus osoittaa potentiaalia.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_DESCRIPTION_6">
+      <Text>Onneksi meille, ei kaikkialla pensaikossa ole vailla ihmistä.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_DESCRIPTION_7">
+      <Text>Dingot matkasivat veden ja saaliin luo. Parasta seurata paikallisia.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_DESCRIPTION_8">
+      <Text>Monet halusivat omia löydökset itselleen</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_DESCRIPTION_9">
+      <Text>Ehkä he olivat oikeassa. Perspektiivi on outoa Outbackissa.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_DESCRIPTION_10">
+      <Text>Harmi että se löydettiin epäonnistuneen tutkimusmatkailijan ruumiilta.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_DESCRIPTION_11">
+      <Text>Pystyimme jakamaan ryhmämme kattamaan enemmän maastoa.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_DESCRIPTION_12">
+      <Text>Paljon myöhemmin ymmärsimme sen olevan vakava loukkaus klaania kohtaan.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_DESCRIPTION_13">
+      <Text>Tuolloin meillä ei ollut aavistustakaan, kuinka kauas se kulkisi. Aivan liian kauas.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_DESCRIPTION_14">
+      <Text>Huonot olosuhteet saivat heidät etsimään onneaan muualta.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_DESCRIPTION_15">
+      <Text>Vaikuttaa siltä, että heidän aiemmat kohtaamisensa ulkopuolisten kanssa olivat kielteisiä.</Text>
+    </Row>
+    <!-- Exploration Event Journal Entries-->
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_COAST_ADJACENT_JOURNAL_1">
+      <Text>Ajautunut ulos mereen, oletettu hukkuneeksi.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_COAST_ADJACENT_JOURNAL_2">
+      <Text>Astu pariutuvien pistimien päälle. Amputaatio ei onnistunut.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_COAST_ADJACENT_JOURNAL_3">
+      <Text>Piti kotelokotiloa korvalla. Ei kuullut valtamerta.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_COAST_ADJACENT_JOURNAL_4">
+      <Text>Näkyvyys olematon. Ei edistystä.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_COAST_ADJACENT_JOURNAL_5">
+      <Text>Vaihdettiin tuoreeseen ruokaan ja veteen.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_COAST_ADJACENT_JOURNAL_6">
+      <Text>Miellyttäviä tyyppejä, innokkaita työntekoon.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_COAST_ADJACENT_JOURNAL_7">
+      <Text>Se on todellinen runsaudensarvi. Sijainti tallennettu.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_DESERT_JOURNAL_1">
+      <Text>Selviytyäksemme, me luotamme tekemäämme veteen.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_DESERT_JOURNAL_2">
+      <Text>Tallattu. Sokeutunut kamelin syljestä. Moraali alhainen.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_DESERT_JOURNAL_3">
+      <Text>Purema pohkeessa. Keuhkot sulkeutuivat pian sen jälkeen.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_DESERT_JOURNAL_4">
+      <Text>Näkyvyys olematon. Sylki mutainen. Ei edistystä.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_DESERT_JOURNAL_5">
+      <Text>Tervetullut helpotus näkyvissä. Sijainti tallennettu.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_DESERT_JOURNAL_6">
+      <Text>Elintarvikkeet täydennetty. Moraali alhainen.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_GRASSLAND_JOURNAL_1">
+      <Text>Menetetyt hampaat alkukahinoissa. Ruokatarvikkeet myös kadonneet.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_GRASSLAND_JOURNAL_2">
+      <Text>Ei voitu erottaa jäänteitä tuhkan seasta. Jatketaan eteenpäin.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_GRASSLAND_JOURNAL_3">
+      <Text>Loputon ulvonta. Neljä yötä ilman unta. Moraali alhainen.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_GRASSLAND_JOURNAL_4">
+      <Text>Kuivunut. Demoralisoitunut. Liian heikko matkustamaan.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_GRASSLAND_JOURNAL_5">
+      <Text>Ruokittu ja varustettu uudelleen. Taistelutahto korkealla.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_GRASSLAND_JOURNAL_6">
+      <Text>Tarjottu kartta lähimpään asutukseen.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MOUNTAINS_ADJACENT_JOURNAL_1">
+      <Text>Lääketarvikkeet kadonneet. Vammoja jää, huonosti hoidettu.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MOUNTAINS_ADJACENT_JOURNAL_2">
+      <Text>Paleltuma. Meidän täytyy jatkaa eteenpäin ennen kuin meidät kaikki vaivaa se.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MOUNTAINS_ADJACENT_JOURNAL_3">
+      <Text>Palautumisyritys epäonnistui. Nälkäisiä, haavoittuneita, masentuneita.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MOUNTAINS_ADJACENT_JOURNAL_4">
+      <Text>Sola oli umpikuja. Palasimme edelliseen leiripaikkaan.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MOUNTAINS_ADJACENT_JOURNAL_5">
+      <Text>Ohjattu fossiilien etsijät lähimpään siirtomaa-kaivosvirastoon.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MOUNTAINS_ADJACENT_JOURNAL_6">
+      <Text>Suojattu ja täydennetty. Hyvää etsintää. Korkea moraali.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_PLAINS_JOURNAL_1">
+      <Text>Toistuvat potkut aiheuttivat sisäelinvaurioita, jotka johtivat kuolemaan.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_PLAINS_JOURNAL_2">
+      <Text>Maa kuivunut. Retkikuntakin kuivunut. Eteenpäin.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_PLAINS_JOURNAL_3">
+      <Text>Mahdotonta välttää spinifex-ryppäitä tässä maastossa.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_PLAINS_JOURNAL_4">
+      <Text>Ylitimme eilisen polun kahdesti ennen puoltapäivää. Moraali alhaalla.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_PLAINS_JOURNAL_5">
+      <Text>Lähin ulkomaan asema saa pian lisää karjanhoitajia.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_PLAINS_JOURNAL_6">
+      <Text>Vesisäkit ja vatsat täynnä. Taistelutahto korkealla.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_FLOODPLAINS_JOURNAL_1">
+      <Text>Loputon kuume. Toipuminen mahdotonta. Henki alhaalla.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_FLOODPLAINS_JOURNAL_2">
+      <Text>Keräily tehotonta. Vyöt kiristetty. Moraali alhainen.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_FLOODPLAINS_JOURNAL_3">
+      <Text>Yön aikana leiristä pois pyyhkäisty, oletetaan kuolleeksi.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_FLOODPLAINS_JOURNAL_4">
+      <Text>Ei merkittävää edistymistä. Kärpästen peitossa. Moraali alhaalla.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_FLOODPLAINS_JOURNAL_5">
+      <Text>Löydetty äyriäisiä! Ruokavarat täydennetty. Taistelutahto korkealla.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MARSH_JOURNAL_1">
+      <Text>Lähtiessämme luulimme sen olevan tyytyväinen. Arvioimme väärin, kerran.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MARSH_JOURNAL_2">
+      <Text>Vaivaantuneet pakenivat huutaen suolle. Oletettu kuolleeksi.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MARSH_JOURNAL_3">
+      <Text>Mitä kauhuja tämä vieraanvaraton maa sisältääkään!</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MARSH_JOURNAL_4">
+      <Text>Sotkuinen kuolema seurasi täydellistä halvaantumista.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MARSH_JOURNAL_5">
+      <Text>Tunteja kovaa matkustamista. Löysimme leirin. Oma, eiliseltä.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_MARSH_JOURNAL_6">
+      <Text>Bunyipin väite on selvä yritys vältellä. Ei edistystä.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_OASIS_JOURNAL_1">
+      <Text>Kutina johti infektioon. Ei voi nukkua tai pysyä paikoillaan.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_OASIS_JOURNAL_2">
+      <Text>Odotetaan toipumista vesitaudista. Ei edistystä.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_OASIS_JOURNAL_3">
+      <Text>Varovaisuus ehdottaa, että pidennämme toipumisaikaamme.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_OASIS_JOURNAL_4">
+      <Text>Nautinnolliset kylpyhetket. Korkea moraali.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_OASIS_JOURNAL_5">
+      <Text>Elintarvikkeet täydennetty. Vesileilit pullollaan. Morraali korkealla.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_RAINFOREST_JOURNAL_1">
+      <Text>Toinen kuollut tuntemattomasta syystä tuntemattomasta lähteestä.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_RAINFOREST_JOURNAL_2">
+      <Text>Kurkku viillettiin linnun terävillä kynsillä. Kuolema oli nopea.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_RAINFOREST_JOURNAL_3">
+      <Text>Se on dengue. Me kaikki tiedämme, miten tämä päättyy. Moraali alhainen.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_RAINFOREST_JOURNAL_4">
+      <Text>Makuualustat käyttökelvottomia. Vietimme päivän savustamalla muurahaisia ulos.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_RAINFOREST_JOURNAL_5">
+      <Text>Otin runsaasti muistiinpanoja. Nimioikeudet tulevat olemaan meidän!</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_WOODS_JOURNAL_1">
+      <Text>Toistettu käärmeiden nurkkaan ajamisen vaaroista.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_WOODS_JOURNAL_2">
+      <Text>Hevoset hermostuneita. Palovammat hoidettu. Kulmakarvat kärventyneet.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_WOODS_JOURNAL_3">
+      <Text>Silmä kadonnut. Kiertorata tartunnan saanut. Emun reisi tarjottu uhrille.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_WOODS_JOURNAL_4">
+      <Text>Menetin päivän täydelliselle hölynpölylle. Narrit ympäröivät minut.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_WOODS_JOURNAL_5">
+      <Text>Elintarvikkeet täydennetty. Taistelutahto korkealla.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_JOURNAL_1">
+      <Text>Vakava vamma maaston oikullisuuden vuoksi.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_JOURNAL_2">
+      <Text>Epätoivoisessa tarpeessa laadukkaita ruoka-aineita.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_JOURNAL_3">
+      <Text>Se johti nujakointiin, osa niistä vakaviin. Taistelutahto matalalla.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_JOURNAL_4">
+      <Text>Korostettu, voimakkuudella, kiinnittämisen välttämättömyys.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_JOURNAL_5">
+      <Text>Löysin piilotetun polun nopeuttaaksemme huomisen matkaa.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_JOURNAL_6">
+      <Text>Vaihdettiin tuoretta ruokaa ja vettä. Aina eteenpäin.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_JOURNAL_7">
+      <Text>Löysin billabongin, karkotin dingot, täytin veden.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_JOURNAL_8">
+      <Text>Lopulta päästiin sopimukseen jaettujen nimeämisoikeuksien osalta.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_JOURNAL_9">
+      <Text>Lisää tutkimusta tarvitaan. Sijainti merkitty.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_JOURNAL_10">
+      <Text>Palkkion lupaus on innostanut joukkojamme. Morali korkea.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_JOURNAL_11">
+      <Text>Mikä onni! Olemme nyt tuplanneet varallisuutemme.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_JOURNAL_12">
+      <Text>Pikaisesti poistuttu alueelta välttääksemme lisääntyvää vastustusta.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_JOURNAL_13">
+      <Text>Nuotion hiilloksesta alkoi tulipalo. Paettiin henkemme edestä.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_JOURNAL_14">
+      <Text>Ohjattu klaani lähimpään asutukseen. Eteenpäin.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_AUSTRALIA_EVENT_EXPLORATION_ANY_JOURNAL_15">
+      <Text>Kauppa evätty, huolimatta vakuuksista. Lähti pian sen jälkeen.</Text>
+    </Row>
+  </EnglishText>
+</GameData>

@@ -1,0 +1,483 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- edited with XMLSPY v2004 rel. 2 U (http://www.xmlspy.com) by Ed Beach (Firaxis Games) -->
+<GameData>
+  <BaseGameText>
+    <!--RELIGIONS-->
+    <Row Tag="LOC_RELIGION_PANTHEON">
+      <Text>Pantheoni</Text>
+    </Row>
+    <Row Tag="LOC_RELIGION_BUDDHISM">
+      <Text>Buddhalaisuus</Text>
+    </Row>
+    <Row Tag="LOC_RELIGION_CATHOLICISM">
+      <Text>Katolisuus</Text>
+    </Row>
+    <Row Tag="LOC_RELIGION_CONFUCIANISM">
+      <Text>Konfutselaisuus</Text>
+    </Row>
+    <Row Tag="LOC_RELIGION_HINDUISM">
+      <Text>Hindulaisuus</Text>
+    </Row>
+    <Row Tag="LOC_RELIGION_ISLAM">
+      <Text>Islam</Text>
+    </Row>
+    <Row Tag="LOC_RELIGION_JUDAISM">
+      <Text>Juutalaisuus</Text>
+    </Row>
+    <Row Tag="LOC_RELIGION_ORTHODOXY">
+      <Text>Itäortodoksisuus</Text>
+    </Row>
+    <Row Tag="LOC_RELIGION_PROTESTANTISM">
+      <Text>Protestantismi</Text>
+    </Row>
+    <Row Tag="LOC_RELIGION_SHINTO">
+      <Text>Shintolaisuus</Text>
+    </Row>
+    <Row Tag="LOC_RELIGION_SIKHISM">
+      <Text>Sikhiläisyys</Text>
+    </Row>
+    <Row Tag="LOC_RELIGION_TAOISM">
+      <Text>Taoismi</Text>
+    </Row>
+    <Row Tag="LOC_RELIGION_ZOROASTRIANISM">
+      <Text>Zoroastrismi</Text>
+    </Row>
+    <!--BELIEF CLASSES-->
+    <Row Tag="LOC_BELIEF_CLASS_PANTHEON_NAME">
+      <Text>Panteoni</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_CLASS_FOLLOWER_NAME">
+      <Text>Seuraaja</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_CLASS_WORSHIP_NAME">
+      <Text>Palvonta</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_CLASS_FOUNDER_NAME">
+      <Text>Perustaja</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_CLASS_ENHANCER_NAME">
+      <Text>Parantaja</Text>
+    </Row>
+    <!--MISCELLANEOUS-->
+    <Row Tag="LOC_RELIGION_MARTYRED_APOSTLE">
+      <Text>Marttyyriapostoli</Text>
+    </Row>
+    <Row Tag="LOC_RELIC_TRIBAL_VILLAGE">
+      <Text>Heimokylä</Text>
+    </Row>
+    <Row Tag="LOC_RELIC_GOVERNOR">
+      <Text>Kuvernööri</Text>
+    </Row>
+    <Row Tag="LOC_RELIC_CITY_STATE">
+      <Text>Liittolaisruhtinas</Text>
+    </Row>
+    <!--PANTHEON NAMES-->
+    <!--1. PANTHEON BELIEFS-->
+    <!--Pantheon - Adjacency Bonuses-->
+    <Row Tag="LOC_BELIEF_DANCE_OF_THE_AURORA_NAME">
+      <Text>Auroran Tanssi</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_DESERT_FOLKLORE_NAME">
+      <Text>Aavikkokansojen perimätieto</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_SACRED_PATH_NAME">
+      <Text>Pyhä Polku</Text>
+    </Row>
+    <!--Pantheon - Amenity Bonuses-->
+    <Row Tag="LOC_BELIEF_RIVER_GODDESS_NAME">
+      <Text>Jokijumalatar</Text>
+    </Row>
+    <!--Pantheon - Gameplay Race Bonuses-->
+    <Row Tag="LOC_BELIEF_MONUMENT_TO_THE_GODS_NAME">
+      <Text>Jumalten Muistomerkki</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_DIVINE_SPARK_NAME">
+      <Text>Jumalainen Kipinä</Text>
+    </Row>
+    <!--Pantheon - Local Feature Bonuses-->
+    <Row Tag="LOC_BELIEF_LADY_OF_THE_REEDS_AND_MARSHES_NAME">
+      <Text>Ruokojen ja Soiden Rouva</Text>
+    </Row>
+    <!--Pantheon - Local Resource Bonuses-->
+    <Row Tag="LOC_BELIEF_GOD_OF_THE_SEA_NAME">
+      <Text>Meren Jumala</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_GOD_OF_THE_OPEN_SKY_NAME">
+      <Text>Taivaan Avoimen Jumala</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_GODDESS_OF_THE_HUNT_NAME">
+      <Text>Metsästyksen Jumalatar</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_STONE_CIRCLES_NAME">
+      <Text>Kivikehät</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_RELIGIOUS_IDOLS_NAME">
+      <Text>Uskonnolliset idoli</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_GOD_OF_CRAFTSMEN_NAME">
+      <Text>Käsityöläisten Jumala</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_GODDESS_OF_FESTIVALS_NAME">
+      <Text>Juhlien jumalatar</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_ORAL_TRADITION_NAME">
+      <Text>Suullinen perinne</Text>
+    </Row>
+    <!--Pantheon - Military -->
+    <Row Tag="LOC_BELIEF_GOD_OF_THE_FORGE_NAME">
+      <Text>Jumala Takomosta</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_GOD_OF_WAR_NAME">
+      <Text>Sodan Jumala</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_INITIATION_RITES_NAME">
+      <Text>Aloitusrituaalit</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_GOD_OF_HEALING_NAME">
+      <Text>Parantamisen Jumala</Text>
+    </Row>
+    <!--Pantheon - General Purpose-->
+    <Row Tag="LOC_BELIEF_FERTILITY_RITES_NAME">
+      <Text>Hedelmällisyysrituaalit</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_RELIGIOUS_SETTLEMENTS_NAME">
+      <Text>Uskonnolliset Siirtokunnat</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_GODDESS_OF_THE_HARVEST_NAME">
+      <Text>Sadonkorjuun jumalatar</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_CITY_PATRON_GODDESS_NAME">
+      <Text>Kaupungin Suojelusjumalatar</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_EARTH_GODDESS_NAME">
+      <Text>Maan Jumalatar</Text>
+    </Row>
+    <!--2. WORSHIP BELIEFS-->
+    <Row Tag="LOC_BELIEF_CATHEDRAL_NAME">
+      <Text>Katedraali</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_DAR_E_MEHR_NAME">
+      <Text>Dar-e Mehr</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_GURDWARA_NAME">
+      <Text>Gurudwara</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_MEETING_HOUSE_NAME">
+      <Text>Kokoustalo</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_MOSQUE_NAME">
+      <Text>Moskeija</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_PAGODA_NAME">
+      <Text>Pagodi</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_STUPA_NAME">
+      <Text>Stuupa</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_SYNAGOGUE_NAME">
+      <Text>Synagoga</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_WAT_NAME">
+      <Text>Wat</Text>
+    </Row>
+    <!--3. FOLLOWER BELIEFS-->
+    <Row Tag="LOC_BELIEF_CHORAL_MUSIC_NAME">
+      <Text>Kuoromusiikki</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_DIVINE_INSPIRATION_NAME">
+      <Text>Jumalallinen Inspiraatio</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_FEED_THE_WORLD_NAME">
+      <Text>Ravitse Maailma</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_JESUIT_EDUCATION_NAME">
+      <Text>Jeusuiitta-koulutus</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_RELIQUARIES_NAME">
+      <Text>Relikvaariot</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_RELIGIOUS_COMMUNITY_NAME">
+      <Text>Uskonnollinen Yhteisö</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_WARRIOR_MONKS_NAME">
+      <Text>Soturimunkit</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_WORK_ETHIC_NAME">
+      <Text>Työmoraali</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_ZEN_MEDITATION_NAME">
+      <Text>Zen-meditaatio</Text>
+    </Row>
+    <!--4. FOUNDER BELIEFS-->
+    <Row Tag="LOC_BELIEF_CHURCH_PROPERTY_NAME">
+      <Text>Kirkon Omaisuus</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_CROSS_CULTURAL_DIALOGUE_NAME">
+      <Text>Kulttuurienvälinen vuoropuhelu</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_LAY_MINISTRY_NAME">
+      <Text>Maallikkosaarnaajat</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_PAPAL_PRIMACY_NAME">
+      <Text>Paavin Ensisijaisuus</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_PILGRIMAGE_NAME">
+      <Text>Pyhiinvaellus</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_RELIGIOUS_UNITY_NAME">
+      <Text>Uskonnollinen Yhtenäisyys</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_STEWARDSHIP_NAME">
+      <Text>Kehitys</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_TITHE_NAME">
+      <Text>Kymmenys</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_WORLD_CHURCH_NAME">
+      <Text>Maailman Kirkko</Text>
+    </Row>
+    <!--5. ENHANCER BELIEFS-->
+    <Row Tag="LOC_BELIEF_BURIAL_GROUNDS_NAME">
+      <Text>Hautausmaat</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_DEFENDER_OF_FAITH_NAME">
+      <Text>Uskon Puolustaja</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_HOLY_ORDER_NAME">
+      <Text>Pyhä Järjestys</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_ITINERANT_PREACHERS_NAME">
+      <Text>Kiertävät Saarnaajat</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_JUST_WAR_NAME">
+      <Text>Ristiretki</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_MISSIONARY_ZEAL_NAME">
+      <Text>Lähetystyön Innokkuus</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_MONASTIC_ISOLATION_NAME">
+      <Text>Luostari-eristäytyminen</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_RELIGIOUS_COLONIZATION_NAME">
+      <Text>Uskonnollinen Siirtokunta</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_SCRIPTURE_NAME">
+      <Text>Pyhä Kirjoitus</Text>
+    </Row>
+    <!--PANTHEON DESCRIPTIONS-->
+    <!--1. PANTHEON BELIEFS-->
+    <!--Pantheon - Adjacency Bonuses-->
+    <Row Tag="LOC_BELIEF_DANCE_OF_THE_AURORA_DESCRIPTION">
+      <Text>Pyhät alueet saavat +1 [ICON_Faith] uskoa viereisistä tundraruuduista.</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_DESERT_FOLKLORE_DESCRIPTION">
+      <Text>Pyhä alue -kaupunginosat saavat +1 [ICON_Faith] uskoa viereisistä aavikkoruuduista.</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_SACRED_PATH_DESCRIPTION">
+      <Text>Pyhien alueiden kaupunginosat saavat +1 [ICON_Faith] uskoa vierekkäisistä sademetsälaatoista.</Text>
+    </Row>
+    <!--Pantheon - Amenity Bonuses-->
+    <Row Tag="LOC_BELIEF_RIVER_GODDESS_DESCRIPTION">
+      <Text>+1 [ICON_Amenities] Viihtyvyyteen kaupungeille, jos niillä on Pyhäkko -alue vieressä joen rannalla.</Text>
+    </Row>
+    <!--Pantheon - Gameplay Race Bonuses-->
+    <Row Tag="LOC_BELIEF_MONUMENT_TO_THE_GODS_DESCRIPTION">
+      <Text>+15% [ICON_Production] tuotantoa antiikin ja klassisen aikakauden ihmeisiin.</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_DIVINE_SPARK_DESCRIPTION">
+      <Text>+1 [ICON_GreatPerson] Suuren henkilön piste pyhäköistä (Profeetta), kampuksista (Tiedemies) ja teatteri-aukioista (Kirjailija).</Text>
+    </Row>
+    <!--Pantheon - Local Feature Bonuses-->
+    <Row Tag="LOC_BELIEF_LADY_OF_THE_REEDS_AND_MARSHES_DESCRIPTION">
+      <Text>+1 [ICON_Production] Tuotantoa suolta, keitaalta ja tulvatasangoilta.</Text>
+    </Row>
+    <!--Pantheon - Local Resource Bonuses-->
+    <Row Tag="LOC_BELIEF_GOD_OF_THE_SEA_DESCRIPTION">
+      <Text>+1 [ICON_Production] Tuotantoa kalastusaluksista.</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_GOD_OF_THE_OPEN_SKY_DESCRIPTION">
+      <Text>+1 [ICON_Culture] kulttuuria laitumista.</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_GODDESS_OF_THE_HUNT_DESCRIPTION">
+      <Text>+1 [ICON_Food] Ruokaa leireistä.</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_STONE_CIRCLES_DESCRIPTION">
+      <Text>+2 [ICON_Faith] Uskoa louhoksista.</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_RELIGIOUS_IDOLS_DESCRIPTION">
+      <Text>+2 [ICON_Faith] Uskoa kaivoksista, jotka sijaitsevat ylellisyys- ja lisäresurssien päällä.</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_GOD_OF_CRAFTSMEN_DESCRIPTION">
+      <Text>+1 [ICON_Production] Tuotantoa kaivoksista strategisten resurssien yli.</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_GODDESS_OF_FESTIVALS_DESCRIPTION">
+      <Text>+1 [ICON_Food] Ruokaa [ICON_RESOURCE_WINE] Viini-, [ICON_RESOURCE_INCENSE] suitsuke-, [ICON_RESOURCE_COCOA] kaakao-, [ICON_RESOURCE_TOBACCO] tupakka-, [ICON_RESOURCE_COFFEE] kahvi- ja [ICON_RESOURCE_TEA] teeplantaaseilta.</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_ORAL_TRADITION_DESCRIPTION">
+      <Text>+1 [ICON_Culture] Culture from [ICON_RESOURCE_BANANAS] Banana, [ICON_RESOURCE_CITRUS] Citrus, [ICON_RESOURCE_COTTON] Cotton, [ICON_RESOURCE_DYES] Dyes, [ICON_RESOURCE_SILK] Silk, [ICON_RESOURCE_SPICES] Spices, and [ICON_RESOURCE_SUGAR] Sugar Plantations.</Text>
+    </Row>
+    <!--Pantheon - Military -->
+    <Row Tag="LOC_BELIEF_GOD_OF_THE_FORGE_DESCRIPTION">
+      <Text>+25% [ICON_Production] tuotantoa kohti muinaisia ja klassisia sotilasyksiköitä.</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_GOD_OF_HEALING_DESCRIPTION">
+      <Text>Lisää parantumista +30 pyhäkköalueellasi tai sen viereisillä laatoilla.</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_GOD_OF_WAR_DESCRIPTION">
+      <Text>Bonus [ICON_Faith] Uskoa, joka on yhtä suuri kuin 50% jokaisen 8 laatan säteellä Pyhäkköalueesta tapetun taisteluyksikön voimasta. (Standardinopeudella)</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_INITIATION_RITES_DESCRIPTION">
+      <Text>+50 [ICON_Faith] Uskoa jokaisesta tuhotusta barbaarien leiristä.</Text>
+    </Row>
+    <!--Pantheon - General Purpose-->
+    <Row Tag="LOC_BELIEF_FERTILITY_RITES_DESCRIPTION">
+      <Text>Kaupungin kasvuvauhti on 10% korkeampi.</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_RELIGIOUS_SETTLEMENTS_DESCRIPTION">
+      <Text>Rajalaajentumisnopeus on 15% suurempi.</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_GODDESS_OF_THE_HARVEST_DESCRIPTION">
+      <Text>Korjatessa resurssia tai poistettaessa ominaisuutta saat [ICON_Faith] uskoa, joka on yhtä suuri kuin muiden tuottojen määrä.</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_CITY_PATRON_GODDESS_DESCRIPTION">
+      <Text>+25% [ICON_Production] Tuotantoa kohti kaupunkien piireissä, joissa ei ole erikoisaluetta.</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_EARTH_GODDESS_DESCRIPTION">
+      <Text>+1 Usko [ICON_Faith] laatoista, joilla on viehättävä tai parempi viehätysvoima.</Text>
+    </Row>
+    <!--2. WORSHIP BELIEFS-->
+    <Row Tag="LOC_BELIEF_CATHEDRAL_DESCRIPTION">
+      <Text>Mahdollistaa katedraalien rakentamisen (+3 [ICON_Faith] uskoa, 1 paikka uskonnolliselle taiteelle).</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_DAR_E_MEHR_DESCRIPTION">
+      <Text>Mahdollistaa Dar-e Mehr -rakennelmien rakentamisen (+3 [ICON_Faith] uskoa, +1 lisä[ICON_FAITH] joka aikakaudelta, joka on kulunut rakentamisesta tai viimeisimmästä korjauksesta).</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_GURDWARA_DESCRIPTION">
+      <Text>Mahdollistaa Gurudwarojen rakentamisen (+3 [ICON_Faith] Uskoa, +2 [ICON_Food] Ruokaa).</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_MEETING_HOUSE_DESCRIPTION">
+      <Text>Mahdollistaa kokoustalojen rakentamisen (+3 [ICON_Faith] uskoa, +2 [ICON_Production] tuotantoa).</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_MOSQUE_DESCRIPTION">
+      <Text>Mahdollistaa moskeijoiden rakentamisen (+3 [ICON_Faith] uskoa). Lähetystyöntekijöille ja apostoleille +1 levittäminen.</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_PAGODA_DESCRIPTION">
+      <Text>Mahdollistaa pagodien rakentamisen (+3 [ICON_Faith] usko, +1 [ICON_Housing] asuminen).</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_STUPA_DESCRIPTION">
+      <Text>Mahdollistaa Stupien rakentamisen (+3 [ICON_Faith] Uskoa, +1 [ICON_Amenities] Mukavuutta).</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_SYNAGOGUE_DESCRIPTION">
+      <Text>Mahdollistaa synagogien rakentamisen (+5 [ICON_Faith] uskoa).</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_WAT_DESCRIPTION">
+      <Text>Mahdollistaa Wat-temppelien rakentamisen (+3 [ICON_Faith] Uskoa, +2 [ICON_Science] Tiedettä).</Text>
+    </Row>
+    <!--3. FOLLOWER BELIEFS-->
+    <Row Tag="LOC_BELIEF_CHORAL_MUSIC_DESCRIPTION">
+      <Text>Uskonnolliset rakennukset ja temppelit tuottavat [ICON_Culture] kulttuuria yhtä paljon kuin niiden sisäinen [ICON_Faith] usko tuotanto.</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_DIVINE_INSPIRATION_DESCRIPTION">
+      <Text>Kaikki maailman ihmeet tuottavat +4 [ICON_Faith] uskoa.</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_FEED_THE_WORLD_DESCRIPTION">
+      <Text>Pyhäköt ja temppelit tarjoavat [ICON_Food] ruokaa, joka on verrannollinen niiden sisäiseen [ICON_Faith] uskon tuotokseen.</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_JESUIT_EDUCATION_DESCRIPTION">
+      <Text>Voi ostaa Kampuksen ja Teatteriaukion alueen rakennuksia käyttämällä [ICON_Faith] Uskoa.</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_RELIQUARIES_DESCRIPTION">
+      <Text>[ICON_GreatWork_Relic] Reliikit tuottavat kolminkertaisen määrän sekä [ICON_Faith] Uskoa että [ICON_Tourism] Matkailua.</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_RELIGIOUS_COMMUNITY_DESCRIPTION">
+      <Text>Pyhäköt ja temppelit tarjoavat kumpikin +1 [ICON_Housing] asumista.</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_WARRIOR_MONKS_DESCRIPTION">
+      <Text>Sallii [ICON_Faith] uskon käyttämisen Soturimunkkien kouluttamiseen, keskiaikaisia maataisteluyksiköitä, joilla on ainutlaatuinen ylennyspuu. Voidaan ostaa vain kaupungista, jolla on Temppeli sen pyhäkössä.</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_WORK_ETHIC_DESCRIPTION">
+      <Text>+1% [ICON_Production] tuotantoa jokaiselle tämän uskonnon seuraajalle kaupungissa.</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_ZEN_MEDITATION_DESCRIPTION">
+      <Text>+1 [ICON_Amenities] mukavuus kaupungeissa, joissa on 2 erikoisaluetta.</Text>
+    </Row>
+    <!--4. FOUNDER BELIEFS-->
+    <Row Tag="LOC_BELIEF_CHURCH_PROPERTY_DESCRIPTION">
+      <Text>+2 [ICON_Gold] kultaa jokaisesta tämän uskonnon seuraavasta kaupungista.</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_CROSS_CULTURAL_DIALOGUE_DESCRIPTION">
+      <Text>+1 [ICON_Science] tiedettä jokaista 5 uskonnon seuraajaa kohden muissa sivilisaatioissa.</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_LAY_MINISTRY_DESCRIPTION">
+      <Text>Jokainen Pyhäkko- tai Teatteriaukio-alue kaupungissa, joka seuraa tätä uskontoa, tarjoaa +1 [ICON_Faith] Uskoa tai +1 [ICON_Culture] Kulttuuria vastaavasti.</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_PAPAL_PRIMACY_DESCRIPTION">
+      <Text>Uskonnon mukaan seuraavien kaupunkivaltioiden tyypin bonukset ovat 50% voimakkaampia.</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_PILGRIMAGE_DESCRIPTION">
+      <Text>+2 [ICON_Faith] Uskoa jokaisesta tämän uskonnon seuraajien kaupungista muissa sivilisaatioissa ja kaupunkivaltioissa.</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_RELIGIOUS_UNITY_DESCRIPTION">
+      <Text>+1 [ICON_Envoy] Lähettiläs kussakin Kaupunkivaltiossa, kun se ensimmäisen kerran omaksuu tämän Uskonnon, lisäksi mahdollisiin lähettiläisiin Kaupunkivaltion tehtävästä.</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_STEWARDSHIP_DESCRIPTION">
+      <Text>Jokainen tämän uskonnon mukaista kaupunkia seuraava Kampus- tai Kauppakeskusalue tuottaa +1 [ICON_Science] tiedettä tai +1 [ICON_Gold] kultaa vastaavasti.</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_TITHE_DESCRIPTION">
+      <Text>+1 [ICON_Gold] kultaa jokaista tämän Uskonnon 4 seuraajaa kohden.</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_WORLD_CHURCH_DESCRIPTION">
+      <Text>+1 [ICON_Culture] Kulttuuria jokaista 5 tämän Uskonnon seuraajaa kohden muissa sivilisaatioissa.</Text>
+    </Row>
+    <!--5. ENHANCER BELIEFS-->
+    <Row Tag="LOC_BELIEF_BURIAL_GROUNDS_DESCRIPTION">
+      <Text>Kulttuuripommi vierekkäisiin ruutuihin valmistuttaessa Pyhäkkö.</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_DEFENDER_OF_FAITH_DESCRIPTION">
+      <Text>Taisteluyksiköt saavat +5 [ICON_Strength] taisteluvoimaa ollessaan uskontoa noudattavien ystävällisten kaupunkien rajojen sisällä.</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_HOLY_ORDER_DESCRIPTION">
+      <Text>Lähetystyöntekijät ja apostolit ovat 30% halvempia ostaa.</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_ITINERANT_PREACHERS_DESCRIPTION">
+      <Text>Uskonto leviää 30% kauemmas sijaitseviin kaupunkeihin.</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_JUST_WAR_DESCRIPTION">
+      <Text>Taisteluyksiköt saavat +10 [ICON_Strength] taisteluvoimaa, kun ne ovat ulkomaisten kaupunkien rajojen sisäpuolella, jotka seuraavat tätä uskontoa.</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_MISSIONARY_ZEAL_DESCRIPTION">
+      <Text>Uskonnolliset yksiköt sivuuttavat [ICON_Movement] liikkumiskustannukset maastosta ja ominaisuuksista.</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_MONASTIC_ISOLATION_DESCRIPTION">
+      <Text>Uskontosi paine ei koskaan laske teologisen taistelun tappioiden takia.</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_RELIGIOUS_COLONIZATION_DESCRIPTION">
+      <Text>Kaupungit alkavat tämän uskonnon ollessa voimassa, jos ne perustaa pelaaja, jolla tämä on enemmistön uskonto.</Text>
+    </Row>
+    <Row Tag="LOC_BELIEF_SCRIPTURE_DESCRIPTION">
+      <Text>Uskonnollinen leviäminen vierekkäisten kaupunkien paineesta on 25% voimakkaampi. Kasvaa 50%:iin kerran kun Painaminen on tutkittu.</Text>
+    </Row>
+    <!--BELIEF COMBAT BONUSES-->
+    <Row Tag="LOC_PROMOTION_DEFENDER_OF_FAITH_DESCRIPTION">
+      <Text>+{1_Value} Uskonpuolustajan uskomus</Text>
+    </Row>
+    <Row Tag="LOC_PROMOTION_JUST_WAR_DESCRIPTION">
+      <Text>+{1_Value} Ristiretki-uskomus</Text>
+    </Row>
+    <Row Tag="LOC_CITY_BANNER_INCOMING_RELIGION_PRESSURE">
+      <Text>Saapuva paine vuorossa</Text>
+    </Row>
+    <Row Tag="LOC_CITY_BANNER_OUTGOING_RELIGION_PRESSURE">
+      <Text>Ulostuleva paine vuorossa</Text>
+    </Row>
+    <Row Tag="LOC_CITY_BANNER_PREDOMINANT_RELIGION">
+      <Text>{1_ReligionName} (Yleisin)</Text>
+    </Row>
+    <Row Tag="LOC_CITY_BANNER_FOLLOWER_PRESSURE_TOOLTIP_HEADER">
+      <Text>Seuraajat / Vastaanotettu paine yhteensä:</Text>
+    </Row>
+    <Row Tag="LOC_CITY_BANNER_FOLLOWER_PRESSURE_TOOLTIP">
+      <Text>{1_ReligionName}:[NEWLINE]{2_Followers} seuraajaa, {3_TotalPressure} painetta</Text>
+    </Row>
+  </BaseGameText>
+</GameData>

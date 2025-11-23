@@ -1,0 +1,372 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- edited with XMLSPY v2004 rel. 2 U (http://www.xmlspy.com) by Ed Beach (Firaxis Games) -->
+<GameData>
+  <BaseGameText>
+    <!-- TEMPORARY KLUDGE: DO NOT USE ".", "'", or "-" punctuation in this file until DiplomacyActionView.lua has been updated to have a more robust string parsing algorithm! -->
+    <!-- Standard modifiers -->
+    <Row Tag="LOC_DIPLO_MODIFIER_ALLY">
+      <Text>Liittolainen</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_DEMAND">
+      <Text>Me esitimme heille vaatimuksen</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_JOINT_WAR">
+      <Text>Taistelimme yhdessä yhteistä sotaa</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_CITY_CONVERTED">
+      <Text>Muutimme heidän uskonnollisen kaupunkinsa</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_CULTURE_BOMBED">
+      <Text>Me teimme kulttuuripommituksen yhteen heidän kaupungeistaan</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_CITY_OCCUPIED">
+      <Text>Me valtaamme yhden heidän kaupungeistaan</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_CITY_OCCUPIED_FRIEND">
+      <Text>Otamme haltuun kaupungin, joka kuuluu heidän ystävälleen tai liittolaiselleen</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_LIBERATED_CITY">
+      <Text>Vapautimme kaupungin</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_LIBERATED_MY_CITY">
+      <Text>Vapautimme yhden heidän kaupungeistaan</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_RAZED_MY_CITY">
+      <Text>Me tuhosimme yhden heidän kaupungeistaan</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_DECLARED_SURPRISE_WAR_ON_FRIEND">
+      <Text>Julisti yllätyssodan ystävää vastaan</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_DENOUNCED_FRIEND">
+      <Text>Tuomitsi ystävän</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_DECLARED_FRIENDSHIP_WITH_FRIEND">
+      <Text>Julistettu ystävyys ystävän kanssa</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_ALLIED_WITH_FRIEND">
+      <Text>Julistettu liittoutuma ystävän kanssa</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_DECLARED_SURPRISE_WAR_ON_ENEMY">
+      <Text>Julistettu yllätyssota vihollista vastaan</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_DENOUNCED_ENEMY">
+      <Text>Tuomitsi vihollisen</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_DECLARED_FRIENDSHIP_WITH_ENEMY">
+      <Text>Julistettu ystävyys vihollisen kanssa</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_DECLARED_ALLIED_WITH_ENEMY">
+      <Text>Julisti liittouman vihollisen kanssa</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_DECLARED_FRIEND">
+      <Text>Julistettu Ystävä</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_DEFENSIVE_PACT">
+      <Text>Puolustussopimus</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_DELEGATION">
+      <Text>Lähetimme heille delegaation</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_DENOUNCED">
+      <Text>Me tuomitsimme heidät</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_HAD_FRIENDLY_MEETING">
+      <Text>Ystävällinen tapaaminen</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_NEAR_BORDER_WARNING">
+      <Text>Meillä oli joukkoja heidän rajallaan</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_SETTLED_NEAR_BORDER_WARNING">
+      <Text>Asetuimme liian lähelle heidän rajaa</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_SHARED_RELIGION">
+      <Text>He seuraavat uskontoamme</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_STOP_SPYING_ON_ME_WARNING">
+      <Text>Meidät jäi kiinni vakoilemasta heitä</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_STOP_DIGGING_UP_ARTIFACTS_WARNING">
+      <Text>Meidät yllätettiin kaivamassa esineitä heidän alueeltaan</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_BROKEN_PROMISE">
+      <Text>Me rikoimme heille antamamme diplomaattisen lupauksen</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_CLOSE_TO_VICTORY">
+      <Text>Me voitamme. He pelkäävät meitä.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_KEPT_PROMISE">
+      <Text>Pidimme diplomaattisen lupauksen, jonka annoimme heille</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_NO_PROMISE">
+      <Text>We decided to not make a diplomatic promise to them</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_OPEN_BORDERS">
+      <Text>Avoin rajat</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_GAVE_OPEN_BORDERS">
+      <Text>Annoit avoimet rajat</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_RECEIVED_OPEN_BORDERS">
+      <Text>Sait avoimet rajat</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_RESIDENT_EMBASSY">
+      <Text>Me perustimme pysyvän lähetystön sinne</Text>
+    </Row>
+    <!-- Historical agenda modifiers -->
+    <Row Tag="LOC_DIPLO_MODIFIER_ALLY_OF_ENKIDU_DECLARED_FRIEND">
+      <Text>Gilgamesh pitää julistetuista ystävistä</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_ALLY_OF_ENKIDU_DENOUNCED_FRIEND">
+      <Text>Gilgamesh vihaa sitä, kun tuomitset hänen ystävänsä</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_BACKSTAB_AVERSE_FRIEND">
+      <Text>Tomyris pitää julistetusta ystävästä</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_BACKSTAB_AVERSE_SURPRISE_WAR">
+      <Text>Tomyris ei pidä ihmisistä, jotka julistavat yllättäviä sotia</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_GREAT_PEOPLE_OBSESSED_LAGGING">
+      <Text>Pedro on tyytyväinen suuren ihmisten puuttumiseen</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_GREAT_PEOPLE_OBSESSED_LEADING">
+      <Text>Pedro on harmistunut siitä, että sinulla on enemmän suuria henkilöitä kuin hänellä</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_WESTERNIZER_LAGGING">
+      <Text>Peter on pettynyt, että sinulla on vähän tiedettä ja kulttuuria</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_WESTERNIZER_LEADING">
+      <Text>Peter on tyytyväinen tiede- ja kulttuurisaavutuksiisi</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_WITH_SHIELD_OR_ON_IT">
+      <Text>Gorgo haluaa nähdä sinun taistelevan tai tietää, että olet maksanut rauhasta</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_WITH_SHIELD_NEVER_WARRED">
+      <Text>Gorgo haluaa nähdä sinun taistelevan</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_WITH_SHIELD_PAID_FOR_PEACE">
+      <Text>Gorgo tietää, että maksoit rauhasta</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_WONDER_OBSESSED_LAGGING">
+      <Text>Qin on iloinen siitä, että sinulla ei ole ihmeitä</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_WONDER_OBSESSED_LEADING">
+      <Text>Qin on harmissaan siitä, että sinulla on enemmän ihmeitä kuin hänellä</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_PEACEKEEPER_NOT_WARMONGER">
+      <Text>Gandhi on tyytyväinen, että olet pitänyt yllä rauhaa</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_PEACEKEEPER_WARMONGER">
+      <Text>Gandhi on tuohtunut sotaisasta käyttäytymisestäsi</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_COUNTER_REFORMER_SAME">
+      <Text>Philip on iloinen, että jaatte uskonnon</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_COUNTER_REFORMER_ENCROACHING">
+      <Text>Philip on raivoissaan siitä, että uskontosi on läsnä hänen valtakunnassaan</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_DELIAN_NOT_COMPETING">
+      <Text>Perikles on iloinen, että ette kilpaile kaupunkivaltioiden yli</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_DELIAN_COMPETING">
+      <Text>Perikles on vihainen, että värväät hänen kaupunkivaltionsa</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_DISCIPLE_RECEIVED">
+      <Text>Mvemba on iloinen, että toitte uskontonne hänelle</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_DISCIPLE_NOT_RECEIVED">
+      <Text>Mvemba on pettynyt, ettei uskontosi ole hänen maillaan</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_IRON_CROWN_NOT_INVOLVED">
+      <Text>Barbarossa on tyytyväinen, että pysytte erossa kaupunkivaltioista</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_IRON_CROWN_INVOLVED">
+      <Text>Barbarossa on vihainen siitä, että olet hallinnut kaupunkivaltioita</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_SUN_SETS_HOME_CONTINENT">
+      <Text>Victoria on iloinen, että jaatte saman kotimanner</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_SUN_SETS_NEW_CONTINENT">
+      <Text>Victoria haluaa laajentua mantereelle, jonka hallussa sinä olet</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_BIG_STICK_CONTINENT_ATTACKED">
+      <Text>Teddy vihaa hyökkäyksiä sivistyksiin, jotka perustuvat hänen mantereeseensa</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_BIG_STICK_CONTINENT_PEACEFUL">
+      <Text>Teddy pitää rauhallisista sivilisaatioista omalla mantereellaan</Text>
+    </Row>
+    <!-- Random agendas -->
+    <Row Tag="LOC_DIPLO_MODIFIER_GREAT_PEOPLE_ADVOCATE_LAGGING">
+      <Text>He ovat tyytyväisiä suurten henkilöiden puuttumiseesi</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_GREAT_PEOPLE_ADVOCATE_LEADING">
+      <Text>He ovat harmissaan siitä, että sinulla on enemmän suuria henkilöitä</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_WONDER_ADVOCATE_LAGGING">
+      <Text>He ovat tyytyväisiä, että sinulla ei ole ihmeitä</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_WONDER_ADVOCATE_LEADING">
+      <Text>He ovat harmissaan siitä, että sinulla on enemmän ihmeitä</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_CITY_STATE_NOT_COMPETING">
+      <Text>He ovat iloisia siitä, ettet kilpaile kaupunkivaltioiden kanssa</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_CITY_STATE_COMPETING">
+      <Text>He ovat vihaisia, koska värväät heidän kaupunkivaltionsa</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_HIGH_CULTURE">
+      <Text>He ovat iloisia nähdessään toisen sivistyneen sivilisaation</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_LOW_CULTURE">
+      <Text>He eivät pidä sivistyksistä, joilla on alhainen kulttuuri</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_HIGH_INDUSTRY">
+      <Text>He ovat iloisia nähdessään toisen ahkeran sivilisaation</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_LOW_INDUSTRY">
+      <Text>He eivät pidä sivilisaatioista, joilla on alhainen tuottavuus</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_HIGH_STANDING_ARMY">
+      <Text>He ovat iloisia nähdessään toisen sivilisaation suuren seisovan armeijan</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_LOW_STANDING_ARMY">
+      <Text>He eivät pidä sivilisaatioista, joilla on pieni pysyvä armeija</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_HIGH_SCIENCE">
+      <Text>He ovat iloisia nähdessään toisen tieteellisen sivilisaation</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_LOW_SCIENCE">
+      <Text>He eivät pidä sivistyksistä, joilla on alhainen tiede</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_HIGH_HAPPINESS">
+      <Text>He ovat iloisia nähdessään sivilisaation, jossa onnelliset kansalaiset</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_LOW_HAPPINESS">
+      <Text>He eivät pidä sivilisaatioista, joissa on onnettomia ihmisiä</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_HIGH_INCOME">
+      <Text>He ovat iloisia nähdessään korkean tulotason sivilisaation</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_LOW_INCOME">
+      <Text>He eivät pidä sivilisaatioista, joilla on alhainen tulotaso</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_HIGH_POPULATION">
+      <Text>He ovat iloisia nähdessään korkean väestön sivistyksen</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_LOW_POPULATION">
+      <Text>He eivät pidä sivilisaatioista, joilla on alhainen väkiluku</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_ENJOYS_WAR">
+      <Text>He pitävät niistä, jotka taistelevat ja voittavat</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_ATTACKS_BARBARIANS">
+      <Text>He ovat iloisia nähdessään sinun puhdistavan barbaarien leirejä</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_IGNORES_BARBARIANS">
+      <Text>He eivät pidä sivilisaatioista, jotka eivät hävitä barbaareja</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_ENVIRONMENT">
+      <Text>He seuraavat, miten kohtelet luontoa</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_EXPLOITATION">
+      <Text>He seuraavat edistymistäsi alueesi kehittämisessä</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_SAME_GOVERNMENT">
+      <Text>He ovat iloisia nähdessään, että hallitset kansaasi samalla tavalla</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_DIFFERENT_GOVERNMENT">
+      <Text>He eivät pidä hallintotavastasi</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_HIGH_NUKE_LOVE">
+      <Text>He ovat samaa mieltä siitä, että ydinaseille on olemassa sopiva aika ja paikka</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_LOW_NUKE_LOVE">
+      <Text>He eivät pidä sivilisaatioista, jotka eivät rakenna ydinaseita</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_HIGH_FAITH">
+      <Text>He ovat iloisia nähdessään toisen hurskaan sivilisaation</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_LOW_FAITH">
+      <Text>He eivät pidä sivilisaatioista, joilla on vähän uskoa</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_HIGH_EXPLORATION">
+      <Text>He eivät pidä sivilisaatioista, jotka ovat parempia tutkimusmatkailijoita kuin he itse</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_LOW_EXPLORATION">
+      <Text>He ovat tyytyväisiä siitä, että muut jättävät maailman tutkimuksen heidän tehtäväkseen</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_HIGH_AIRPOWER">
+      <Text>He ovat iloisia nähdessään sivilisaation, jolla on vahva ilmavoimat</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_LOW_AIRPOWER">
+      <Text>He eivät pidä sivilisaatioista, joilla on heikko ilmavoimat</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_HIGH_CITY_STATE_PROTECTION">
+      <Text>He ovat erittäin iloisia nähdessään sinun suojelevan monia kaupunkivaltioita</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_MED_CITY_STATE_PROTECTION">
+      <Text>He ovat iloisia nähdessään sinun suojelevan kaupunkivaltioita</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_MED_CITY_STATE_AGGRESSION">
+      <Text>He eivät pidä sivilisaatioista, jotka ovat jossain määrin aggressiivisia kaupunkivaltioita kohtaan</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_HIGH_CITY_STATE_AGGRESSION">
+      <Text>He todella inhoavat sivilisaatioita, jotka ovat erittäin aggressiivisia kaupunkivaltioita kohtaan</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_WONDERS_COMPETING">
+      <Text>He ovat harmistuneita siitä, että sinulla on enemmän ihmeitä</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_WONDERS_NOT_COMPETING">
+      <Text>He ovat tyytyväisiä, ettei sinulla ole ihmeitä</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_GREAT_PEOPLE_COMPETING">
+      <Text>He ovat harmistuneita siitä, että sinulla on enemmän suuria henkilöitä</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_GREAT_PEOPLE_NOT_COMPETING">
+      <Text>He ovat tyytyväisiä suuren ihmisten puutteeseesi</Text>
+    </Row>
+    <!-- Future modifiers (not yet implemented)-->
+    <Row Tag="LOC_DIPLO_MODIFIER_THIRD_PARTY_TRADE_POSITIVE">
+      <Text>Me käymme kauppaa heidän ystäviensä kanssa</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_THIRD_PARTY_TRADE_NEGATIVE">
+      <Text>Me käymme kauppaa heidän vihollistensa kanssa</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_DOF_WITH_THEIR_FRIENDS">
+      <Text>Olemme ystäviä heidän ystäviensä kanssa</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_DOF_WITH_THEIR_ENEMIES">
+      <Text>Me olemme ystäviä heidän vihollistensa kanssa</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_ALLIED_WITH_THEIR_FRIENDS">
+      <Text>Olemme liittoutuneet heidän ystäviens kanssa</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_ALLIED_WITH_THEIR_ENEMIES">
+      <Text>Olemme liittoutuneet heidän vihollistensa kanssa</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_DEFENSIVE_PACT_WITH_THEIR_FRIENDS">
+      <Text>We have a defensive pact with their friends</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_DEFENSIVE_PACT_WITH_THEIR_ENEMIES">
+      <Text>Meillä on puolustussopimus heidän vihollistensa kanssa</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_DENOUNCED_THEIR_ENEMIES">
+      <Text>Olemme tuominneet heidän vihollisensa</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_DENOUNCED_THEIR_FRIENDS">
+      <Text>Olemme tuominneet heidän ystävänsä</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_UNWANTED_RELIGION">
+      <Text>Yritämme käännyttää heidät omaan uskontoamme</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_ALLIANCE_BROKEN">
+      <Text>We broke our alliance</Text>
+    </Row>
+    <!-- Non-leader specific versions of modifiers (to use in scenarios, etc.) -->
+    <Row Tag="LOC_DIPLO_MODIFIER_GENERIC_BIG_STICK_CONTINENT_ATTACKED">
+      <Text>He vihaavat hyökkäyksiä siviilisaatioihin heidän mantereensa perusteella</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MODIFIER_GENERIC_BIG_STICK_CONTINENT_PEACEFUL">
+      <Text>He pitävät rauhanomaisista sivilisaatioista omalla mantereellaan</Text>
+    </Row>
+  </BaseGameText>
+</GameData>

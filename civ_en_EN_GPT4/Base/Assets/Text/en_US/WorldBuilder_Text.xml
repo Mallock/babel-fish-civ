@@ -1,0 +1,725 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <EnglishText>
+    <Row Tag="LOC_WORLDBUILDER_TAB_TECHS">
+      <Text>Teknologiat</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_TAB_CIVICS">
+      <Text>Sivistys</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_TAB_CITIES">
+      <Text>Kaupungit</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_TAB_UNITS">
+      <Text>Yksiköt</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_TAB_GENERAL">
+      <Text>Yleinen</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_TAB_DISTRICTS">
+      <Text>Alueet</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_TAB_BUILDINGS">
+      <Text>Rakennukset</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_TAB_MOD">
+      <Text>Riippuvuudet</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_TAB_TEXT">
+      <Text>Maailmanrakentaja</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_BUTTON_ADD_PLAYER">
+      <Text>Lisää Pelaaja</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_BUTTON_ADD_AI_PLAYER">
+      <Text>Lisää tekoälypelaaja</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_BUTTON_REMOVE_PLAYER">
+      <Text>Poista Pelaaja</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_BUTTON_ADD_CITY">
+      <Text>Lisää kaupunki</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_BUTTON_REMOVE_CITY">
+      <Text>Poista Kaupunki</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_ATTRIBUTE_PILLAGED">
+      <Text>Ryöstetty</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_ATTRIBUTE_GOLD">
+      <Text>Kulta</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_ATTRIBUTE_FAITH">
+      <Text>Usko</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_ATTRIBUTE_GARRISON_DAMAGE">
+      <Text>Varuskuntavahinko</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_ATTRIBUTE_OUTER_DAMAGE">
+      <Text>Ulkoinen Vahinko</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_ATTRIBUTE_POPULATION">
+      <Text>Väestö</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_ATTRIBUTE_TERRAIN">
+      <Text>Maasto</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_ATTRIBUTE_FEATURE">
+      <Text>Ominaisuus</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_ATTRIBUTE_FEATURE_DIRECTION">
+      <Text>Ominaisuuden Kierto</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_ATTRIBUTE_RESOURCE">
+      <Text>Resurssi</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_ATTRIBUTE_RESOURCE_AMOUNT">
+      <Text>Resurssimäärä</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_ATTRIBUTE_IMPROVEMENT">
+      <Text>Parannus</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_ATTRIBUTE_IMPROVEMENT_PILLAGED">
+      <Text>Parannus Ryöstetty</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_ATTRIBUTE_DISTRICT">
+      <Text>Alue</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_ATTRIBUTE_DISTRICT_PILLAGED">
+      <Text>Alue Ryöstetty</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_ATTRIBUTE_ROUTE">
+      <Text>Reitti</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_ATTRIBUTE_ROUTE_PILLAGED">
+      <Text>Reitti Ryöstetty</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_ATTRIBUTE_OWNER">
+      <Text>Omistaja</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_ATTRIBUTE_LOWLAND_TYPE">
+      <Text>Alankotyyppi</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_PLACEMENT_MODE_TERRAIN">
+      <Text>Maasto</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_PLACEMENT_MODE_FEATURES">
+      <Text>Ominaisuudet</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_PLACEMENT_MODE_CONTINENT">
+      <Text>Mannermaa</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_PLACEMENT_MODE_RIVERS">
+      <Text>Joet</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_PLACEMENT_MODE_CLIFFS">
+      <Text>Kalliot</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_PLACEMENT_MODE_RESOURCES">
+      <Text>Resurssit</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_PLACEMENT_MODE_CITIES">
+      <Text>Kaupungit</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_PLACEMENT_MODE_DISTRICTS">
+      <Text>Alueet</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_PLACEMENT_MODE_BUILDINGS">
+      <Text>Rakennukset</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_PLACEMENT_MODE_UNITS">
+      <Text>Yksiköt</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_PLACEMENT_MODE_IMPROVEMENTS">
+      <Text>Parannukset</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_PLACEMENT_MODE_ROUTES">
+      <Text>Reitit</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_PLACEMENT_MODE_START_POSITIONS">
+      <Text>Aloituspaikat</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_PLACEMENT_MODE_OWNER">
+      <Text>Omistaja</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_PLACEMENT_MODE_SET_VISIBILITY">
+      <Text>Maaston Näkyvyys</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_PLACEMENT_MODE_GOODY_HUTS">
+      <Text>Heimokylät</Text>
+    </Row>
+    <Row Tag="LOC_WORLD_BUILDER_MAP_EDITOR_TT">
+      <Text>Kartan Tiedot ja Teksti</Text>
+    </Row>
+    <Row Tag="LOC_WORLD_BUILDER_PLAYER_EDITOR_TT">
+      <Text>Pelaajan Muokkaaja</Text>
+    </Row>
+    <Row Tag="LOC_WORLD_BUILDER_PLACEMENT_HELP">
+      <Text>Vasemman painikkeen napsautus sijoittaa, oikean painikkeen napsautus poistaa, oikean painikkeen vedolla maalataan. Paina CTRL-Z peruuttaaksesi sijoituksen, CTRL-Y tehdäksesi sen uudelleen.</Text>
+    </Row>
+    <Row Tag="LOC_WORLD_BUILDER_NO_PLOT_SELECTED_HELP">
+      <Text>Ei ruutua valittuna</Text>
+    </Row>
+    <Row Tag="LOC_WORLD_BUILDER_PLACEMENT_TT">
+      <Text>Antaa sinun maalata kartan</Text>
+    </Row>
+    <Row Tag="LOC_WORLD_BUILDER_PLOT_TT">
+      <Text>Antaa tarkemman kontrollin kustakin ruudusta</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_ATTRIBUTE_ID">
+      <Text>TUNNUS</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_GENERATE_NEW_ID">
+      <Text>Luo uusi ID...</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_ATTRIBUTE_WIDTH">
+      <Text>Leveys</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_ATTRIBUTE_HEIGHT">
+      <Text>Korkeus</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_ATTRIBUTE_RULESET">
+      <Text>Sääntöjoukko</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_ATTRIBUTE_MAP_SCRIPT">
+      <Text>Karttasovellus</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_ATTRIBUTE_IS_MOD">
+      <Text>Paketti Kartta Modina</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_ATTRIBUTE_IS_MOD_TT">
+      <Text>Jos tämä on valittuna, World Builder -kartasta tulee itsenäinen modi, jota voidaan käyttää karttatyypin valinnassa pelin aloittamisen yhteydessä. Jos tätä ei ole valittuna, oletetaan, että karttaa käytetään osana laajempaa modia.</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_ATTRIBUTE_REFERENCE_MAP">
+      <Text>Viitekartta</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_ATTRIBUTE_REFERENCE_ALPHA">
+      <Text>Viite Alfa</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_REFERENCE_MAP_LOADED">
+      <Text>Viitemateriaali ladattu onnistuneesti</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_REFERENCE_MAP_NOT_FOUND">
+      <Text>Viitemateriaalin karttatiedostoa ei löydy</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_RULESET_TT">
+      <Text>Asettaa säännöstön, jolle tämä kartta on tehty.</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_SCRIPT_TT">
+      <Text>Asettaa, mitä LUA-tiedostoa käyttää tämän kartan luomiseen, jos sellaista on.</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_REFERENCE_MAP_TT">
+      <Text>Asettaa PNG-tiedoston läpikuultavasti World Builderin kartan päälle.</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_REFERENCE_ALPHA_TT">
+      <Text>Asettaa kuinka paljon näet päällyskerroksen ja kartan suhteesta.[NEWLINE]0.0 näyttää koko kartan ja ei päällyskerrosta, ja 1.0 näyttää koko päällyskerroksen eikä karttaa.[NEWLINE]0.5 on aloitusarvo.</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_REFERENCE_ALPHA_SET">
+      <Text>Uusi referenssikartta alfa-setti</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_REFERENCE_ALPHA_BAD">
+      <Text>Alfan on oltava välillä 0.0 ja 1.0</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_REFERENCE_ALPHA_BAD_2">
+      <Text>Alfan tulee olla numero</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_DEFAULT_MAP_NAME">
+      <Text>Nimeämätön kartta</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_DEFAULT_MAP_DESCRIPTION">
+      <Text>Yksilöimätön kartta, jonka on luonut World Builder</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_DEFAULT_MOD_TITLE">
+      <Text>Karttamoduuli ilman nimeä</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_DEFAULT_MOD_DESCRIPTION">
+      <Text>Kartta-muokkaus, jonka on tehnyt World Builder</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_ADD_BUTTON">
+      <Text>Lisää</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_REMOVE_BUTTON">
+      <Text>Poista</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_NO_FEATURE">
+      <Text>Ei Ominaisuutta</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_NO_LOWLAND">
+      <Text>Ei rannikon alankoa</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_NO_CITY">
+      <Text>Ei Kaupunkia</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_NO_DIRECTION">
+      <Text>Ei Suuntaa</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_DIRECTION_NORTHEAST">
+      <Text>Koillinen</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_DIRECTION_EAST">
+      <Text>Itä</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_DIRECTION_SOUTHEAST">
+      <Text>Kaakkois</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_DIRECTION_SOUTHWEST">
+      <Text>Lounas</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_DIRECTION_WEST">
+      <Text>Länsi</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_DIRECTION_NORTHWEST">
+      <Text>Luoteis</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_AUTO_FIT">
+      <Text>Automaattinen Sopivuus</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_ROTATE_PLACEMENT_LEFT_TOOLTIP">
+      <Text>Käännä sijoituskierto vasemmalle</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_ROTATE_PLACEMENT_RIGHT_TOOLTIP">
+      <Text>Käännä sijoituksen kierto oikealle</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_NO_RESOURCE">
+      <Text>Ei Resurssia</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_NO_IMPROVEMENT">
+      <Text>Ei parannusta</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_NO_DISTRICT">
+      <Text>Ei aluetta</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_NO_ROUTE">
+      <Text>Ei Reitti</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_REVEAL_ALL">
+      <Text>Paljasta Kaikki</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_NONE">
+      <Text>Ei mitään</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_PLAYER">
+      <Text>Pelaaja</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_LEADER">
+      <Text>Johtaja</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_CIVILIZATION">
+      <Text>Sivilisaatio</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_RANDOM_PLAYER">
+      <Text>Satunnainen Pelaaja</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_RANDOM_CITY_STATE">
+      <Text>Satunnainen Kaupunkivaltio</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_RANDOM">
+      <Text>Satunnainen</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_ANY">
+      <Text>Mikä tahansa</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_DEFAULT">
+      <Text>Oletus</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_ADVANCED">
+      <Text>Edistynyt</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_BASIC">
+      <Text>Perus</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_SWITCH_ADV">
+      <Text>Vaihda edistyneeseen tilaan</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_SWITCH_BASIC">
+      <Text>Vaihda perustilaan</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_SWITCH_ADV_POPUP_TITLE">
+      <Text>Vaihda World Builder -edistyneeseen tilaan?</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_SWITCH_ADV_POPUP_TEXT">
+      <Text>Kehittynyt tila on edelleen kehitteillä, eikä sitä tueta lainkaan. Olemme tehneet tämän saataville edistyneille modifioijille, jotka haluaisivat kokeilla kehittyneitä skenaario-ominaisuuksia. Tässä tilassa luodut modit ja peliin ladatut saattavat aiheuttaa Civilization VI:n epävakautta.</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_IMPORT_UNSUPPORTED_TEXT">
+      <Text>Varoitus! Ulkoisessa editorissa luodun kartan tuonti ei ole virallisesti tuettu ja se saattaa aiheuttaa ongelmia WorldBuilderissa.</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_SWITCH_BASIC_TOOLTIP">
+      <Text>Vaihtaa World Builderin takaisin perustilaan. Tämä kartta tallennetaan silti edistyneessä tilassa, ja edistyneessä tilassa tehdyt muokkaukset pysyvät ennallaan.</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_CIVILIZATION_LEVEL">
+      <Text>Taso</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_CIVILIZATION_LEVEL_TRIBE">
+      <Text>Heimo</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_CIVILIZATION_LEVEL_FULL_CIV">
+      <Text>Sivistys</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_CIVILIZATION_LEVEL_CITY_STATE">
+      <Text>Kaupunkivaltio</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_CIVILIZATION_LEVEL_FREE_CITIES">
+      <Text>Vapaa kaupunki</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_PLACEMENT_OK">
+      <Text>Sijoittuminen onnistui</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_BLANK_PLACEMENT_OK">
+      <Text>{1_Name} sijoittaminen onnistui</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_BLANK_PLACEMENT_ERROR">
+      <Text>{1_Name} sijoittaminen epäonnistui</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_VIS_SET_OK">
+      <Text>Aseta tämä sijainti näkyväksi {1_CivName}ille</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_VIS_CLEAR_OK">
+      <Text>Aseta tämä sijainti näkymättömäksi {1_CivName}lle</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_VIS_ERROR">
+      <Text>Ei voida määrittää tämän sijainnin näkyvyyttä {1_CivName}</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_PLACEMENT_NEEDED">
+      <Text>Tämän täytyy olla {1_Name} kaupunginosassa</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_CREATE_DISTRICT">
+      <Text>Sinun täytyy luoda {1_Name} kaupunginosa sijoittaaksesi tämän</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_CITY_NEEDED">
+      <Text>Tämä on sijoitettava kaupunkiin</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_IN_PROGRESS">
+      <Text>Yksi näistä on jo käynnissä</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_ALREADY_EXISTS">
+      <Text>Yksi näistä on jo olemassa</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_ALREADY_EXISTS_LOCATION">
+      <Text>Yksi näistä on jo olemassa tässä sijainnissa</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_OCCUPIED_BY_ENEMY">
+      <Text>Alue on vastustajan miehittämä</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_IS_PILLAGED">
+      <Text>Alue on ryöstetty</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_DISTRICT_REQUIRES">
+      <Text>Alue vaatii</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_POPULATION">
+      <Text>väestö</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_IS_CONTAMINATED">
+      <Text>Alue on saastunut</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_HIGHER_TECH">
+      <Text>Sivistyksen täytyy saada teknologia {1_Name} sijoittaakseen tämän</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_HIGHER_CIVIC">
+      <Text>Sivistyksen on saatava Siviiliosaaminen {1_Name} sijoittaakseen tämän</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_FAILURE_UNKNOWN">
+      <Text>Ei voitu sijoittaa tätä eikä pystytty selvittämään syytä</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_FAILURE_FEATURE">
+      <Text>Ei voitu sijoittaa ominaisuutta tähän</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_FEATURE_ROTATION">
+      <Text>Onnistuneesti muutettu ominaisuuden kierto</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_FAILURE_FEATURE_ROTATION">
+      <Text>Tätä ominaisuutta ei voi sijoittaa tähän valitussa kiertosuunnassa</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_STATUS_STARTUP">
+      <Text>Tervetuloa World Builderiin!</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_UNIT_PLACED">
+      <Text>Yksikkö sijoitettu onnistuneesti</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_UNIT_ERROR">
+      <Text>Ei voitu sijoittaa {1_Name} tähän sijaintiin</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_UNIT_ERROR_DISTRICT">
+      <Text>{1_Name} on sijoitettava alueelle</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_RIVER_PLACED">
+      <Text>Joki sijoitettu onnistuneesti</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_RIVER_REMOVED">
+      <Text>Joki poistettu onnistuneesti</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_RIVER_ERROR">
+      <Text>Ei voitu sijoittaa jokea tähän paikkaan</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_RIVER_INVALID_LOCATION">
+      <Text>Virheellinen sijainti joen osalle</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_RIVER_JOINING_RIVERS">
+      <Text>Ei voi yhdistää kahta erilaista jokea</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_RIVER_NOT_NEAR_RIVER_OR_WATER">
+      <Text>Ei yhdistävää jokea tai vettä tässä sijainnissa</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_RIVER_SPLITTING_RIVER">
+      <Text>Ei voi erottaa jokea sen suusta</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_RIVER_REMOVED_ERROR">
+      <Text>Ei voitu poistaa jokea tästä sijainnista</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_CLIFF_PLACED">
+      <Text>Kallio sijoitettu onnistuneesti</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_CLIFF_REMOVED">
+      <Text>Kallio poistettu onnistuneesti</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_CLIFF_ERROR">
+      <Text>Ei voitu sijoittaa kalliota tähän paikkaan</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_CLIFF_REMOVED_ERROR">
+      <Text>Ei voitu poistaa kalliojyrkännettä tästä sijainnista</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_FEATURE_REMOVED">
+      <Text>Ominaisuus poistettu onnistuneesti</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_NO_FEATURE_TO_REMOVE">
+      <Text>Ei löydetty ominaisuutta poistettavaksi</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_WONDER_REMOVED">
+      <Text>Ihme poistettu onnistuneesti</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_NO_WONDER_TO_REMOVE">
+      <Text>Ei löydetty ihmettä poistettavaksi</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_WONDER_DISTANCE">
+      <Text>Tämä sijainti on liian lähellä toista Ihmettä</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_RESOURCE_REMOVED">
+      <Text>Resurssit poistettu onnistuneesti</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_NO_RESOURCE_TO_REMOVE">
+      <Text>Ei löydetty poistettavia resursseja</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_CITY_REMOVED">
+      <Text>Kaupunki poistettu onnistuneesti</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_CITY_REMOVED_NONE">
+      <Text>Ei löydetty kaupunkia poistettavaksi</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_DISTRICT_REMOVED">
+      <Text>Alue poistettu onnistuneesti</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_NO_DISTRICT_TO_REMOVE">
+      <Text>Ei löydetty aluetta poistettavaksi</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_BUILDING_REMOVED">
+      <Text>Rakennus poistettu onnistuneesti</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_NO_BUILDING_TO_REMOVE">
+      <Text>Ei löydy rakennusta poistettavaksi</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_NO_BUILDING_TO_REMOVE_CITY">
+      <Text>Ruudussa ei ole kaupunkia, joten rakentaminen ei ole mahdollista</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_NO_BUILDING_TO_REMOVE_DISTRICT">
+      <Text>Ruutu ei sisällä aluetta, joten rakennuksen rakentaminen ei ole mahdollista</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_IMPROVEMENT_REMOVED">
+      <Text>Parannus poistettu onnistuneesti</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_NO_IMPROVEMENT_TO_REMOVE">
+      <Text>Ei parannusta löytynyt poistettavaksi</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_GHIMPROVEMENT_REMOVED">
+      <Text>Goody Hut poistettu onnistuneesti</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_NO_GHIMPROVEMENT_TO_REMOVE">
+      <Text>Ei löydetty hyvyyden mökkiä poistettavaksi</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_ROUTE_REMOVED">
+      <Text>Reitti poistettu onnistuneesti</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_SPAWN_REMOVED">
+      <Text>Aloitussijainnin poistaminen onnistui</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_NO_SPAWN_TO_REMOVE">
+      <Text>Ei löydetty poistettavaa aloituspaikkaa</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_UNIT_REMOVED">
+      <Text>Yksikkö poistettu onnistuneesti</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_CONTINENT_PLACED">
+      <Text>Onnistuneesti tehty tämä ruutu osaksi {1_Name}</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_CONTINENT_ERROR">
+      <Text>Ei voitu muuttaa tätä palstaa osaksi {1_Name}</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_OWNERSHIP_SET">
+      <Text>Aseta juonen omistaja onnistuneesti</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_OWNERSHIP_REMOVED">
+      <Text>Omistajuus on poistettu onnistuneesti</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_START_POS_SET">
+      <Text>Aloituspaikka asetettu onnistuneesti</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_CLEAR_RESOURCES">
+      <Text>Selvitä resurssit</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_CLEAR_RESOURCES_HELP">
+      <Text>Poistaa kaikki resurssit kartalta</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_ADVANCED_TOOLS">
+      <Text>Edistynyt:</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_SCATTER_RESOURCES">
+      <Text>Hajauta Resurssit</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_SCATTER_RESOURCES_HELP">
+      <Text>Poistaa kaikki resurssit kartalta ja luo uudet (tämä kestää useita sekunteja)</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_STATUS_RESOURCES_CLEARED">
+      <Text>Kaikki resurssit on poistettu</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_STATUS_RESOURCES_SCATTERED">
+      <Text>Puhdistettu ja uudelleengeneroitu kaikki resurssit</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_STATUS_CANT_REDO">
+      <Text>Ei ole mitään tehtävissä uudelleen</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_STATUS_CANT_UNDO">
+      <Text>Ei ole mitään kumottavaa</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_STATUS_REDO">
+      <Text>Uudelleenteko onnistui</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_STATUS_UNDO">
+      <Text>Kumoa onnistui</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_BRUSH_LABEL">
+      <Text>Harjan koko</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_BRUSH_SMALL">
+      <Text>Pieni pensseli</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_BRUSH_SMALL_HELP">
+      <Text>Valitse pieni (1 kuusikulmio) sivellin</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_BRUSH_MEDIUM">
+      <Text>Keskikokoinen sivellin</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_BRUSH_MEDIUM_HELP">
+      <Text>Valitse keskikokoinen (7 kuusikulmiota) sivellin</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_BRUSH_LARGE">
+      <Text>Suuri pensseli</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_BRUSH_LARGE_HELP">
+      <Text>Valitse suuri (19 kuusikulmio) sivellin</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_UNDO">
+      <Text>Kumoa</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_UNDO_TOOLTIP">
+      <Text>Klikkaa peruuttaaksesi viimeisen toiminnon</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_REDO">
+      <Text>Tee uudelleen</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_REDO_TOOLTIP">
+      <Text>Klikkaa palauttaaksesi viimeisimmän peruutetun toiminnon</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_PLACEMENT_PLACE_PLOT">
+      <Text>Sijoita Ruutu</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_SELECTED_PLOT">
+      <Text>Valittu alue:</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_START_POSITION">
+      <Text>Aloitussijainti:</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_PLACE">
+      <Text>Sijainti</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_PLOT">
+      <Text>Juoni</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_MAP_EDITOR">
+      <Text>Karttaeditori</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_MAPEDIT_MODTITLE">
+      <Text>Modin nimi (vaaditaan)</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_MAPEDIT_MODDESC">
+      <Text>Modin kuvaus (pakollinen)</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_MAPEDIT_MAPTITLE">
+      <Text>Kartan nimi (vaaditaan)</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_MAPEDIT_MAPDESC">
+      <Text>Kartan kuvaus (vaaditaan)</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_MAPEDIT_ADDLDATA">
+      <Text>Modin luojan käyttöön (valinnainen)</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_MAPEDIT_DUMMYID">
+      <Text>VÄÄRENNETTY_TUNNUS</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_MAPEDIT_DUMMYTEXT">
+      <Text></Text>
+    </Row>
+    <!-- Front End Text -->
+    <Row Tag="LOC_SETUP_CREATE_MAP">
+      <Text>Luo kartta</Text>
+    </Row>
+    <Row Tag="LOC_SETUP_WORLDBUILDER_START">
+      <Text>Aloita</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_MAP_NAME">
+      <Text>Kartan nimi</Text>
+    </Row>
+    <Row Tag="LOC_SETUP_WORLDBUILDER_WORLDWRAP">
+      <Text>Maailman Kääre</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_MAP_NAME_DESC">
+      <Text>Kartan nimi. Tätä voidaan muuttaa myöhemmin.</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_MAP_MOD_TEMPLATE">
+      <Text>Kartta: {1_MapName}</Text>
+    </Row>
+    <Row Tag="LOC_GAME_MENU_RETURN_TO_WORLDBUILDER">
+      <Text>Palaa karttaan</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_MENU_NAME">
+      <Text>Valikko</Text>
+    </Row>
+    <!-- World Builder Maps -->
+    <Row Tag="LOC_MAP_WORLDBUILDER_EMPTY">
+      <Text>Tyhjä kartta</Text>
+    </Row>
+    <Row Tag="LOC_MAP_WORLDBUILDER_EMPTY_DESCRIPTION">
+      <Text>Tyhjä kangas.</Text>
+    </Row>
+    <!-- Misc strings -->
+    <Row Tag="LOC_LEADER_FREE_CITIES_NAME">
+      <Text>Vapaakaupunkien Johtaja</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_AI">
+      <Text>TEKOÄLY</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_HUMAN">
+      <Text>Ihminen</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_UNDEFINED">
+      <Text>MÄÄRITTELEMÄTÖN</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_TITLE">
+      <Text>Maailmanrakentaja</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_ERA">
+      <Text>Aikakausi</Text>
+    </Row>
+    <Row Tag="LOC_WORLDBUILDER_TOOL_ITEM_TIP">
+      <Text>Pikanäppäin: {1_KeyName}</Text>
+    </Row>
+  </EnglishText>
+</GameData>

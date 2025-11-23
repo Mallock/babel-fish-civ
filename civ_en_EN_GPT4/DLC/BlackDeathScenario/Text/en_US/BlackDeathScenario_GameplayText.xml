@@ -1,0 +1,737 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <!-- REPLACEMENTS -->
+    <Delete Tag="LOC_PRODUCTION_ITEM_DECONTAMINATE" />
+    <Delete Tag="LOC_TOOLTIP_PLOT_CONTAMINATED_TEXT" />
+    <Delete Tag="LOC_GOVERNMENT_MONARCHY_NAME" />
+    <Delete Tag="LOC_GOVT_INHERENT_BONUS_MONARCHY" />
+    <Delete Tag="LOC_HUD_CITY_PURCHASE_TILE" />
+    <Delete Tag="LOC_NOTIFICATION_UNIT_LOST_TO_RADIATION_POISONING" />
+  </LocalizedText>
+  <EnglishText>
+    <!-- REPLACEMENTS -->
+    <Row Tag="LOC_PRODUCTION_ITEM_DECONTAMINATE">
+      <Text>(Ruttoon Sairastunut)</Text>
+    </Row>
+    <Row Tag="LOC_TOOLTIP_PLOT_CONTAMINATED_TEXT">
+      <Text>[COLOR:Civ6Red]RUTTOON SAIRASTUNUT: {1_Turns} kierrosta[ENDCOLOR]</Text>
+    </Row>
+    <Row Tag="LOC_GOVERNMENT_MONARCHY_NAME">
+      <Text>Katolinen Monarkia</Text>
+    </Row>
+    <Row Tag="LOC_GOVT_INHERENT_BONUS_MONARCHY">
+      <Text>+3 [ICON_Faith] Uskoa jokaisessa kaupungissa. Bonus [ICON_Faith] Uskoa, joka on yhtä suuri kuin 50% jokaisen tuhotun vihollisyksikön voimasta.</Text>
+    </Row>
+    <Row Tag="LOC_HUD_CITY_PURCHASE_TILE">
+      <Text>Pakota Laatat</Text>
+    </Row>
+    <!-- City Names -->
+    <Row Tag="LOC_CITY_NAME_BREST">
+      <Text>Brest</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_ANGERS">
+      <Text>Viha</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_LANCASTER">
+      <Text>Lancaster</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_DUBLIN">
+      <Text>Dublinista</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_MUNICH">
+      <Text>München</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_STRASBOURG">
+      <Text>Strasbourg</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_BRANDENBURG">
+      <Text>Brandenburg</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_LEON">
+      <Text>Leijona</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_UTRECHT">
+      <Text>Utrecht</Text>
+    </Row>
+    <!-- Units -->
+    <Row Tag="LOC_UNIT_SCHOLAR_NAME">
+      <Text>Oppinut</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_SCHOLAR_DESCRIPTION">
+      <Text>Siviiliyksikkö, joka voi tutkia ruttoon sairastuneita kaupunkeja saadakseen [Icon_Science] tiedettä. Tutkijoita voi käyttää 2 kertaa. Tätä voidaan lisätä Studia Generalia -politiikan avulla.</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_PLAGUE_DOCTOR_NAME">
+      <Text>Rutto Lääkäri</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_PLAGUE_DOCTOR_DESCRIPTION">
+      <Text>Siviiliyksikkö, joka voi lyhentää ruton kestoa ruton vaivaamilla laatoilla ja palauttaa uskollisuutta kaupunkeihin. Ruttolääkäreitä voidaan käyttää 2 kertaa. Tätä voidaan lisätä Studia Generalia -politiikan avulla.</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_FLAGELLANT_NAME">
+      <Text>Ruoskija</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_FLAGELLANT_DESCRIPTION">
+      <Text>Siviiliyksikkö, joka voi saada [Icon_Faith] Uskoa, [Icon_Culture] Kulttuuria ja Lojaalisuutta ruton vaivaamista kaupungeista.</Text>
+    </Row>
+    <!-- Unit Commands -->
+    <Row Tag="LOC_UNITCOMMAND_STUDY_NAME">
+      <Text>Tutki Rutto</Text>
+    </Row>
+    <Row Tag="LOC_UNITCOMMAND_STUDY_DESCRIPTION">
+      <Text>Saat {1_Num} [ICON_Science] tiedettä.</Text>
+    </Row>
+    <Row Tag="LOC_UNITCOMMAND_STUDY_DISABLED_TT">
+      <Text>[COLOR:Civ6Red]On käytettävä ruttoon sairastuneessa kaupungissa. Ei voi käyttää kaupungissa, joka on aiemmin tutkittu.[ENDCOLOR]</Text>
+    </Row>
+    <Row Tag="LOC_UNITCOMMAND_MINISTER_NAME">
+      <Text>Sairaiden hoitaja</Text>
+    </Row>
+    <Row Tag="LOC_UNITCOMMAND_MINISTER_DESCRIPTION">
+      <Text>Vähennä tämän ruudun ruton kestoa 50%.</Text>
+    </Row>
+    <Row Tag="LOC_UNITCOMMAND_MINISTER_DISABLED_TT">
+      <Text>[COLOR:Civ6Red]On käytettävä ruttoon saastuneella ruudulla.[ENDCOLOR]</Text>
+    </Row>
+    <Row Tag="LOC_UNITCOMMAND_PACIFY_NAME">
+      <Text>Rauhoita Kaupunki</Text>
+    </Row>
+    <Row Tag="LOC_UNITCOMMAND_PACIFY_DESCRIPTION">
+      <Text>Lisää {1_Num} uskollisuutta kaupunkiin.</Text>
+    </Row>
+    <Row Tag="LOC_UNITCOMMAND_PACIFY_DISABLED_TT">
+      <Text>[COLOR:Civ6Red]On käytettävä kaupungissa.[ENDCOLOR]</Text>
+    </Row>
+    <Row Tag="LOC_UNITCOMMAND_PURGE_NAME">
+      <Text>Puhdista Synnit</Text>
+    </Row>
+    <Row Tag="LOC_UNITCOMMAND_PURGE_DESCRIPTION">
+      <Text>Saavuta {1_Num} [ICON_Faith] uskoa ja {2_Num} [ICON_Culture] kulttuuria. Lisää {3_Num} lojaalisuutta kaupunkiin. Flagellantti kuluu tämän toiminnon myötä.</Text>
+    </Row>
+    <Row Tag="LOC_UNITCOMMAND_PURGE_DISABLED_TT">
+      <Text>[COLOR:Civ6Red]On käytettävä ruttoon sairastuneessa kaupungissa.[ENDCOLOR]</Text>
+    </Row>
+    <Row Tag="LOC_UNITCOMMAND_HOLY_FERVOR_NAME">
+      <Text>Pyhä Innostus</Text>
+    </Row>
+    <Row Tag="LOC_UNITCOMMAND_HOLY_FERVOR_DESCRIPTION">
+      <Text>Käytä {1_Num} [ICON_Faith] uskoa palauttaaksesi tämän yksikön liikkumis- ja hyökkäyspisteet. Voi käyttää vain kerran vuorossa.</Text>
+    </Row>
+    <Row Tag="LOC_UNITCOMMAND_HOLY_FERVOR_DISABLED_TT">
+      <Text>[COLOR:Civ6Red]Voi käyttää vain liikkumisen tai toiminnon jälkeen.[ENDCOLOR]</Text>
+    </Row>
+    <!-- Unit Abilities -->
+    <Row Tag="LOC_ABILITY_TEUTONIC_KNIGHT_NAME">
+      <Text>Ristiretkeläisen Innokkuus</Text>
+    </Row>
+    <Row Tag="LOC_ABILITY_TEUTONIC_KNIGHT_DESCRIPTION">
+      <Text>+8 [ICON_Strength] Taisteluvoimaa vihollisen alueella.</Text>
+    </Row>
+    <Row Tag="LOC_COMBAT_PREVIEW_SCENARIO_ABILITY_TEUTONIC_KNIGHT_STRENGTH_ENEMY_TERRITORY_DESCRIPTION">
+      <Text>+{1_Amount} taisteluvoimaa vihollisalueella.</Text>
+    </Row>
+    <!-- Districts -->
+    <Row Tag="LOC_DISTRICT_WALLED_QUARTER_NAME">
+      <Text>Muurattu Kaupunginosa</Text>
+    </Row>
+    <Row Tag="LOC_DISTRICT_WALLED_QUARTER_DESCRIPTION">
+      <Text>15% mahdollisuus välttää ruton aiheuttamia kuolemia joka vuoro.</Text>
+    </Row>
+    <Row Tag="LOC_DISTRICT_THEATER_CULTURE">
+      <Text>+{1_num} [ICON_Culture] Kulttuuria vierekkäisestä teatterialueesta.</Text>
+    </Row>
+    <Row Tag="LOC_DISTRICT_COMMERCIAL_GOLD">
+      <Text>+{1_num} [ICON_Gold] Kultaa vierekkäisestä kaupallisen keskuksen alueelta.</Text>
+    </Row>
+    <Row Tag="LOC_DISTRICT_HOLY_SITE_FAITH">
+      <Text>+{1_num} [ICON_Faith] Uskoa viereisestä Pyhä alue -kaupunginosasta.</Text>
+    </Row>
+    <Row Tag="LOC_DISTRICT_CAMPUS_SCIENCE">
+      <Text>+{1_num} [ICON_Science] tiedettä viereisestä Kampus-alueesta.</Text>
+    </Row>
+    <!-- Buildings -->
+    <Row Tag="LOC_BUILDING_GUILDHALL_NAME">
+      <Text>Kiltahalli</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_MASS_GRAVE_NAME">
+      <Text>Joukkohauta</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_MASS_GRAVE_DESCRIPTION">
+      <Text>Vähennä ruton kestoa tässä kaupungissa 2 vuorolla (vähintään 1 vuoroon).</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SCENARIO_SEWER_DESCRIPTION">
+      <Text>20% mahdollisuus välttää ruton aiheuttamia kuolemia joka vuoro.</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_PLAGUE_HOSPITAL_NAME">
+      <Text>Ruttoinen sairaala</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_PLAGUE_HOSPITAL_DESCRIPTION">
+      <Text>+50% [ICON_Production] tuotantoa rakentaessasi Tieteilijöitä ja Ruttotohtoreita.</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_KEEP_NAME">
+      <Text>Säilytä</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_KEEP_DESCRIPTION">
+      <Text>Vähennä ruton kestoa tässä kaupungissa 1 vuorolla (vähintään 1 vuoron verran).</Text>
+    </Row>
+    <!-- Techs -->
+    <Row Tag="LOC_TECH_SCENARIO_CIVIL_ENGINEERING_NAME">
+      <Text>Siviilitekniikka</Text>
+    </Row>
+    <Row Tag="LOC_TECH_SCENARIO_MEDICINE_NAME">
+      <Text>Lääketiede</Text>
+    </Row>
+    <Row Tag="LOC_TECH_SCENARIO_INVENTION_NAME">
+      <Text>Keksintö</Text>
+    </Row>
+    <Row Tag="LOC_TECH_SCENARIO_INVENTION_DESCRIPTION">
+      <Text>Voita skenaario.</Text>
+    </Row>
+    <!-- Civics -->
+    <Row Tag="LOC_CIVIC_SCENARIO_FEUDALISM_DESCRIPTION">
+      <Text>+1 [ICON_Food] Ruoka Farm-parannuksista.</Text>
+    </Row>
+    <Row Tag="LOC_CIVIC_SCENARIO_WAGE_REFORM_NAME">
+      <Text>Palkkauudistus</Text>
+    </Row>
+    <Row Tag="LOC_CIVIC_SCENARIO_HIGHER_LEARNING_NAME">
+      <Text>Korkeampi Oppiminen</Text>
+    </Row>
+    <Row Tag="LOC_CIVIC_SCENARIO_LABOR_ECONOMY_NAME">
+      <Text>Työvoiman talous</Text>
+    </Row>
+    <Row Tag="LOC_CIVIC_SCENARIO_URBANIZATION_NAME">
+      <Text>Kaupungistuminen</Text>
+    </Row>
+    <Row Tag="LOC_CIVIC_SCENARIO_MIDDLE_CLASS_NAME">
+      <Text>Keskiluokka</Text>
+    </Row>
+    <Row Tag="LOC_CIVIC_SCENARIO_MIDDLE_CLASS_DESCRIPTION">
+      <Text>Voita skenaario.</Text>
+    </Row>
+    <!-- Policies -->
+    <Row Tag="LOC_SCENARIO_POLICY_CHIVALRY_DESCRIPTION">
+      <Text>+50% [ICON_Production] tuotanto sotilasyksiköille.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_POLICY_SERFDOM_DESCRIPTION">
+      <Text>Maatilat ja plantaasit saavat +1 [ICON_Food] ruokaa.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_POLICY_TOWN_CHARTERS_DESCRIPTION">
+      <Text>+100% Kauppakeskittymän alueelliset lisäedut.</Text>
+    </Row>
+    <Row Tag="LOC_SCENARIO_POLICY_MERITOCRACY_DESCRIPTION">
+      <Text>+100% kampusaluetta ympäröivien bonusten lisäys.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_FEALTY_NAME">
+      <Text>Uskollisuus</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_FEALTY_DESCRIPTION">
+      <Text>+50% [ICON_Production] tuotantoa siviiliyksiköille.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_UNDERCLASS_NAME">
+      <Text>Kaupunkilainen alaluokka</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_UNDERCLASS_DESCRIPTION">
+      <Text>+2 [ICON_Gold] kultaa ja +2 [ICON_Faith] uskoa kaikissa kaupungeissa.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_STUDIA_GENERALIA_NAME">
+      <Text>Yleiset opinnot</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_STUDIA_GENERALIA_DESCRIPTION">
+      <Text>Vastakoulutetut tiedemiehet saavat 2 ylimääräistä latausta. Vastakoulutetut ruttolääkärit saavat 1 ylimääräisen latauksen.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_COTTAGE_INDUSTRIES_NAME">
+      <Text>Mökkiteollisuus</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_COTTAGE_INDUSTRIES_DESCRIPTION">
+      <Text>+3 [ICON_Gold] kultaa Työpaja-rakennuksista.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_SKILLED_TRADES_NAME">
+      <Text>Ammattitaitoiset Käsityöläiset</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_SKILLED_TRADES_DESCRIPTION">
+      <Text>+100% teollisuusalueen läheisyysbonukset.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_PUBLIC_SERVANTS_NAME">
+      <Text>Julkiset Palvelijat</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_PUBLIC_SERVANTS_DESCRIPTION">
+      <Text>50% alennus, kun ostat rakennuksia ja siviiliyksiköitä [ICON_Gold] kullalla.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_SPECIALIZATION_NAME">
+      <Text>Erikoistuminen</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_SPECIALIZATION_DESCRIPTION">
+      <Text>+4 [ICON_Production] tuotantoa tehdasrakennuksista.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_COMMERCIAL_LEAGUE_NAME">
+      <Text>Kaupallinen Liiga</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_COMMERCIAL_LEAGUE_DESCRIPTION">
+      <Text>+4 [ICON_Gold] kultaa Giljhalli-rakennuksista.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_INDENTURE_NAME">
+      <Text>Velkakirja</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_INDENTURE_DESCRIPTION">
+      <Text>Parannuksilla varustettuja tontteja voidaan käyttää ruton vaivaamina.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_LABOR_MARKET_NAME">
+      <Text>Työmarkkinat</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_LABOR_MARKET_DESCRIPTION">
+      <Text>+1 [ICON_Housing] asumista per alue, +2 [ICON_Gold] kultaa kaikissa kaupungeissa.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_CIVIL_QUARANTINE_NAME">
+      <Text>Siviilikaranteeni</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_CIVIL_QUARANTINE_DESCRIPTION">
+      <Text>+2 [ICON_Science] tiedettä kampusalueista. Ruttoon sairastuneilla kaupungeilla on 10% mahdollisuus välttää [ICON_Citizen] väestön väheneminen joka vuoro.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_POGROM_NAME">
+      <Text>Joukkomurha</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_POGROM_DESCRIPTION">
+      <Text>+2 [ICON_Culture] kulttuuria, +4 [ICON_Gold] kultaa kaikissa kaupungeissa.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_PATRONAGE_NAME">
+      <Text>Suojelu</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_PATRONAGE_DESCRIPTION">
+      <Text>+100% Teatteriaukion alueen vierekkäisyysbonukset.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_NOBLESSE_OBLIGE_NAME">
+      <Text>Aatelisvelvollisuus</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_NOBLESSE_OBLIGE_DESCRIPTION">
+      <Text>Yksikköjen ylläpidon kustannukset vähenevät 1 [ICON_Gold] kullalla vuoron per yksikkö.</Text>
+    </Row>
+    <!-- Misc -->
+    <Row Tag="LOC_SCENARIO_GOVT_INHERENT_BONUS_MONARCHY">
+      <Text>Ei mitään.</Text>
+    </Row>
+    <!-- ************************************************ -->
+    <!-- UI -->
+    <!-- ************************************************ -->
+    <!-- HUD -->
+    <Row Tag="LOC_SCENARIO_HUD_CHARGES">
+      <Text>Maksut</Text>
+    </Row>
+    <Row Tag="LOC_FLYOVER_PLAGUE_POS">
+      <Text>[COLOR:FoodDark]+{1_Num} Rutto[ENDCOLOR]</Text>
+    </Row>
+    <Row Tag="LOC_FLYOVER_PLAGUE">
+      <Text>[COLOR:FoodDark]{1_Num} Rutto[ENDCOLOR]</Text>
+    </Row>
+    <Row Tag="LOC_FLYOVER_LOYALTY_POS">
+      <Text>[COLOR:Happiness]+{1_Num} uskollisuutta[ENDCOLOR]</Text>
+    </Row>
+    <Row Tag="LOC_FLYOVER_LOYALTY">
+      <Text>[COLOR:Happiness]{1_Num} Uskollisuus[ENDCOLOR]</Text>
+    </Row>
+    <Row Tag="LOC_FLYOVER_HOLY_FERVOR">
+      <Text>[COLOR_FLOAT_FAITH] Pyhä Innokkuus![ENDCOLOR]</Text>
+    </Row>
+    <Row Tag="LOC_GOVT_PAPAL_SLOT_NAME">
+      <Text>Paavin politiikka</Text>
+    </Row>
+    <Row Tag="LOC_GOVT_PAPAL_SLOT_DESC">
+      <Text>Ylläpito: {1_Num} [ICON_Faith] uskoa per vuoro</Text>
+    </Row>
+    <Row Tag="LOC_GOVT_PAPAL_SLOT_FAITH_TT">
+      <Text>{1_Num} Paavin politiikasta</Text>
+    </Row>
+    <Row Tag="LOC_PLOTINFO_COERCE_LABEL">
+      <Text>Pakota ({1_Num} [ICON_Gold] Kultaa)</Text>
+    </Row>
+    <Row Tag="LOC_PLOTINFO_COERCE_TT">
+      <Text>Pakota tämä ruutu {1_NumTurns} vuoroksi. Pakotettuja ruutuja voidaan työskennellä, parantaa tai rakentaa normaalisti, vaikka ne olisivat ruton vaivaamia.</Text>
+    </Row>
+    <Row Tag="LOC_PLOTINFO_YOU_NEED_MORE_GOLD_TO_COERCE">
+      <Text>Tarvitset {1_num} lisää [ICON_Gold] kultaa, jotta voit pakottaa tämän ruudun.</Text>
+    </Row>
+    <Row Tag="LOC_PLOTINFO_COERCED_TURNS_LABEL">
+      <Text>Pakotettu: {1_Num} Vuoroa</Text>
+    </Row>
+    <Row Tag="LOC_HUD_PLAGUE_LENS">
+      <Text>Rutto</Text>
+    </Row>
+    <Row Tag="LOC_HUD_PLAGUE_LENS_TT">
+      <Text>Näyttää mustan surman saastuttamat ruudut (mustat ruudut ovat huippuinfektiotilassa, valkoiset ruudut ovat lähellä toipumista infektiosta).</Text>
+    </Row>
+    <Row Tag="LOC_HUD_PLAGUE_LENS_KEY_MIN">
+      <Text>Rutto Läsnä</Text>
+    </Row>
+    <Row Tag="LOC_HUD_PLAGUE_LENS_KEY_MAX">
+      <Text>Ruttoepidemia</Text>
+    </Row>
+    <!-- Notifications -->
+    <Row Tag="LOC_BLACKDEATH_NOTIFICATION_PLAGUE_RUMOR_MESSAGE">
+      <Text>Vitsaus Huhu</Text>
+    </Row>
+    <Row Tag="LOC_BLACKDEATH_NOTIFICATION_PLAGUE_RUMOR_SUMMARY">
+      <Text>On saatu tieto, että Musta Surma saattaa olla läsnä kaupungissa {1_CityName}.</Text>
+    </Row>
+    <Row Tag="LOC_BLACKDEATH_NOTIFICATION_PLAGUE_OUTBREAK_MESSAGE">
+      <Text>Kulkutautiepidemia!</Text>
+    </Row>
+    <Row Tag="LOC_BLACKDEATH_NOTIFICATION_PLAGUE_OUTBREAK_SUMMARY">
+      <Text>Musta Surma on saapunut kaupunkiimme {1_CityName}!</Text>
+    </Row>
+    <Row Tag="LOC_BLACKDEATH_NOTIFICATION_FRANCE_PAPAL_SLOT_SUMMARY">
+      <Text>Meillä ei ole tarpeeksi [ICON_Faith] Uskoa ylläpitääksemme Paavillisen politiikkapaikan käyttöä.</Text>
+    </Row>
+    <Row Tag="LOC_BLACKDEATH_NOTIFICATION_FRANCE_PAPAL_SLOT_MESSAGE">
+      <Text>Paavin politiikka hylätty!</Text>
+    </Row>
+    <Row Tag="LOC_NOTIFICATION_UNIT_LOST_TO_RADIATION_POISONING">
+      <Text>Olet menettänyt {1_UnitName} ruton vuoksi.</Text>
+    </Row>
+    <!-- Victory Conditions -->
+    <Row Tag="LOC_WORLD_RANKINGS_BLACKDEATH_SCENARIO_RULES">
+      <Text>In this scenario you must guide your Medieval civilization through the infamous Black Death, keeping its cultural and scientific efforts alive as the population suffers death and despair. To win, you must unlock either the final Technology (Invention) or the final Civic (The Middle Class), sowing the seed of the Enlightenment to come.[NEWLINE][NEWLINE]THE PLAGUE[NEWLINE][NEWLINE]Over 85 turns the Black Death will sweep across the continent in waves. It originates in port cities in every nation and spreads outward across the landscape. It can spread to any land tile except Mountains, and will spread more easily to cities, roads, Coasts that contain Harbor districts, and rural improvements. When the plague arrives in a tile it becomes [COLOR:Red]Plague-Stricken[ENDCOLOR] for a number of turns. When the turns are up the tile will recover, but while plague-stricken it suffers the following effects:[NEWLINE][NEWLINE][COLOR:Red][ICON_BULLET]Plague-stricken tiles cannot be worked by citizens, cannot be improved or repaired, and cannot be used to construct districts or add buildings if a district already exists[NEWLINE][NEWLINE][ICON_BULLET]If the tile is a city center, there is a high chance one population will die each turn the plague remains. This chance can be reduced by constructing certain buildings or using certain government policies[NEWLINE][NEWLINE][ICON_BULLET]Units that end their turn on a plague-stricken tiles suffer 20 damage[ENDCOLOR][NEWLINE][NEWLINE]To combat the Black Death, look to preserve your cities' power to keep working through the calamity. Build essential districts while your citizens are able. Keep your [ICON_Gold] Gold and [ICON_Faith] Faith reserves high to purchase buildings and units when your cities are crippled. Establish centers of science and culture early and protect them as best you can. When Plague Doctors become available, use them to safeguard your most vulnerable areas or shore up the Loyalty of cities that are wavering.[NEWLINE][NEWLINE]Difficulty affects [ICON_GOLD] Gold and [ICON_FAITH] Faith.</Text>
+    </Row>
+    <Row Tag="LOC_VICTORY_BLACKDEATH_REQUIRES_PLAYER_HAS_FINAL_CIVIC_PROGRESS">
+      <Text>Kansalaisuudet: {NumCompleted}/{NumTotal} (~{EstimatedTurns}[ICON_Turn])</Text>
+    </Row>
+    <Row Tag="LOC_VICTORY_BLACKDEATH_REQUIRES_PLAYER_HAS_FINAL_TECH_PROGRESS">
+      <Text>Teknologiat: {NumCompleted}/{NumTotal} ( ~{EstimatedTurns}[ICON_Turn])</Text>
+    </Row>
+    <Row Tag="LOC_WORLD_RANKINGS_VICTORY_BLACKDEATH_SCENARIO">
+      <Text>{1_CompletedCivics}/{2_TotalCivics} Sivistystä, {3_CompletedTechs}/{4_TotalTechs} Teknologiaa</Text>
+    </Row>
+    <!-- Tooltips -->
+    <Row Tag="LOC_CITY_BANNER_PLAGUE_TT">
+      <Text>Tämä kaupunki on kärsinyt rutosta. Se menettää uskollisuutta ja mahdollisesti [ICON_Citizen] väestöä joka vuoro, jonka rutto jatkuu.</Text>
+    </Row>
+    <Row Tag="LOC_DISTRICT_CULTURE_THEATER">
+      <Text>+{1_num} [ICON_Culture] Kulttuuria viereisestä teatterista.</Text>
+    </Row>
+    <Row Tag="LOC_DISTRICT_GOLD_COMMERCIAL_HUB">
+      <Text>+{1_num} [ICON_Gold] kultaa viereisestä kauppakeskuksesta.</Text>
+    </Row>
+    <Row Tag="LOC_DISTRICT_FAITH_HOLY_SITE">
+      <Text>+{1_num} [ICON_Faith] Uskoa viereisestä Pyhäkköpaikasta.</Text>
+    </Row>
+    <Row Tag="LOC_DISTRICT_SCIENCE_CAMPUS">
+      <Text>+{1_num} [ICON_Science] tiedettä viereisestä kampuksesta.</Text>
+    </Row>
+    <!--Historic Rankings-->
+    <Row Tag="LOC_BLACKDEATH_SCENARIO_ENDGAME_RANK_1_NAME">
+      <Text>Ilman Virhettä</Text>
+    </Row>
+    <Row Tag="LOC_BLACKDEATH_SCENARIO_ENDGAME_RANK_1_QUOTE">
+      <Text>Ja jos pappi tulee sisään ja katsoo sitä ja huomaa, että vitsaus ei ole levinnyt talossa sen jälkeen, kun talo oli rapattu: silloin pappi julistaa talon puhtaaksi, koska vitsaus on parantunut.</Text>
+    </Row>
+    <Row Tag="LOC_BLACKDEATH_SCENARIO_ENDGAME_RANK_2_NAME">
+      <Text>Ruttolääkäri</Text>
+    </Row>
+    <Row Tag="LOC_BLACKDEATH_SCENARIO_ENDGAME_RANK_2_QUOTE">
+      <Text>Sillä, kuten kaikissa muissa taiteissa, niiden harjoittajat eroavat paljon toisistaan taidossa ja tiedossa, samoin on asianlaita lääketieteen kanssa.</Text>
+    </Row>
+    <Row Tag="LOC_BLACKDEATH_SCENARIO_ENDGAME_RANK_3_NAME">
+      <Text>Kolmas Sääty</Text>
+    </Row>
+    <Row Tag="LOC_BLACKDEATH_SCENARIO_ENDGAME_RANK_3_QUOTE">
+      <Text>Leipureita ja panimomestareita,/ja monia lihakauppiaita;/Villan kutojia,/ja pellavakankaiden kutojia,/vaattureita ja seppiä,/ja markkinoiden tullimiehiä,/muurareita ja kaivostyöläisiä,/ja monia muita ammatteja.</Text>
+    </Row>
+    <Row Tag="LOC_BLACKDEATH_SCENARIO_ENDGAME_RANK_4_NAME">
+      <Text>Filosofi</Text>
+    </Row>
+    <Row Tag="LOC_BLACKDEATH_SCENARIO_ENDGAME_RANK_4_QUOTE">
+      <Text>Vaikka niitä asioita, jotka ovat ihmisen tiedon ulkopuolella, ei voida etsiä ihmisen järjen avulla, ne on kuitenkin hyväksyttävä uskon kautta, kun Jumala on ne paljastanut.</Text>
+    </Row>
+    <Row Tag="LOC_BLACKDEATH_SCENARIO_ENDGAME_RANK_5_NAME">
+      <Text>Kerjäläinen</Text>
+    </Row>
+    <Row Tag="LOC_BLACKDEATH_SCENARIO_ENDGAME_RANK_5_QUOTE">
+      <Text>Löysin sieltä veljet, / Kaikki neljä järjestystä, / Saarnaavat kansalle / heidän omaksi hyödykseen</Text>
+    </Row>
+    <Row Tag="LOC_BLACKDEATH_SCENARIO_ENDGAME_RANK_6_NAME">
+      <Text>Rotanpyytäjä</Text>
+    </Row>
+    <Row Tag="LOC_BLACKDEATH_SCENARIO_ENDGAME_RANK_6_QUOTE">
+      <Text>Miksi koiralla, hevosella, rotalla olisi elämää, mutta sinulla ei lainkaan hengähdystä?</Text>
+    </Row>
+    <Row Tag="LOC_BLACKDEATH_SCENARIO_ENDGAME_RANK_7_NAME">
+      <Text>Hautausmaan työntekijä</Text>
+    </Row>
+    <Row Tag="LOC_BLACKDEATH_SCENARIO_ENDGAME_RANK_7_QUOTE">
+      <Text>...mihin tahansa hautaan he ensimmäisenä löysivät vapaana, vailla liian pitkää tai liian muodollista seremoniaa.</Text>
+    </Row>
+    <Row Tag="LOC_BLACKDEATH_SCENARIO_ENDGAME_RANK_8_NAME">
+      <Text>Ruoskija</Text>
+    </Row>
+    <Row Tag="LOC_BLACKDEATH_SCENARIO_ENDGAME_RANK_8_QUOTE">
+      <Text>Pyhä Jeesus Herra, suokaa heille lepo.</Text>
+    </Row>
+    <!-- Popup Events -->
+    <Row Tag="LOC_POPUP_SCENARIO_GENERIC_WHICH_PATH">
+      <Text>Minkä polun valitset?</Text>
+    </Row>
+    <!-- A New Plague Appears (Intro) -->
+    <Row Tag="LOC_POPUP_SCENARIO_PLAGUE_APPEARS_TITLE">
+      <Text>Uusi Sairaus Ilmestyy</Text>
+    </Row>
+    <Row Tag="LOC_POPUP_SCENARIO_PLAGUE_APPEARS_DESCRIPTION">
+      <Text>Huhuja on levinnyt, että tappava tauti on puhjennut Välimeren vilkkaissa satamissa. Se saattaa jo olla matkalla sinun rannoillesi kauppalaivojen ruumoissa ja vaunujen selässä.</Text>
+    </Row>
+    <Row Tag="LOC_POPUP_SCENARIO_PLAGUE_APPEARS_EFFECT">
+      <Text>Tarkkaile teitä ja satamia ensimmäisten taudinpurkausten varalta. Sinun on liikuttava nopeasti epidemian leviämisen estämiseksi.</Text>
+    </Row>
+    <!-- Outbreak! -->
+    <Row Tag="LOC_POPUP_SCENARIO_OUTBREAK_TITLE">
+      <Text>Epidemia!</Text>
+    </Row>
+    <Row Tag="LOC_POPUP_SCENARIO_OUTBREAK_DESCRIPTION">
+      <Text>Rutto on saapunut [COLOR:Civ6Yellow]{1_CityName}[ENDCOLOR]! Se ei ole enää pelkkä huhu, vaan tauti on nyt meidän keskuudessamme ja väestö vajoaa kauhuun ja paniikkiin.</Text>
+    </Row>
+    <Row Tag="LOC_POPUP_SCENARIO_OUTBREAK_EFFECT">
+      <Text>Kuolleiden määrältä ei ehkä voi välttyä, mutta meidän on silti pidettävä kaupunki vakaana samalla kun hidastamme taudin leviämistä entisestään.</Text>
+    </Row>
+    <Row Tag="LOC_POPUP_SCENARIO_OUTBREAK_REPEAT_DESCRIPTION">
+      <Text>Kulkutauti on saapunut [COLOR:Civ6Yellow]{1_CityName}[ENDCOLOR]!</Text>
+    </Row>
+    <Row Tag="LOC_POPUP_SCENARIO_OUTBREAK_REPEAT_EFFECT">
+      <Text>Kuten aikaisemmissa epidemioissa, tämä kaupunki halvaantuu, kun sen ruudut ja alueet muuttuvat työskentelemättömiksi ja väkiluku laskee. Ole tietoinen nälänhädän ja uskollisuuden menetyksen uhasta.</Text>
+    </Row>
+    <!-- The Nobility Flees -->
+    <Row Tag="LOC_POPUP_SCENARIO_NOBILITY_FLEES_TITLE">
+      <Text>Aatelisto Pakenee</Text>
+    </Row>
+    <Row Tag="LOC_POPUP_SCENARIO_NOBILITY_FLEES_DESCRIPTION">
+      <Text>Varakkaat maanomistajat syyttävät miasmaa - pahanhajuisia höyryjä, jotka leviävät tiheissä kaupungeissa - tappavasta taudista. He pakenivat joukoittain maaseudun kartanoihinsa, ottavat palvelijansa mukaansa ja jättävät kadut köyhille ja kodittomille.</Text>
+    </Row>
+    <Row Tag="LOC_POPUP_SCENARIO_NOBILITY_FLEES_EFFECT">
+      <Text>Pelko ajaa joitain väestöryhmiä kohti kaupunkejasi ja toisia niistä pois. Uudet politiikat antavat sinulle mahdollisuuden valita, mitä tukea.</Text>
+    </Row>
+    <!-- False Cures, Empty Promises -->
+    <Row Tag="LOC_POPUP_SCENARIO_FALSE_CURES_TITLE">
+      <Text>Vääriä Parannuskeinoja, Tyhjiä Lupauksia</Text>
+    </Row>
+    <Row Tag="LOC_POPUP_SCENARIO_FALSE_CURES_DESCRIPTION">
+      <Text>Monet väittävät omaavansa voiman tai tiedon ruton pysäyttämiseksi. Mutta olivatpa he huijareita, pappeja, lääkäreitä tai kuninkaita, rutto uhmaa heitä kaikkia. Ihmiset ovat epätoivoisia ja vailla vastauksia.</Text>
+    </Row>
+    <Row Tag="LOC_POPUP_SCENARIO_FALSE_CURES_EFFECT">
+      <Text>Uudet politiikat antavat sinun ottaa käyttöön rajumpia keinoja helpottamaan kansalaisten mieltä.</Text>
+    </Row>
+    <!-- We All Fall Down -->
+    <Row Tag="LOC_POPUP_SCENARIO_ALL_FALL_DOWN_TITLE">
+      <Text>Me kaikki kaadumme</Text>
+    </Row>
+    <Row Tag="LOC_POPUP_SCENARIO_ALL_FALL_DOWN_DESCRIPTION">
+      <Text>Rutto ja sen synkkä korjuu peittävät maan. Kaikkialla, minne kansasi kääntyy, kuolema kohtaa heidät. Mikä on ponnistelujen arvo, kun sekä korkeat että matalat, rikkaat ja köyhät kaatuvat samalla tavalla?</Text>
+    </Row>
+    <Row Tag="LOC_POPUP_SCENARIO_ALL_FALL_DOWN_EFFECT">
+      <Text>-30% [ICON_Food] Kasvu, -3 [ICON_Production] Tuotanto, -3 [ICON_Gold] Kultaa ja -3 [ICON_Faith] Uskoa kaikissa kaupungeissa.</Text>
+    </Row>
+    <!-- Sick in Body and Soul -->
+    <Row Tag="LOC_POPUP_SCENARIO_SICK_IN_BODY_TITLE">
+      <Text>Sairas Ruumiiltaan ja Sielultaan</Text>
+    </Row>
+    <Row Tag="LOC_POPUP_SCENARIO_SICK_IN_BODY_DESCRIPTION">
+      <Text>Tauti pyyhkii kansakunnan yli, mullistaen vakauden ja perinteet, joihin yhteiskuntamme on nojannut vuosikymmenten ajan. Vallassa olevat näyttävät esimerkkiä siitä, miten reagoida murentuvaan sosiaaliseen järjestykseen.</Text>
+    </Row>
+    <Row Tag="LOC_POPUP_SCENARIO_SICK_IN_BODY_CHOICE_A">
+      <Text>Harjoittele katumusta</Text>
+    </Row>
+    <Row Tag="LOC_POPUP_SCENARIO_SICK_IN_BODY_CHOICE_A_EFFECT">
+      <Text>-2 [ICON_Production] Tuotanto, +3 [ICON_Faith] Usko kaikissa kaupungeissa</Text>
+    </Row>
+    <Row Tag="LOC_POPUP_SCENARIO_SICK_IN_BODY_CHOICE_B">
+      <Text>Omaksu irstailu</Text>
+    </Row>
+    <Row Tag="LOC_POPUP_SCENARIO_SICK_IN_BODY_CHOICE_B_EFFECT">
+      <Text>-20% [ICON_Food] Kasvu, +3 [ICON_Gold] Kultaa kaikissa kaupungeissa</Text>
+    </Row>
+    <!-- Physician, Heal Thyself -->
+    <Row Tag="LOC_POPUP_SCENARIO_HEAL_THYSELF_TITLE">
+      <Text>Lääkäri, paranna itsesi</Text>
+    </Row>
+    <Row Tag="LOC_POPUP_SCENARIO_HEAL_THYSELF_DESCRIPTION">
+      <Text>Kun kuolleiden määrä kasvaa, ihmiset hakevat apua luotettavilta viranomaisilta. Monet vetoavat siihen, että tiede on ratkaisu ja haluavat palkata lääkäreitä hoitamaan sairastuneita. Toiset ajautuvat fanatismiin ja vaativat sovitusta rukoillakseen Jumalaa lopettamaan ruton.</Text>
+    </Row>
+    <Row Tag="LOC_POPUP_SCENARIO_HEAL_THYSELF_CHOICE_A">
+      <Text>Hoida Sairaita</Text>
+    </Row>
+    <Row Tag="LOC_POPUP_SCENARIO_HEAL_THYSELF_CHOICE_B">
+      <Text>Häpeä syntistä</Text>
+    </Row>
+    <!-- The End of the World -->
+    <Row Tag="LOC_POPUP_SCENARIO_END_OF_THE_WORLD_TITLE">
+      <Text>Maailman Loppu</Text>
+    </Row>
+    <Row Tag="LOC_POPUP_SCENARIO_END_OF_THE_WORLD_DESCRIPTION">
+      <Text>Kuolonuhrien määrä kasvaa käsittämättömäksi. Usko sekä kirkkoon että valtioon murenee epätoivon vallitessa. Yhteiskunta ei voi jatkua entisellään - muutos on väistämätön.</Text>
+    </Row>
+    <Row Tag="LOC_POPUP_SCENARIO_END_OF_THE_WORLD_CHOICE_A">
+      <Text>Antaudu Jumalalle</Text>
+    </Row>
+    <Row Tag="LOC_POPUP_SCENARIO_END_OF_THE_WORLD_CHOICE_A_EFFECT">
+      <Text>-3 kaikista tuotoksista paitsi [ICON_Faith] Usko kaikissa kaupungeissa</Text>
+    </Row>
+    <Row Tag="LOC_POPUP_SCENARIO_END_OF_THE_WORLD_CHOICE_B">
+      <Text>Luopua Jumalasta</Text>
+    </Row>
+    <Row Tag="LOC_POPUP_SCENARIO_END_OF_THE_WORLD_CHOICE_B_EFFECT">
+      <Text>-10 [ICON_Faith] Uskoa kaikissa kaupungeissa</Text>
+    </Row>
+    <!-- Is This God's Judgement? -->
+    <Row Tag="LOC_POPUP_SCENARIO_GODS_JUDGEMENT_TITLE">
+      <Text>Onko tämä Jumalan tuomio?</Text>
+    </Row>
+    <Row Tag="LOC_POPUP_SCENARIO_GODS_JUDGEMENT_DESCRIPTION">
+      <Text>Kuolleet täyttävät kaupungit ja ylittävät hautausmaiden rajat. Jopa kaikkein konservatiivisimmat todistavat tuhoa ja miettivät, onko maailman pahuus viimein ansainnut jumalallisen rangaistuksen.</Text>
+    </Row>
+    <Row Tag="LOC_POPUP_SCENARIO_GODS_JUDGEMENT_CHOICE_A">
+      <Text>Henkemme ovat uupuneita</Text>
+    </Row>
+    <Row Tag="LOC_POPUP_SCENARIO_GODS_JUDGEMENT_CHOICE_A_EFFECT">
+      <Text>-1 [ICON_Culture] Kulttuuria, -1 [ICON_Faith] Uskoa kaikissa kaupungeissa</Text>
+    </Row>
+    <Row Tag="LOC_POPUP_SCENARIO_GODS_JUDGEMENT_CHOICE_B">
+      <Text>Ponnistelumme ovat turhia</Text>
+    </Row>
+    <Row Tag="LOC_POPUP_SCENARIO_GODS_JUDGEMENT_CHOICE_B_EFFECT">
+      <Text>-1 [ICON_Science] Tiede, -10% [ICON_Food] Kasvu kaikissa kaupungeissa</Text>
+    </Row>
+    <!-- ************************************************ -->
+    <!-- CIVILOPEDIA -->
+    <!-- ************************************************ -->
+    <!--Units-->
+    <Row Tag="LOC_PEDIA_UNITS_PAGE_UNIT_SCHOLAR_CHAPTER_HISTORY_PARA_1">
+      <Text>Ennen mustaa surmaa Euroopassa kukoisti oppiminen ja koulutus, ja yliopiston nousu tarkoitti uuden, opiskeluun omistautuneen sivistyneen ammattilaisluokan syntymistä. Jotkut tutkijat keskittyivät käytännön asioihin, kuten lakiin, mutta yhä useammat alkoivat pohtia tiedon luonteen ja luonnonfilosofian kysymyksiä, mikä raivasi tietä varhaiselle renessanssille.</Text>
+    </Row>
+    <Row Tag="LOC_PEDIA_UNITS_PAGE_UNIT_PLAGUE_DOCTOR_CHAPTER_HISTORY_PARA_1">
+      <Text>Yksi synkimmistä hahmoista mustan surman aikana on ruttolääkäri, jolla on kammottava nokkamainen naamio, pitkät asut ja sauva. Nokkamaisen naamion kärjessä olisi pussi aromaattisia yrttejä (väärin uskottiin, että makea tuoksu karkottaisi ruton). Ruttolääkäri kutsuttaisiin paikalle, kun potilasta (tai kuollutta ruumista) epäiltiin ruton saaneeksi. Hän käyttäisi keppiään tai sauvaansa tutkiakseen potilasta koskematta heihin, jotta hän voi todentaa tapauksen tai vapauttaa potilaan</Text>
+    </Row>
+    <Row Tag="LOC_PEDIA_UNITS_PAGE_UNIT_FLAGELLANT_CHAPTER_HISTORY_PARA_1">
+      <Text>Uskonnollisesti latautuneessa myöhäiskeskiajan maailmassa ruttoa pidettiin jumalallisena rangaistuksena ihmiskunnan synneistä. Jotkut ihmisryhmät ryhtyivät tekemään äärimmäisiä julkisia katumusharjoituksia syntisen ihmiskunnan puolesta, kulkivat maan halki ja ruoskivat - tai "piiskasivat" - itseään, josta käytännöstä nimi juontaa juurensa. Aluksi näillä näytöksillä oli (ainakin hiljainen) kirkollisten viranomaisten suostumus, mutta kun käytäntö muuttui äärimmäiseksi, kirkolliset viranomaiset tuomitsivat sen. Tämä ei päättänyt piiskaamisen käytäntöä eikä piiskaajien kulkueita.</Text>
+    </Row>
+    <Row Tag="LOC_PEDIA_UNITS_PAGE_UNIT_TEUTONIC_KNIGHT_CHAPTER_HISTORY_PARA_1">
+      <Text>Yksi Euroopan uskonnollisista ritarikunnista, Teutoniritarit suorittivat Pohjoisen ristiretken Baltian alueen pakanallisia heimoja vastaan. He olivat erityisen tunnettuja aggressiivisuudestaan, joustamattomuudestaan, vauraudestaan ja karusta elämäntylistään, jopa ristiretkijärjestöjen mittapuulla.</Text>
+    </Row>
+    <!--Districts-->
+    <Row Tag="LOC_PEDIA_DISTRICTS_PAGE_DISTRICT_WALLED_QUARTER_CHAPTER_HISTORY_PARA_1">
+      <Text>Vaikka ruton epidemiologiasta ei ollut kunnollista ymmärrystä, kaupunkien asukkaat keksivät kuitenkin keinon mustan surman rajoittamiseen: eristämällä uhrit pysyvään karanteeniin muurien taakse. Tämä ankara toimenpide tuomitsi eristetyt uhrit kauheaan kohtaloon, mutta saattoi toisinaan hillitä ruton etenemistä. Se on esimerkki mustan surman kauheasta kärsimyslaskelmasta, että jotkut terveet ihmiset suostuivat vapaaehtoisesti karanteeniin, jotta tauti ei leviäisi.</Text>
+    </Row>
+    <!--Buildings-->
+    <Row Tag="LOC_PEDIA_BUILDINGS_PAGE_BUILDING_GUILDHALL_CHAPTER_HISTORY_PARA_1">
+      <Text>Kiltatalo on puolijulkinen rakennus, jonka omistaa kiltayhdistys ja joka tarjoaa kokoustilaa jäsenille sekä näyttää heidän vaurauttaan ja valtaansa. Ne oli usein koristeltu runsaasti osana voimakasta ilmaisua kansalais- ja kauppaylpeydestä.</Text>
+    </Row>
+    <Row Tag="LOC_PEDIA_BUILDINGS_PAGE_BUILDING_MASS_GRAVE_CHAPTER_HISTORY_PARA_1">
+      <Text>Kun kuolleiden määrä nousi Mustan Surman aikana, yksittäiset hautajaiset olivat epäkäytännöllisiä, ja vainajia haudattiin suurissa määrin niin paljon kunnioitusta kuolleille kuin mahdollista. Joskus osittain maatuneita ruumiita kaivettiin ylös ja haudattiin uudelleen yhdessä säästääkseen tilaa. Muissa tapauksissa hautausmaat täyttyivät niin, että vainajat haudattiin maan päälle. Kaikki massahaudat eivät olleet merkittyjä, ja niitä löydetään edelleen nykypäivänä.</Text>
+    </Row>
+    <Row Tag="LOC_PEDIA_BUILDINGS_PAGE_BUILDING_PLAGUE_HOSPITAL_CHAPTER_HISTORY_PARA_1">
+      <Text>Kaupungit yrittivät hoitaa ruttopotilaita parhaansa mukaan tai ainakin yrittivät lievittää heidän kärsimystään. Rutto-sairaalat saattoivat tarjota kyseenalaista hoitoa parhaimmillaan, mutta ainakin ne antoivat potilailleen toivonkipinän siitä, että joku välitti heistä.</Text>
+    </Row>
+    <Row Tag="LOC_PEDIA_BUILDINGS_PAGE_BUILDING_KEEP_CHAPTER_HISTORY_PARA_1">
+      <Text>Keskiosa linnaa tai linnoitusta, jota käytetään piilopaikkana ja viimeisenä puolustuslinjana, jos ulkoseinät murretaan. Torneilla on usein hyvin vähän ja kapeita sisäänkäyntejä, jotta muutama puolustaja voi yhä pitää tunkeutujat loitolla</Text>
+    </Row>
+    <!--Techs-->
+    <Row Tag="LOC_PEDIA_TECHNOLOGIES_PAGE_TECH_CIVIL_ENGINEERING_CHAPTER_HISTORY_PARA_1">
+      <Text>Useita tekijöitä vaikutti parannuksiin siviilirakentamisessa keskiajalla, kuten tarve rakentaa vahvoja linnoja, piirittää näitä linnoja ja rakentaa kaupunkeja, jotka kykenivät pitämään suuria väestömääriä ilman, että ne hukkuivat omaan jätteeseensä.</Text>
+    </Row>
+    <Row Tag="LOC_PEDIA_TECHNOLOGIES_PAGE_TECH_INVENTION_CHAPTER_HISTORY_PARA_1">
+      <Text>Taitavat käsityöläiset ja taiteilijat alkoivat löytää uudelleen klassisessa maailmassa tunnettuja järjestelmiä ja teknologioita. Mustan surman aiheuttamien lukuisien kuolemien vuoksi työtä säästävät koneet muodostuivat entistä tärkeämmiksi.</Text>
+    </Row>
+    <Row Tag="LOC_PEDIA_TECHNOLOGIES_PAGE_TECH_MEDICINE_CHAPTER_HISTORY_PARA_1">
+      <Text>Lääketiede on käytännön taito tasapainottaa kehon nesteitä -- verta, limaa, mustaa sappinestettä ja keltaista sappinestettä -- kuten Hippokrates on esittänyt. Se voi sisältää astrologian opiskelua (koska taivaankappaleet vaikuttavat näihin nesteisiin) ja neljää pääelementtiä: Tulta, maata, ilmaa ja vettä. Se on sopiva opintosuunta niille henkilöille, jotka eivät kykene täysin arvostamaan yleviä tieteenaloja, kuten logiikkaa ja teologiaa.</Text>
+    </Row>
+    <!--Civics-->
+    <Row Tag="LOC_PEDIA_CIVICS_PAGE_CIVIC_WAGE_REFORM_CHAPTER_HISTORY_PARA_1">
+      <Text>Mustan surman aiheuttama työvoimapula johti perinteisten maaorjuusjärjestelmien heikkenemiseen Euroopassa. Nyt maatalouden ja muiden alojen työntekijät saattoivat odottaa palkkaa työstään sen sijaan, että se pakotettaisiin heiltä.</Text>
+    </Row>
+    <Row Tag="LOC_PEDIA_CIVICS_PAGE_CIVIC_HIGHER_LEARNING_CHAPTER_HISTORY_PARA_1">
+      <Text>Roomalaisen oikeuden tekstien uudelleen löytäminen keskiajalla johti yliopistojärjestelmän kasvuun kaupungeissa kuten Bologna ja Pariisi. Koulutus tuli laajasti saataville kirkon ulkopuolella ja laski perustan Renessanssille</Text>
+    </Row>
+    <Row Tag="LOC_PEDIA_CIVICS_PAGE_CIVIC_LABOR_ECONOMY_CHAPTER_HISTORY_PARA_1">
+      <Text>Mustatyrvän kuolemien jälkeen työvoimapulan vuoksi työn arvo nousi. Aateliset eivät enää voineet vain pakottaa talonpoikia työskentelemään maalla, sillä nämä kiittämättömät siirtyisivät palvelemaan uutta herraa, joka maksaisi heille rahassa.</Text>
+    </Row>
+    <Row Tag="LOC_PEDIA_CIVICS_PAGE_CIVIC_MIDDLE_CLASS_CHAPTER_HISTORY_PARA_1">
+      <Text>Euroopan kaupunkien nousu tarkoitti uuden luokan nousua perinteisen aatelisto-ecclesiastic-talonpojisto mallin ulkopuolella feodaalisessa maailmassa. Useimmat hallitsijat näkivät ne hyödyllisenä veropohjana sotien rahoittamiseen.</Text>
+    </Row>
+    <!--Policies-->
+    <Row Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_FEALTY_CHAPTER_HISTORY_PARA_1">
+      <Text>Uskollisuusvala on prosessi, jossa vannotaan uskollisuutta isännälle feodaalisessa järjestelmässä, kuten ritari, joka vannoo palvelevansa paronia, tai tämä paroni, joka vannoo palvelevansa kuningasta.</Text>
+    </Row>
+    <Row Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_UNDERCLASS_CHAPTER_HISTORY_PARA_1">
+      <Text>Kaupunkien nousu tarkoitti, että kauppiaiden ja taitavien käsityöläisten kokoontumisten ohella syntyi yksilöiden luokka, joiden sosiaalista asemaa pidettiin alempiarvoisena tai ei-toivottuna, koska he eivät sopeutuneet siististi feodaalikauden sosiaalisiin normeihin. Voidaan väittää, että nämä asenteet ulottuvat aina nykypäivään asti.</Text>
+    </Row>
+    <Row Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_STUDIA_GENERALIA_CHAPTER_HISTORY_PARA_1">
+      <Text>Alkuperäinen nimi yliopistolle tai yliopistossa annettavalle koulutukselle, mikä tarkoittaa "yleisiä opintoja". Toisin kuin seitsemän vapaata taidetta, Studia-ohjelmalle ei ollut määriteltyä opetussuunnitelmaa, mikä edellytti yliopistojen tarjoavan diplomin tunnustuksena siitä, että opiskelija oli menestyksekkäästi opiskellut ja saattanut oppia jotain.</Text>
+    </Row>
+    <Row Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_COTTAGE_INDUSTRIES_CHAPTER_HISTORY_PARA_1">
+      <Text>Mökkiteollisuus on yksittäisen henkilön tai perheen perustama pienyritys, jonka tarkoituksena on joko tukea itseään tai tarjota lisätuloja. Näitä pieniä yrityksiä pidetään yleensä osana siirtymää feodaalisista talouksista markkinapohjaisiin talouksiin</Text>
+    </Row>
+    <Row Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_SKILLED_TRADES_CHAPTER_HISTORY_PARA_1">
+      <Text>Taitavien käsityöalojen tai taiteiden hallitseminen vaatii pitkää harjoittelua, erityisesti arvokkaiden tuotteiden, kuten hopeaesineiden, kankaiden, lasiesineiden ja koneiden valmistamista. Käsityöläiset kokoontuisivat kaupunkeihin, joissa he voisivat työskennellä yhdessä, kouluttaa tulevia ammattilaisia, asettaa hintoja ja yrittää hallita markkinoita tuotteilleen. Taitavat käsityöläiset olivat historian ensimmäisiä todellisia keskiluokan kansalaisia.</Text>
+    </Row>
+    <Row Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_PUBLIC_SERVANTS_CHAPTER_HISTORY_PARA_1">
+      <Text>Kasvava käsitys siitä, että valtiot olivat poliittisia yksiköitä hallitsijoistaan riippumatta, johti luokan kasvuun palvelijoita, jotka ilmaisivat velvollisuutensa palvella valtiota, ei sen hallitsijaa. Tämä mahdollisti heidän palvella valtion hyvää intohimottomasti, mutta ei tehnyt heistä yhtään suositumpia, kun veronkantoaikaa tuli.</Text>
+    </Row>
+    <Row Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_SPECIALIZATION_CHAPTER_HISTORY_PARA_1">
+      <Text>Kun valmistetaan monimutkaisia esineitä, yksilöiden keskittyminen yhteen tuotannon osa-alueeseen mahdollistaa korkeamman tuotantotaajuuden kuin yhden käsityöläisen työskentely materiaalista valmiiksi tuotteeksi. Monia esineitä rakennettiin tällä tavalla keskiajan ja varhaisen uuden ajan aikana, mukaan lukien aseet ja haarniskat. Erikoistumisen nousu löytäisi lopulta täydemmän ilmaisun teollisuuskaudella ja kokoonpanolinjalla.</Text>
+    </Row>
+    <Row Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_COMMERCIAL_LEAGUE_CHAPTER_HISTORY_PARA_1">
+      <Text>Kauppiaiden ryhmät liittyisivät yhteen saadakseen suurempaa taloudellista voimaa. Nämä kaupalliset liitot muodostaisivat lopulta perustan moderneille pankki- ja rahajärjestelmille</Text>
+    </Row>
+    <Row Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_INDENTURE_CHAPTER_HISTORY_PARA_1">
+      <Text>Indentuuri on prosessi, jossa sitoutetaan oma työvoima toiselle määrätyksi ajaksi, odottaen saavansa jotain vastineeksi lopussa. Se on prosessi, jolla oppisopimusopiskelijat sidottiin mestareihinsa opintojensa alussa.</Text>
+    </Row>
+    <Row Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_LABOR_MARKET_CHAPTER_HISTORY_PARA_1">
+      <Text>Jossain vaiheessa työmarkkinat olivat kirjaimellisesti paikka kauppatorilla, jossa ammattitaidottomat työntekijät kokoontuivat odottamaan palkattavaksi tiettyyn työtehtävään. Joissakin paikoissa se on edelleen sitä.</Text>
+    </Row>
+    <Row Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_CIVIL_QUARANTINE_CHAPTER_HISTORY_PARA_1">
+      <Text>Karanteeni on sairaiden ihmisten eristäminen estääkseen taudin leviämisen väestön keskuudessa. Keltaisia ​​lippuja on käytetty merkitsemään karanteeniin asetettuja paikkoja jo Mustan Surman ajoista lähtien</Text>
+    </Row>
+    <Row Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_POGROM_CHAPTER_HISTORY_PARA_1">
+      <Text>Venäjänkielisestä sanasta, joka tarkoittaa "tuhota", pogromi on systemaattinen murha ja sorron kohdistaminen ryhmään valtion hyväksynnällä. Sorrettu ryhmä on yleensä vähemmistö, kuten juutalaiset Euroopassa suurimman osan Euroopan historiasta. Oikeutus on yleensä perusteeton syytös jostakin rikoksesta, jota he eivät ole tehneet. Pogromeilla on pitkä ja kauhea historia, ja niitä on tapahtunut aivan liian monta kertaa, huolimatta siitä, että ihmiset vannovat juhlallisesti "eikä tämä saa enää koskaan tapahtua" jokaisen jälkeen.</Text>
+    </Row>
+    <Row Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_PATRONAGE_CHAPTER_HISTORY_PARA_1">
+      <Text>Suoranaisesti toisen työn tukemista kutsutaan mecenatuuraksi. Mecenatuuri voi olla selvä varallisuuden tunnusmerkki tai se voidaan toteuttaa todella epäitsekkäistä syistä. Monet suuret taide- ja kirjallisuusteoriat tehtiin varakkaiden mesenaattien kehotuksesta.</Text>
+    </Row>
+    <Row Tag="LOC_PEDIA_GOVERNMENTS_PAGE_POLICY_NOBLESSE_OBLIGE_CHAPTER_HISTORY_PARA_1">
+      <Text>Kirjaimellisesti "Aatelisto tarjoaa", ilmaus tarkoittaa, että suuremman sosiaalisen aseman ja varallisuuden omaavien tulisi olla anteliaita ja auttaa niitä, joilla on vähemmän. Pyytämätön hyväntekeväisyys ei aina saa antajalta odotettua nöyrää kiitollisuutta</Text>
+    </Row>
+    <!--Leaders-->
+    <Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_BLACKDEATH_SCENARIO_FRANCE_CHAPTER_HISTORY_PARA_1">
+      <Text>Filip VI oli ensimmäinen ranskalainen kuningas Valois-dynastiasta, ja hänen hallintokautensa määritellään satavuotisen sodan alkamisella Englannin kanssa. Hänen ensimmäisiä tekojaan oli kapinan tukahduttaminen Flanderissa ja kreivi Ludvigin uudelleenistuttaminen. Hänen suhteensa Englannin Edvard III:een alkoivat hyvin, mutta huononivat Aquitainen herttuakunnan aseman ja sen suhteen, oliko Edvard Filipin vasalli vai ei, osalta. Tämä ja muut asiat olivat joitakin satavuotisen sodan laukaisevista tapahtumista</Text>
+    </Row>
+    <Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_BLACKDEATH_SCENARIO_FRANCE_CHAPTER_HISTORY_PARA_2">
+      <Text>Vaikka Philip pitikin Edwardin murskaavassa sotilaallisessa ryöstössä ja kulutuksessa, hänellä oli etu Ranskan rikkauden vuoksi, mutta avoin ja ratkaiseva taistelu suosi enemmän englantilaisia. Crecyn taistelun jälkeen vuonna 1346 Ranskan aatelisto ja heidän liittolaisensa oli niin pahoin tuhottu, että Ranskan tilat kieltäytyivät maksamasta enää yhtään sotaa. Mustan surman saapuminen vuonna 1348 oli yhtä tuhoisaa, ja kuolonuhreihin kuului myös hänen vaimonsa, kuningatar Joan.</Text>
+    </Row>
+    <Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_BLACKDEATH_SCENARIO_ENGLAND_CHAPTER_HISTORY_PARA_1">
+      <Text>Ehkä Englannin menestyksekkäin keskiaikainen kuningas, hänen 50-vuotinen hallintokautensa oli täynnä sotia, parlamentin nousua ja ruttoa. Hänen isänsä, Edward II, syöstiin vallasta, kun Edward III oli vasta lapsi, mutta Edward siirtyi nopeasti harjoittamaan hallintoa omalla oikeudellaan.</Text>
+    </Row>
+    <Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_BLACKDEATH_SCENARIO_ENGLAND_CHAPTER_HISTORY_PARA_2">
+      <Text>Käydessään sotia Skotlantia ja Ranskaa vastaan, Edward III ja hänen alaiset komentajansa (erityisesti hänen vanhin poikansa, Edward Musta Prinssi) olivat vastuussa monista Englannin suurimmista voitoista Sata vuotta kestäneessä sodassa, mukaan lukien laivaston taistelu Sluysissa. Edward III itse komensi joukkoja Crecyn taistelussa, jossa englantilaiset pitkäjousimiehet teurastivat Ranskan aateliston parhaiston yhdessä iltapäivässä.</Text>
+    </Row>
+    <Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_BLACKDEATH_SCENARIO_ENGLAND_CHAPTER_HISTORY_PARA_3">
+      <Text>Musta surma vuonna 1361 merkitsee hänen hallintokautensa laskua ja hämärtyvää loppua. Ruton aiheuttama kuolema riisti häneltä resurssit, joita hän tarvitsi sotiensa käymiseen, ja kotimaassa kasvavat sosiaaliset jännitteet veivät hänen huomionsa suuren osan loppuelämästään</Text>
+    </Row>
+    <Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_BLACKDEATH_SCENARIO_CASTILE_CHAPTER_HISTORY_PARA_1">
+      <Text>Tunnetaan nimellä Alfonso Oikeudenmukainen, hän oli Kastilian ja Leonin kuningas, joka peri valtaistuimen isältään, Ferdinand IV:ltä, ollessaan vain vuoden ikäinen. Täysi-ikäiseksi tultuaan vuonna 1325 hän onnistui tukahduttamaan aatelisperheiden riidat (ja vallan), toteutti tärkeitä oikeudellisia uudistuksia Alcalá de Henaresin säädöksissä ja kävi sotaa marinidiberberejä vastaan, saavuttaen tärkeän voiton heistä Salado-joen taistelussa Andalusiassa</Text>
+    </Row>
+    <Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_BLACKDEATH_SCENARIO_CASTILE_CHAPTER_HISTORY_PARA_2">
+      <Text>Alfonso kuoli mustaan surmaan Gibraltarin piirityksen aikana vuonna 1350, ja hallituskausi siirtyi hänen pojalleen, Peter Julmalle</Text>
+    </Row>
+    <Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_BLACKDEATH_SCENARIO_HOLY_ROMAN_EMPIRE_CHAPTER_HISTORY_PARA_1">
+      <Text>Louis Baijerilainen, Pyhän Rooman keisari, oli ensimmäinen Wittelsbach-sukuinen saksalaisten keisari. Hänen alkuvuotensa hallitsijana olivat täynnä taisteluita sekä Habsburgin että Luxembourgin perheitä ja heidän keisarikruunun vaatimuksiaan vastaan. Tämä konflikti johti myös sivuttaiseen ristiriitaan paavin kanssa, joka julisti Louis'n harhaoppiseksi. Tämä osoittautui hieman kiusalliseksi, kun Louis kruunattiin keisariksi Roomassa 1328 roomalaisväestön toimesta. Louis'n valta keisarina vakiintui lopulta pääasiassa hänen kilpailijoidensa kuoleman ja valtakunnan yleisen uupumuksen vuoksi suurten sukujen loputtomiin valtataisteluihin.</Text>
+    </Row>
+    <Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_BLACKDEATH_SCENARIO_HOLY_ROMAN_EMPIRE_CHAPTER_HISTORY_PARA_2">
+      <Text>Liittoutuneena Englannin Edward III: n kanssa hän oli ristiriidassa Ranskan (ja Avignonin paavin) kanssa, mikä pahensi hänen poliittista tilannettaan kotimaassaan. Hänen kuollessaan lähellä Müncheniä vuonna 1347 hän ei ollut onnistunut perustamaan Wittelsbacheja hallitsevaksi suvuksi valtakunnan politiikassa</Text>
+    </Row>
+    <Row Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_BLACKDEATH_SCENARIO_HOLY_ROMAN_EMPIRE_CHAPTER_HISTORY_PARA_1">
+      <Text>Keskiajan mustan surman aikana suurin poliittinen elin Keski-Euroopassa oli monikielinen, monikansallinen valtioiden, ruhtinaskuntien, piispanistuinten, herttuakuntien, vapaakaupunkien, kiisteltyjen alueiden, paronien ja seurakuntien kokoelma, jotka kaikki olivat nimellisesti keisarin maallisen hallinnon alaisuudessa. Vahvat hallitsevat perheet ja paavi kilpailivat usein tehokkaasta kontrollista tai omien alueidensa autonomiasta.</Text>
+    </Row>
+    <Row Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_BLACKDEATH_SCENARIO_CASTILE_CHAPTER_HISTORY_PARA_1">
+      <Text>Kastilian alue kattaa suuren osan nykyisen Espanjan keskiosaa. Keskiajalla kuningaskunta kävi usein sotaa eteläisen Espanjan muslimialueiden kanssa. Kastilian ja naapurimaan Leonin kruunujen yhdistyminen loisi pohjan sille, että Kastilia tulisi hallitsevaksi voimaksi Iberian niemimaalla.</Text>
+    </Row>
+    <Row Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_BLACKDEATH_SCENARIO_ENGLAND_CHAPTER_HISTORY_PARA_1">
+      <Text>Plantagenet-suku, joka hallitsi Englantia Mustan Surman aikana, vaati sekä Englannin että Ranskan valtaistuimia. He olivat ryhtyneet sotilaallisiin valloituksiin Skotlantia ja Walesia vastaan. Ajan myötä Englannin kuningas joutui luovuttamaan valtaa parlamentille ja aatelille, mikä tarkoitti, että Englannin kuninkaat olivat verrattain vähemmän mahtavia kuin muut Euroopan monarkit.</Text>
+    </Row>
+    <Row Tag="LOC_PEDIA_CIVILIZATIONS_PAGE_CIVILIZATION_BLACKDEATH_SCENARIO_FRANCE_CHAPTER_HISTORY_PARA_1">
+      <Text>Keskiajalla Ranska oli yksi Euroopan rikkaimmista ja vauraimmista alueista. Tuohon aikaan Ranskan kuninkaat hallitsivat suorassa omistuksessaan olevaa laajaa maa-aluetta, mikä teki heistä yhden tämän aikakauden keskitetyimmistä kuningaskunnista.</Text>
+    </Row>
+  </EnglishText>
+</GameData>

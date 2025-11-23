@@ -1,0 +1,654 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<GameData>
+  <EnglishText>
+    <!-- Loading Screen -->
+    <Row Tag="LOC_LOADING_INFO_CIVROYALE_SCENARIO">
+      <Text>{LOC_CIV_ROYALE_MOD_DESCRIPTION_TUTORIAL}</Text>
+    </Row>
+    <!-- Victories -->
+    <Row Tag="LOC_CIV_ROYALE_VICTORY_WIN_BLURB">
+      <Text>He kaikki nauroivat meille. He sanoivat, että olemme liian heikkoja ja liian harvoja päästäksemme alukseen. No, kuka nauraa nyt? Kuka on viimeinen ryhmittymä täältä typerältä, mädältä planeetalta? Kuka on saanut kertalipun kiiltävään uuteen avaruusalukseen, juoden puhdasta vettä ja hengittäen ilmaa, joka ei sisällä myrkyllistä pölyä? Me olemme![NEWLINE][NEWLINE]Olemme lähdössä täältä! Varokaa, universumi!</Text>
+    </Row>
+    <!-- Goody Huts -->
+    <Row Tag="LOC_GOODYHUT_MILITARY_GRANT_WARRIOR_DESCRIPTION">
+      <Text>[COLOR_FLOAT_MILITARY]Jalkaväkiyksikkö on liittynyt factioosi.[ENDCOLOR]</Text>
+    </Row>
+    <Row Tag="LOC_GOODYHUT_MILITARY_GRANT_ARCHER_DESCRIPTION">
+      <Text>[COLOR_FLOAT_MILITARY]Konekiväärimies-yksikkö on liittynyt joukkoihisi.[ENDCOLOR]</Text>
+    </Row>
+    <Row Tag="LOC_GOODYHUT_MILITARY_GRANT_AT_TEAM_DESCRIPTION">
+      <Text>[COLOR_FLOAT_MILITARY]Panssarintorjuntayksikkö on liittynyt ryhmittymääsi.[ENDCOLOR]</Text>
+    </Row>
+    <Row Tag="LOC_GOODYHUT_MILITARY_GRANT_SETTLER_DESCRIPTION">
+      <Text>[COLOR_FLOAT_MILITARY]Siviilit, jotka ovat suojautuneet raunioihin, ovat liittyneet joukkoihisi.[ENDCOLOR]</Text>
+    </Row>
+    <Row Tag="LOC_GOODYHUT_MILITARY_GRANT_GUNSHIP_DESCRIPTION">
+      <Text>[COLOR_FLOAT_MILITARY]Olet löytänyt toimivan helikopterin.[ENDCOLOR]</Text>
+    </Row>
+    <Row Tag="LOC_GOODYHUT_MILITARY_GRANT_TANK_DESCRIPTION">
+      <Text>[COLOR_FLOAT_MILITARY]Olet löytänyt toimivan panssarivaunun.[ENDCOLOR]</Text>
+    </Row>
+    <Row Tag="LOC_GOODYHUT_MILITARY_GRANT_ARTILLERY_DESCRIPTION">
+      <Text>[COLOR_FLOAT_MILITARY]Tykistöyksikkö on liittynyt joukkoihisi.[ENDCOLOR]</Text>
+    </Row>
+    <Row Tag="LOC_GOODYHUT_MILITARY_GRANT_NUKE_STRIKE_DESCRIPTION">
+      <Text>[COLOR_FLOAT_MILITARY]Olet löytänyt toimivan termoydinpommin.[ENDCOLOR]</Text>
+    </Row>
+    <Row Tag="LOC_GOODYHUT_MILITARY_GRANT_ZOMBIES_DESCRIPTION">
+      <Text>[COLOR_FLOAT_MILITARY]Zombisi vaativat toisen uhrin.[ENDCOLOR]</Text>
+    </Row>
+    <Row Tag="LOC_GOODYHUT_MILITARY_GRANT_ZOMBIES_DESCRIPTION_B">
+      <Text>[COLOR_FLOAT_MILITARY]Lisää ruumiita laumalle.[ENDCOLOR]</Text>
+    </Row>
+    <Row Tag="LOC_GOODYHUT_MILITARY_GRANT_ZOMBIES_DESCRIPTION_C">
+      <Text>[COLOR_FLOAT_MILITARY]Olet löytänyt zombilauman.[ENDCOLOR]</Text>
+    </Row>
+    <Row Tag="LOC_GOODYHUT_IMPROVISED_TRAP_GOODIES">
+      <Text>Ansa laukesi!</Text>
+    </Row>
+    <Row Tag="LOC_GOODYHUT_GRIEVING_GIFT_GOODIES">
+      <Text>Se olikin ansa!</Text>
+    </Row>
+    <!-- HUD UI -->
+    <Row Tag="LOC_CIV_ROYALE_HUD_TURNS_UNTIL_RING_SHRINKS">
+      <Text>Vuorot, kunnes turva-alue pienenee.</Text>
+    </Row>
+    <Row Tag="LOC_CIV_ROYALE_HUD_TURNS_UNTIL_RING_SHRINKS_B">
+      <Text>{1_Turns} vuoroa, kunnes turva-alue pienenee.</Text>
+    </Row>
+    <Row Tag="LOC_CIV_ROYALE_HUD_TURNS_UNTIL_RING_SHRINKS_MIN_SIZE">
+      <Text>Turvavyöhyke on minimikokoa.</Text>
+    </Row>
+    <Row Tag="LOC_CIV_ROYALE_HUD_TURNS_UNTIL_RING_SHRINKS_MIN_SIZE_B">
+      <Text>Turvavyöhyke on vakiintunut. [COLOR_RED]Evakuointi estyy muiden selvinneiden ryhmittymien takia.[ENDCOLOR]</Text>
+    </Row>
+    <Row Tag="LOC_CIV_ROYALE_HUD_TURNS_UNTIL_RING_SHRINKS_MIN_SIZE_C">
+      <Text>Turvavyöhyke on vakautettu. [COLOR_RED]Muiden ryhmittymien häiritsemä kaukohylkeen signaali on edelleen jumissa![ENDCOLOR]</Text>
+    </Row>
+    <Row Tag="LOC_CIV_ROYALE_HUD_STORM_STRENGTH">
+      <Text>Fallout: Kategoria {1_safeZonePhase} (Vahinko {2_dangerZoneDamage})</Text>
+    </Row>
+    <Row Tag="LOC_CIV_ROYALE_HUD_CATEGORY">
+      <Text>Kategoria</Text>
+    </Row>
+    <Row Tag="LOC_CIV_ROYALE_HUD_CATEGORY_TOOLTIP">
+      <Text>Yksikkö ottaa {1_Damage} vahinkoa säteilyn aiheuttamasta seurauksesta renkaassa.[NEWLINE]Tähän mennessä turva-alue on sulkeutunut {2_RingCount} {2_RingCount : plural 1?kerran; other?kertaa;}.</Text>
+    </Row>
+    <Row Tag="LOC_CIV_ROYALE_HUD_DAMAGE">
+      <Text>Vahinko</Text>
+    </Row>
+    <Row Tag="LOC_CIV_ROYALE_HUD_DAMAGE_TOOLTIP">
+      <Text>Vaurion määrä, jolle selviytyjäsi joutuvat kohtaamaan Punaisessa Kuolemassa.</Text>
+    </Row>
+    <Row Tag="LOC_CIV_ROYALE_HUD_TURNS">
+      <Text>{1_Turns : plural 1?Vuoro; other?Vuorot;}</Text>
+    </Row>
+    <Row Tag="LOC_CIV_ROYALE_HUD_TURNS_TOOLTIP">
+      <Text>Kuinka monta vuoroa, kunnes Punainen Kuolema saavuttaa turva-alueen?</Text>
+    </Row>
+    <Row Tag="LOC_CIV_ROYALE_HUD_CIVILIAN_WARNING">
+      <Text>Sinun siviilisi on radioaktiivisen laskeuman alueella!</Text>
+    </Row>
+    <Row Tag="LOC_CIV_ROYALE_HUD_PLAYER_NAME_LABEL">
+      <Text>Pelaajan nimi:</Text>
+    </Row>
+    <!--Global Ability Tracker-->
+    <Row Tag="LOC_CIV_ROYALE_GLOBAL_ABILITY_AVAILABLE">
+      <Text>Kyky käytettävissä!</Text>
+    </Row>
+    <Row Tag="LOC_CIV_ROYALE_GLOBAL_ABILITY_CHARGES">
+      <Text>Varaukset: {1_CurrentCharges} / {2_Max_Charges}</Text>
+    </Row>
+    <!-- Notifications -->
+    <Row Tag="LOC_CIVROYALE_NOTIFICATION_SUPPLY_DROP_MESSAGE">
+      <Text>Huoltotäydennys!</Text>
+    </Row>
+    <Row Tag="LOC_CIVROYALE_NOTIFICATION_SUPPLY_DROP_SUMMARY">
+      <Text>Huoltotäydennys on ilmestynyt!</Text>
+    </Row>
+    <Row Tag="LOC_NOTIFICATION_DISCOVER_GOODY_HUT_MESSAGE">
+      <Text>Kaupungin rauniot löydetty</Text>
+    </Row>
+    <Row Tag="LOC_NOTIFICATION_DISCOVER_GOODY_HUT_SUMMARY">
+      <Text>Olet löytänyt kaupungin rauniot, jotka saattavat sisältää kipeästi tarvittavia tarvikkeita.</Text>
+    </Row>
+    <Row Tag="LOC_CIVROYALE_NOTIFICATION_SAFE_ZONE_APPEARED_MESSAGE">
+      <Text>Turvavyöhyke perustettu</Text>
+    </Row>
+    <Row Tag="LOC_CIVROYALE_NOTIFICATION_SAFE_ZONE_APPEARED_SUMMARY">
+      <Text>Punainen Kuolema on uudelleenmuotoutumassa. Turvavyöhyke myrskyn silmässä on merkitty karttaasi.</Text>
+    </Row>
+    <Row Tag="LOC_CIVROYALE_NOTIFICATION_SAFE_ZONE_CHANGED_MESSAGE">
+      <Text>Turvavyöhyke Supistui</Text>
+    </Row>
+    <Row Tag="LOC_CIVROYALE_NOTIFICATION_SAFE_ZONE_CHANGED_SUMMARY">
+      <Text>Punainen Kuolema pahenee. Turva-alue on siirtynyt ja muuttunut pienemmäksi.</Text>
+    </Row>
+    <Row Tag="LOC_CIVROYALE_NOTIFICATION_NEW_TREASURE_MAP_MESSAGE">
+      <Text>Uusi Aarrekartta</Text>
+    </Row>
+    <Row Tag="LOC_CIVROYALE_NOTIFICATION_NEW_TREASURE_MAP_SUMMARY">
+      <Text>Olet löytänyt uuden kätketyn aarrekartan.</Text>
+    </Row>
+    <Row Tag="LOC_CIVROYALE_NOTIFICATION_HAIL_MARY_READY_MESSAGE">
+      <Text>Terve Maria Valmis</Text>
+    </Row>
+    <Row Tag="LOC_CIVROYALE_NOTIFICATION_HAIL_MARY_READY_SUMMARY">
+      <Text>Terve Maria valmiina käyttöönottoon.</Text>
+    </Row>
+    <Row Tag="LOC_CIVROYALE_NOTIFICATION_ZOMBIE_DECAYED_MESSAGE">
+      <Text>Zombilauma Mädäntynyt</Text>
+    </Row>
+    <Row Tag="LOC_CIVROYALE_NOTIFICATION_ZOMBIE_DECAYED_SUMMARY">
+      <Text>Zombilaumasi tuhoutui mädän vuoksi.</Text>
+    </Row>
+    <!-- Supply Drop Improvement -->
+    <Row Tag="LOC_IMPROVEMENT_SUPPLY_DROP_NAME">
+      <Text>Tarvikepudotus</Text>
+    </Row>
+    <!-- Goody Hut Improvements -->
+    <Row Tag="LOC_CIV_ROYALE_IMPROVEMENT_GOODY_HUT_NAME">
+      <Text>Kaupungin rauniot</Text>
+    </Row>
+    <Row Tag="LOC_IMPROVEMENT_POPPED_GOODY_NAME">
+      <Text>Tutkitut Kaupungin Rauniot</Text>
+    </Row>
+    <!--Improvised Trap Improvement-->
+    <Row Tag="LOC_IMPROVEMENT_IMPROVISED_TRAP">
+      <Text>Improvisoitu Ansa</Text>
+    </Row>
+    <!-- Destroyed City Feature -->
+    <Row Tag="LOC_FEATURE_DESTROYED_CITY_NAME">
+      <Text>Tuhottu kaupunki</Text>
+    </Row>
+    <!-- MiniMap -->
+    <Row Tag="LOC_MINIMAP_RED_DEATH_TOOLTIP">
+      <Text>Punainen Kuolema</Text>
+    </Row>
+    <Row Tag="LOC_MINIMAP_SAFE_ZONE_TOOLTIP">
+      <Text>Turvavyöhyke</Text>
+    </Row>
+    <!-- Promotions -->
+    <Row Tag="LOC_PROMOTION_SCOUTING_REGIMENT_NAME">
+      <Text>Tiedustelurykmentti</Text>
+    </Row>
+    <Row Tag="LOC_PROMOTION_SCOUTING_REGIMENT_DESCRIPTION">
+      <Text>Yksikkö ja sen muodostelma sivuuttavat [ICON_Movement] liikepisteiden alenemisen metsissä, sademetsissä ja kukkuloilla.</Text>
+    </Row>
+    <Row Tag="LOC_CIVROYALE_PROMOTION_CAPARISON_DESCRIPTION">
+      <Text>+5 [ICON_Strength] Taisteluvoima AT-miehistöjä vastaan.</Text>
+    </Row>
+    <Row Tag="LOC_CIVROYALE_PROMOTION_COURSERS_DESCRIPTION">
+      <Text>+5 [ICON_Strength] taisteluvoimaa hyökätessä Konekiväärejä vastaan.</Text>
+    </Row>
+    <Row Tag="LOC_CIVROYALE_PROMOTION_ARMOR_PIERCING_DESCRIPTION">
+      <Text>+7 [ICON_Strength] taisteluvoimaa muihin panssarivaunuihin verrattuna.</Text>
+    </Row>
+    <Row Tag="LOC_CIVROYALE_PROMOTION_REACTIVE_ARMOR_DESCRIPTION">
+      <Text>+7 [ICON_Strength] Taisteluvoima puolustaessa Tankkeja ja AT Miehistöjä vastaan.</Text>
+    </Row>
+    <Row Tag="LOC_CIVROYALE_PROMOTION_ECHELON_DESCRIPTION">
+      <Text>+5 [ICON_Strength] Taisteluvoimaa panssarivaunuja ja helikoptereita vastaan.</Text>
+    </Row>
+    <Row Tag="LOC_CIVROYALE_PROMOTION_HOLD_THE_LINE_DESCRIPTION">
+      <Text>Viereiset eri luokan yksiköt saavat +10 [ICON_Strength] taisteluvoimaa panssarivaunuja ja helikoptereita vastaan.</Text>
+    </Row>
+    <Row Tag="LOC_CIVROYALE_PROMOTION_CHOKE_POINTS_DESCRIPTION">
+      <Text>+7 [ICON_Strength] Taisteluvoimaa puolustettaessa metsässä, viidakossa, kukkuloilla tai suolla.</Text>
+    </Row>
+    <Row Tag="LOC_PROMOTION_GDR_ATTACK_RANGE_NAME">
+      <Text>Vaihda laukaisuputket</Text>
+    </Row>
+    <Row Tag="LOC_PROMOTION_GDR_ATTACK_RANGE_DESC">
+      <Text>+1 [ICON_Range] Hyökkäyskantama</Text>
+    </Row>
+    <Row Tag="LOC_PROMOTION_GDR_MOVE_NAME">
+      <Text>Vaihda jalkatoimilaitteet</Text>
+    </Row>
+    <Row Tag="LOC_PROMOTION_GDR_MOVE_DESC">
+      <Text>+2 [ICON_Movement] Liike</Text>
+    </Row>
+    <Row Tag="LOC_PROMOTION_GDR_LIMITED_HEAL_NAME">
+      <Text>Täydennä Korjausnaniteja</Text>
+    </Row>
+    <Row Tag="LOC_PROMOTION_GDR_LIMITED_HEAL_DESC">
+      <Text>+10 parantumisnopeus</Text>
+    </Row>
+    <Row Tag="LOC_PROMOTION_GDR_ATTACK_1_NAME">
+      <Text>Vaihda kiväärin piiput</Text>
+    </Row>
+    <Row Tag="LOC_PROMOTION_GDR_ATTACK_1_DESC">
+      <Text>+8 [ICON_Strength] Taisteluvoimakkuus</Text>
+    </Row>
+    <Row Tag="LOC_PROMOTION_GDR_ATTACK_2_NAME">
+      <Text>Vaihda tähtäintietokone</Text>
+    </Row>
+    <Row Tag="LOC_PROMOTION_GDR_ATTACK_2_DESC">
+      <Text>+8 [ICON_Strength] Taisteluvoima</Text>
+    </Row>
+    <Row Tag="LOC_PROMOTION_GDR_ATTACK_3_NAME">
+      <Text>Tuoreita Ammuksia</Text>
+    </Row>
+    <Row Tag="LOC_PROMOTION_GDR_ATTACK_3_DESC">
+      <Text>+8 [ICON_Strength] Taisteluvoima</Text>
+    </Row>
+    <Row Tag="LOC_PROMOTION_ZOMBIE_ATTACK_1_NAME">
+      <Text>Aivot!</Text>
+    </Row>
+    <Row Tag="LOC_PROMOTION_ZOMBIE_ATTACK_1_DESC">
+      <Text>+5 [ICON_Strength] Taisteluvoima</Text>
+    </Row>
+    <Row Tag="LOC_PROMOTION_ZOMBIE_ATTACK_2_NAME">
+      <Text>Aivot!!</Text>
+    </Row>
+    <Row Tag="LOC_PROMOTION_ZOMBIE_ATTACK_2_DESC">
+      <Text>+5 [ICON_Strength] Taisteluvoima</Text>
+    </Row>
+    <Row Tag="LOC_PROMOTION_ZOMBIE_ATTACK_3_NAME">
+      <Text>Aivot!!!</Text>
+    </Row>
+    <Row Tag="LOC_PROMOTION_ZOMBIE_ATTACK_3_DESC">
+      <Text>+5 [ICON_Strength] Taisteluvoima</Text>
+    </Row>
+    <Row Tag="LOC_PROMOTION_ZOMBIE_LESS_DECAY_NAME">
+      <Text>Ugh!</Text>
+    </Row>
+    <Row Tag="LOC_PROMOTION_ZOMBIE_LESS_DECAY_DESC">
+      <Text>Ei Hajoamisvahinkoa</Text>
+    </Row>
+    <Row Tag="LOC_PROMOTION_ZOMBIE_MOVE_1_NAME">
+      <Text>Grah!</Text>
+    </Row>
+    <Row Tag="LOC_PROMOTION_ZOMBIE_MOVE_1_DESC">
+      <Text>+1 [ICON_Movement] Liikkumista</Text>
+    </Row>
+    <Row Tag="LOC_PROMOTION_ZOMBIE_MOVE_2_NAME">
+      <Text>Grah!!</Text>
+    </Row>
+    <Row Tag="LOC_PROMOTION_ZOMBIE_MOVE_2_DESC">
+      <Text>+1 [ICON_Movement] Liikkuminen</Text>
+    </Row>
+    <Row Tag="LOC_PROMOTION_ZOMBIE_MOVE_3_NAME">
+      <Text>Grah!!!</Text>
+    </Row>
+    <Row Tag="LOC_PROMOTION_ZOMBIE_MOVE_3_DESC">
+      <Text>+1 [ICON_Movement] Liikkuminen</Text>
+    </Row>
+    <!-- Unit Abilities -->
+    <Row Tag="LOC_ABILITY_TANK_MOVEMENT_DESCRIPTION">
+      <Text>+1 [ICON_Movement] liikkumista, jos aloitat joutomaalla.</Text>
+    </Row>
+    <Row Tag="LOC_ABILITY_ALIENS_HEAL_MOVE_NAME">
+      <Text>Ksenologinen Uudistuminen</Text>
+    </Row>
+    <Row Tag="LOC_ABILITY_ALIENS_HEAL_MOVE_DESCRIPTION">
+      <Text>Yksikkö parantuu joka vuoro veden tai laskeuman ulkopuolella. Parantuminen tapahtuu 50% normaalista nopeudesta.</Text>
+    </Row>
+    <Row Tag="LOC_ABILITY_ALIENS_HEAL_MOVE_UNITPANEL_DESCRIPTION">
+      <Text>Parantaa joka vuoro veden tai laskeuman ulkopuolella. Parantaa 50% normaalista vauhdista.</Text>
+    </Row>
+    <Row Tag="LOC_ABILITY_ALIENS_XENO_STEALTH_NAME">
+      <Text>Ksenologinen Naamioituminen</Text>
+    </Row>
+    <Row Tag="LOC_ABILITY_ALIENS_XENO_STEALTH_DESCRIPTION">
+      <Text>Näkymätön vihollisyksiköille, ellei vierekkäinen.</Text>
+    </Row>
+    <Row Tag="LOC_ABILITY_CULTISTS_UNIT_SIGHT_NAME">
+      <Text>Tarkkaillaan Loppua</Text>
+    </Row>
+    <Row Tag="LOC_ABILITY_CULTISTS_UNIT_SIGHT_DESCRIPTION">
+      <Text>+3 näkyvyys.</Text>
+    </Row>
+    <Row Tag="LOC_ABILITY_UNIT_BASE_WMD_RESISTANCE_NAME">
+      <Text>Totuttu Katastrofiin</Text>
+    </Row>
+    <Row Tag="LOC_ABILITY_UNIT_BASE_WMD_RESISTANCE_DESCRIPTION">
+      <Text>Menettää 50 HP:tä kuolemisen sijaan välittömästi joukkotuhoaseisiin.</Text>
+    </Row>
+    <Row Tag="LOC_ABILITY_ABILITY_WMD_STRIKE_NAME">
+      <Text>Ydintuhoaseiden laukaisuvalmius</Text>
+    </Row>
+    <Row Tag="LOC_ABILITY_WMD_STRIKE_DESCRIPTION">
+      <Text>Voi laukaista joukkotuhoaseita.</Text>
+    </Row>
+    <Row Tag="LOC_ABILITY_PIRATES_IGNORE_EMBARK_DISEMBARK_COST_DESCRIPTION">
+      <Text>Ohittaa lisä[ICON_Movement] liikkeen kustannukset rantautumisesta ja maihin nousemisesta.</Text>
+    </Row>
+    <Row Tag="LOC_ABILITY_MAD_SCIENTISTS_UNIT_SHIELD_NAME">
+      <Text>Puolustava Inertiaalinen Suojaus</Text>
+    </Row>
+    <Row Tag="LOC_ABILITY_MAD_SCIENTISTS_UNIT_SHIELD_DESCRIPTION">
+      <Text>+10 [ICON_Strength] taisteluvoimaa puolustettaessa. Täysin immuuni veden, Punaisen Kuoleman ja joukkotuhoaseiden aiheuttamalle vahingolle.</Text>
+    </Row>
+    <Row Tag="LOC_ABILITY_CRIPPLED_GDR_NO_HEAL_NAME">
+      <Text>Ei Varaosia</Text>
+    </Row>
+    <Row Tag="LOC_ABILITY_CRIPPLED_GDR_NO_HEAL_DESCRIPTION">
+      <Text>Yksikkö ei parane vuoron aikana.</Text>
+    </Row>
+    <Row Tag="LOC_ABILITY_ZOMBIES_NO_HEAL_NAME">
+      <Text>Zombien Hajoaminen</Text>
+    </Row>
+    <Row Tag="LOC_ABILITY_ZOMBIES_NO_HEAL_DESCRIPTION">
+      <Text>Kärsii lahoamisvahinkoa vuoron perusteella ja parantuu vain ylennyksillä tai tappamalla ei-zombi-yksiköitä.</Text>
+    </Row>
+    <Row Tag="LOC_ABILITY_ZOMBIES_COMBAT_SPAWN_NAME">
+      <Text>Zombien Taistelu Synty</Text>
+    </Row>
+    <Row Tag="LOC_ABILITY_ZOMBIES_COMBAT_SPAWN_DESCRIPTION">
+      <Text>Synnyttää zombilauman tappaessaan ei-zombi-yksikön.</Text>
+    </Row>
+    <Row Tag="LOC_ABILITY_ZOMBIES_RANGED_RESISTANCE_NAME">
+      <Text>Ei Kipua</Text>
+    </Row>
+    <Row Tag="LOC_ABILITY_ZOMBIES_RANGED_RESISTANCE_DESCRIPTION">
+      <Text>+5 [ICON_Strength] Taisteluvoimaa puolustettaessa kaukoiskuja vastaan.</Text>
+    </Row>
+    <Row Tag="LOC_MUTANTS_SPREAD_FALLOUT_IMMUNE_NAME">
+      <Text>Muuntogeeninen Leviäminen Säteilyturvallisuus</Text>
+    </Row>
+    <Row Tag="LOC_MUTANTS_SPREAD_FALLOUT_IMMUNE_DESCRIPTION">
+      <Text>Immuni vahingolle, joka aiheutuu mutanttien leviämästä Punainen Kuolema.</Text>
+    </Row>
+    <Row Tag="LOC_MUTANTS_FALLOUT_SPEED_NAME">
+      <Text>Radioaktiivinen Liike</Text>
+    </Row>
+    <Row Tag="LOC_MUTANTS_FALLOUT_SPEED_DESCRIPTION">
+      <Text>+3 [ICON_Movement] Liikkumista Punaisessa Kuolemassa.</Text>
+    </Row>
+    <Row Tag="LOC_MUTANTS_FALLOUT_RESISTANCE_NAME">
+      <Text>Radioaktiivinen Vastustuskyky</Text>
+    </Row>
+    <Row Tag="LOC_MUTANTS_FALLOUT_RESISTANCE_DESCRIPTION">
+      <Text>-50% Punaisen Kuoleman vahinkoa.</Text>
+    </Row>
+    <Row Tag="LOC_MAD_SCIENTISTS_UNIT_SHIELD_MODIFIER">
+      <Text>+{1_Amount} Hitausvoimasuojaus</Text>
+    </Row>
+    <Row Tag="LOC_BORDERLORD_EDGENESS_COMBAT_BONUS_MODIFIER">
+      <Text>+{1_Amount} Terävyyttä</Text>
+    </Row>
+    <Row Tag="LOC_ZOMBIES_DEFENSE_BONUS_VS_RANGED_COMBAT_MODIFIER">
+      <Text>+{1_Amount} Zombien Kaukotaistelun Kestävyys</Text>
+    </Row>
+    <Row Tag="LOC_SHIELDS_DEPLETED">
+      <Text>Kilvet tyhjentyneet</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_SHIELD_TT">
+      <Text>Puolustava Inertiaalinen Kilpi[NEWLINE][NEWLINE]Käytä Puolustavaa Inertiaalista Kilpeä, joka antaa +10 [ICON_Strength] Taisteluvoimaa puolustettaessa. Kilpi tarjoaa myös täyden immuniteetin vesi-, Punainen Kuolema- ja joukkotuhoaseiden räjähdysvaurioille. Puolustava Inertiaalinen Kilpi kestää 4 vuoroa ja sen lataaminen kestää 6 vuoroa.</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_SHIELD_ACTIVE_TT">
+      <Text>Kilpi on aktiivinen. Vuoroja jäljellä: {1_turnsRemaining}</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_SHIELD_ACTIVE_WORLDTEXT">
+      <Text>Kilvet ylös!</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_SHIELD_RECHARGING_TT">
+      <Text>Kilpi latautuu. Vuoroja jäljellä: {1_turnsRemaining}</Text>
+    </Row>
+    <Row Tag="LOC_ROAD_VISION_NAME">
+      <Text>Tie Näkökyky</Text>
+    </Row>
+    <Row Tag="LOC_ROAD_VISION_TT">
+      <Text>Tie Näkyvyys[NEWLINE][NEWLINE]Paljastaa kaiken aiemmin tutkitun alueen.</Text>
+    </Row>
+    <Row Tag="LOC_ROAD_VISION_ACTIVE_TT">
+      <Text>Tievala näkymä on aktiivinen. Vuoroja jäljellä: {1_turnsRemaining}</Text>
+    </Row>
+    <Row Tag="LOC_ROAD_VISION_ACTIVE_WORLDTEXT">
+      <Text>Muistan sen!</Text>
+    </Row>
+    <Row Tag="LOC_ROAD_VISION_RECHARGING_TT">
+      <Text>Tienäön lataus käynnissä. Vuorot jäljellä: {1_turnsRemaining}</Text>
+    </Row>
+    <Row Tag="LOC_PLACE_TRAP_TT">
+      <Text>Rakenna Improvisoitua Ansa[NEWLINE][NEWLINE]Aseta Improvisoitu Ansa nykyiselle kuusikulmalle.</Text>
+    </Row>
+    <Row Tag="LOC_PLACE_TRAP_OUT_OF_TRAPS_TT">
+      <Text>Ansoista loppu.</Text>
+    </Row>
+    <Row Tag="LOC_PLACE_TRAP_FAILED_WORLDTEXT">
+      <Text>Ei voi sijoittaa ansoja tähän</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_PANEL_TRAPS">
+      <Text>Ansat</Text>
+    </Row>
+    <Row Tag="LOC_GRIEVING_GIFT_NAME">
+      <Text>Lähetä Surunvalittelulahja</Text>
+    </Row>
+    <Row Tag="LOC_GRIEVING_GIFT_TT">
+      <Text>Lähetä Surunlahja[NEWLINE][NEWLINE]Valitse kuusikulmio, johon asetat ansalaitteella varustetun Surunlahjan seuraavalla vuorolla. Surunlahja näyttää tavalliselta Huoltotipulta kaikille muille pelaajille. Voit varastoida korkeintaan kaksi Surunlahjaa, ja niiden lataaminen kestää 5 vuoroa.</Text>
+    </Row>
+    <Row Tag="LOC_GRIEVING_GIFT_ACTIVE_WORLDTEXT">
+      <Text>Ei voida sijoittaa lahjaa tähän</Text>
+    </Row>
+    <Row Tag="LOC_GRIEVING_GIFT_COUNT_TT">
+      <Text>Valmiit lahjat: {1_giftCount}</Text>
+    </Row>
+    <Row Tag="LOC_GRIEVING_GIFT_RECHARGING_TT">
+      <Text>Käärimässä uusia lahjoja. Vuorot jäljellä: {1_turnsRemaining}</Text>
+    </Row>
+    <Row Tag="LOC_GRIEVING_GIFT_EMPTY_TT">
+      <Text>Surusta kumpuavat lahjat.</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_CLOAK_TT">
+      <Text>Xenologinen Naamioituminen[NEWLINE][NEWLINE]Muuttua suurelta osin näkymättömäksi.</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_CLOAK_ACTIVE_TT">
+      <Text>Viitta on aktiivinen. Vuoroja jäljellä: {1_turnsRemaining}</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_CLOAK_RECHARGING_TT">
+      <Text>Viestintälaite latautuu. Vuorot jäljellä: {1_turnsRemaining}</Text>
+    </Row>
+    <Row Tag="LOC_BURN_TREASURE_MAP_NAME">
+      <Text>Polttaa Aarrekartta</Text>
+    </Row>
+    <Row Tag="LOC_BURN_TREASURE_MAP_TT">
+      <Text>Polta Aarrekartta[NEWLINE][NEWLINE]Poltä piilottamasi aarrekartta ja hanki uusi.[NEWLINE]"Eivät löydä meidän aarretta nyt!"</Text>
+    </Row>
+    <Row Tag="LOC_BURN_TREASURE_MAP_ACTIVE_WORLDTEXT">
+      <Text>Se palaa!</Text>
+    </Row>
+    <Row Tag="LOC_BURN_TREASURE_MAP_RECHARGING_TT">
+      <Text>Aarrekartan poltto latautuu uudelleen. Vuoroja jäljellä: {1_turnsRemaining}</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_SACRIFICE_TT">
+      <Text>Uhraa Yksikkö[NEWLINE][NEWLINE]Uhraa tämä yksikkö antaaksesi ylennyksen Kuolemattomalle Silmälle.</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_SACRIFICE_TT_B">
+      <Text>Uhraa Yksikkö[NEWLINE][NEWLINE]Uhraa tämä yksikkö antaaksesi ylennyksen {1_UnitName}.</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_SACRIFICE_TT_C">
+      <Text>Kävele Lankulla[NEWLINE][NEWLINE]Tuhoa tämä yksikkö viihdyttääksesi GDRRRrrrr:n miehistöä ja myöntääksesi sille ylennyksen.</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_SACRIFICE_WORLDTEXT">
+      <Text>Kuolen palvellakseni!</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_SACRIFICE_WORLDTEXT_PIRATE">
+      <Text>Arr! Siunaus syvyyksien jumalille!</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_SACRIFICE_NOT_ADJACENT_TT">
+      <Text>Kuolematon Silmä hyväksyy uhrauksia vain viereisistä kuusikulmista.</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_SACRIFICE_NOT_ADJACENT_TT_B">
+      <Text>{1_UnitName} hyväksyy vain uhrauksia viereisistä kuusikulmioista.</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_SACRIFICE_NOT_ADJACENT_TT_C">
+      <Text>Voit pakottaa yksiköitä kävelemään laudalla vain GDRRRrrrr:n vieressä.</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_SACRIFICE_MAX_PROMOTIONS_TT">
+      <Text>Ikuisesti elävä Silmä on täysin ilmentynyt eikä enää vaadi uhrauksia.</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_SACRIFICE_MAX_PROMOTIONS_TT_B">
+      <Text>{1_UnitName} on täysin ilmennyt eikä enää vaadi uhrauksia.</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_SACRIFICE_MAX_PROMOTIONS_TT_C">
+      <Text>GDRRRrrrr:n miehistö on kyllästynyt katsomaan yksiköiden kävelevän laudalla.</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_RAD_SPREAD_TT">
+      <Text>Vaihda Säteilevät Persoonallisuudet[NEWLINE][NEWLINE]Vaihda tämän yksikön kyky levittää Red Death -säteilyä liikkuessaan.</Text>
+    </Row>
+    <!-- Terrain Replacements -->
+    <Row Tag="LOC_CIVROYALE_TERRAIN_WASTELAND_NAME">
+      <Text>Erämaa</Text>
+    </Row>
+    <Row Tag="LOC_CIVROYALE_TERRAIN_WASTELAND_HILLS_NAME">
+      <Text>Erämaa (Kukkulat)</Text>
+    </Row>
+    <Row Tag="LOC_CIVROYALE_TERRAIN_WASTELAND_MOUNTAIN_NAME">
+      <Text>Erämaa (Vuori)</Text>
+    </Row>
+    <Row Tag="LOC_TERRAIN_DESERT_NAME">
+      <Text>{LOC_CIVROYALE_TERRAIN_WASTELAND_NAME}</Text>
+    </Row>
+    <Row Tag="LOC_TERRAIN_DESERT_HILLS_NAME">
+      <Text>{LOC_CIVROYALE_TERRAIN_WASTELAND_HILLS_NAME}</Text>
+    </Row>
+    <Row Tag="LOC_TERRAIN_DESERT_MOUNTAIN_NAME">
+      <Text>Aavikko (Vuori)</Text>
+    </Row>
+    <Row Tag="LOC_TERRAIN_GRASS_NAME">
+      <Text>{LOC_CIVROYALE_TERRAIN_WASTELAND_NAME}</Text>
+    </Row>
+    <Row Tag="LOC_TERRAIN_GRASS_HILLS_NAME">
+      <Text>{LOC_CIVROYALE_TERRAIN_WASTELAND_HILLS_NAME}</Text>
+    </Row>
+    <Row Tag="LOC_TERRAIN_GRASS_MOUNTAIN_NAME">
+      <Text>{LOC_CIVROYALE_TERRAIN_WASTELAND_MOUNTAIN_NAME}</Text>
+    </Row>
+    <Row Tag="LOC_TERRAIN_OCEAN_NAME">
+      <Text>Myrkytetty valtameri</Text>
+    </Row>
+    <Row Tag="LOC_TOOLTIP_LAKE">
+      <Text>Myrkytetty Järvi</Text>
+    </Row>
+    <Row Tag="LOC_TOOLTIP_COAST">
+      <Text>Myrkytetty Rannikko</Text>
+    </Row>
+    <Row Tag="LOC_TERRAIN_PLAINS_NAME">
+      <Text>{LOC_CIVROYALE_TERRAIN_WASTELAND_NAME}</Text>
+    </Row>
+    <Row Tag="LOC_TERRAIN_PLAINS_HILLS_NAME">
+      <Text>{LOC_CIVROYALE_TERRAIN_WASTELAND_HILLS_NAME}</Text>
+    </Row>
+    <Row Tag="LOC_TERRAIN_PLAINS_MOUNTAIN_NAME">
+      <Text>{LOC_CIVROYALE_TERRAIN_WASTELAND_MOUNTAIN_NAME}</Text>
+    </Row>
+    <Row Tag="LOC_TERRAIN_SNOW_NAME">
+      <Text>{LOC_CIVROYALE_TERRAIN_WASTELAND_NAME}</Text>
+    </Row>
+    <Row Tag="LOC_TERRAIN_SNOW_HILLS_NAME">
+      <Text>{LOC_CIVROYALE_TERRAIN_WASTELAND_HILLS_NAME}</Text>
+    </Row>
+    <Row Tag="LOC_TERRAIN_SNOW_MOUNTAIN_NAME">
+      <Text>{LOC_CIVROYALE_TERRAIN_WASTELAND_MOUNTAIN_NAME}</Text>
+    </Row>
+    <Row Tag="LOC_TERRAIN_TUNDRA_NAME">
+      <Text>{LOC_CIVROYALE_TERRAIN_WASTELAND_NAME}</Text>
+    </Row>
+    <Row Tag="LOC_TERRAIN_TUNDRA_HILLS_NAME">
+      <Text>{LOC_CIVROYALE_TERRAIN_WASTELAND_HILLS_NAME}</Text>
+    </Row>
+    <Row Tag="LOC_TERRAIN_TUNDRA_MOUNTAIN_NAME">
+      <Text>{LOC_CIVROYALE_TERRAIN_WASTELAND_MOUNTAIN_NAME}</Text>
+    </Row>
+    <Row Tag="LOC_FEATURE_ICE_NAME">
+      <Text>Suuri Mätä (Kielletty)</Text>
+    </Row>
+    <Row Tag="LOC_FEATURE_MARSH_NAME">
+      <Text>Suo</Text>
+    </Row>
+    <!-- Unit Replacements -->
+    <Row Tag="LOC_UNIT_SETTLER_NAME">
+      <Text>Siviili</Text>
+    </Row>
+    <!-- Barbarian Replacements -->
+    <Row Tag="LOC_IMPROVEMENT_BARBARIAN_CAMP_NAME">
+      <Text>Rosvojen Etuvartio</Text>
+    </Row>
+    <Row Tag="LOC_CIVILIZATION_BARBARIAN_NAME">
+      <Text>Ryöstäjät</Text>
+    </Row>
+    <Row Tag="LOC_CIVILIZATION_BARBARIAN_DESCRIPTION">
+      <Text>Rosvojoukot</Text>
+      <Plurality>2</Plurality>
+    </Row>
+    <Row Tag="LOC_NOTIFICATION_NEW_BARBARIAN_CAMP_MESSAGE">
+      <Text>Uusi Ryöstäjien Tukikohta</Text>
+    </Row>
+    <Row Tag="LOC_NOTIFICATION_NEW_BARBARIAN_CAMP_SUMMARY">
+      <Text>Olemme saaneet huhuja, että uusi rosvojoukko on siirtynyt lähialueelle.</Text>
+    </Row>
+    <!-- Overlays -->
+    <Row Tag="LOC_EDGELORD_COMBAT_BONUS_OVERLAY_TT">
+      <Text>Reunan Herra Taistelu Bonuksen Alue</Text>
+    </Row>
+    <!-- Zombie Combat Unit -->
+    <Row Tag="LOC_UNIT_ZOMBIE_NAME">
+      <Text>Zombilauma</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_ZOMBIE_DESCRIPTION">
+      <Text>Tuskin Aseistettu Zombilauma</Text>
+    </Row>
+    <!-- Crippled GDR -->
+    <Row Tag="LOC_UNIT_CRIPPLED_GDR_NAME">
+      <Text>Rampautunut DDR</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_CRIPPLED_GDR_DESCRIPTION">
+      <Text>Tämä jättimäinen kuolinkone on nähnyt parempia päiviä. Se ei koskaan palaa entiselleen, mutta on silti voima, jonka kanssa on otettava huomioon.</Text>
+    </Row>
+    <!-- Faction Specific Unit Naming -->
+    <Row Tag="LOC_UNIT_UNDYING_EYE_NAME">
+      <Text>Kuolematon Silmä</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_PIRATE_TREASURE_TANK_NAME">
+      <Text>Aarrevaunu</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_PIRATE_TREASURE_CRIPPLED_GDR_NAME">
+      <Text>GDRRRrrrr</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_PIRATE_TREASURE_INFANTRY_NAME">
+      <Text>Maaeläjä</Text>
+    </Row>
+    <!-- Combat Modifier Strings -->
+    <Row Tag="LOC_TRAIT_JOCKS_COMBAT_BONUS_DESC">
+      <Text>+{1_Amount} Todista täydellisyys</Text>
+    </Row>
+    <!-- WMDs -->
+    <Row Tag="LOC_WMD_HAIL_MARY_NAME">
+      <Text>Terve Maria</Text>
+    </Row>
+    <Row Tag="LOC_WMD_HAIL_MARY_DISABLED_COOLDOWN">
+      <Text>[COLOR:Red]{1_turns} vuoroa, kunnes seuraava Hail Mary -ydinohjus.[ENDCOLOR]</Text>
+    </Row>
+    <!-- Treasure Locations -->
+    <Row Tag="LOC_TREASURE_UNIT_INFANTRY_RECRUITED">
+      <Text>Löysimme uusia rekryttejä!</Text>
+    </Row>
+    <Row Tag="LOC_TREASURE_UNIT_TANK_RECRUITED">
+      <Text>Se on panssarivaunu!</Text>
+    </Row>
+    <Row Tag="LOC_TREASURE_UNIT_CRIPPLED_GDR_RECRUITED">
+      <Text>GDRRRRrrrr!</Text>
+    </Row>
+    <!-- UFO Unit Names -->
+    <Row Tag="LOC_UFO_UNIT_NAME1">
+      <Text>"Suo-kaasu"</Text>
+    </Row>
+    <Row Tag="LOC_UFO_UNIT_NAME2">
+      <Text>"Harvinaiset pilvet"</Text>
+    </Row>
+    <Row Tag="LOC_UFO_UNIT_NAME3">
+      <Text>"Humalainen Todistaja"</Text>
+    </Row>
+    <Row Tag="LOC_UFO_UNIT_NAME4">
+      <Text>"Nukkumislääkkeet"</Text>
+    </Row>
+    <Row Tag="LOC_UFO_UNIT_NAME5">
+      <Text>"Seurantaamaton Meteoriitti"</Text>
+    </Row>
+    <Row Tag="LOC_UFO_UNIT_NAME6">
+      <Text>"Salaisen aseiden testaus"</Text>
+    </Row>
+  </EnglishText>
+</GameData>

@@ -1,0 +1,405 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- edited with XMLSPY v2004 rel. 2 U (http://www.xmlspy.com) by Ed Beach (Firaxis Games) -->
+<GameData>
+  <BaseGameText>
+    <!-- AI Kudos -->
+    <Row Tag="LOC_DIPLO_KUDO_EXIT_ANY_ANY">
+      <Text>Terve!</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_EXIT_LEADER_CATHERINE_DE_MEDICI_ANY">
+      <Text>Huomaan, että olet myös harjaantunut valtiotaidon hienovaraisemmissa taidoissa. Olen aina itsekin nauttinut hieman vakoilusta.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_EXIT_LEADER_CLEOPATRA_ANY">
+      <Text>Olen kiinnostunut vain ihmisistä, jotka ovat aikani arvoisia. Olet selvästi yksi heistä.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_EXIT_LEADER_BARBAROSSA_ANY">
+      <Text>Annan sinulle tunnustusta varovaisuudestasi. Tuon kaupunkivaltion auttaminen tarkoittaa kutsua kuolemaa.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_EXIT_LEADER_GANDHI_ANY">
+      <Text>Ei ole häpeä pelottelemisessa. Aseen omistaminen on hyvin erilaista kuin sen käyttäminen.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_EXIT_LEADER_GILGAMESH_ANY">
+      <Text>Olet hyvä ystävä ja liittolainen. Gilgamesh muistaa tämän.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_EXIT_LEADER_GORGO_ANY">
+      <Text>Sinusta tulisi hyvä spartalainen... sisukas, vahva, rohkea.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_EXIT_LEADER_HARDRADA_ANY">
+      <Text>Vahva laivasto... se on kaunis näky.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_EXIT_LEADER_HOJO_ANY">
+      <Text>Rakennat imperiumisi nousevana auringonvalona: voimakkaana ja loistavana.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_EXIT_LEADER_MVEMBA_ANY">
+      <Text>Toivotan profeettojenne ja pappienne sanat tervetulleiksi. Opimme niin paljon heidän hyvistä teoistaan.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_EXIT_LEADER_PEDRO_ANY">
+      <Text>Kuvittele kaikki upeat asiat, jotka kansakuntani nerokkaat mielet saavuttavat.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_EXIT_LEADER_PERICLES_ANY">
+      <Text>Olet viisas jättäessäsi naapurimme kaupunkivaltion meille.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_EXIT_LEADER_PETER_GREAT_ANY">
+      <Text>Teidän yhteiskuntaanne kannattaa jäljitellä. Taiteet, tieteet… mitä teiltä puuttuu?</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_EXIT_LEADER_PHILIP_II_ANY">
+      <Text>Olen helpottunut, että ymmärrät meidän olevan sietämättömiä kerettiläisille. Se on tietenkin Jumalaa vastaan.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_EXIT_LEADER_QIN_ANY">
+      <Text>On hyvä, että ette yritä kilpailla mahtavan Qin valtakunnan kanssa. Ihmeemme ovat vertaansa vailla.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_EXIT_LEADER_SALADIN_ANY">
+      <Text>Siunaukset olkoon teidän kanssanne. Levitätte totuutta ja myötätuntoa teoillanne suurenmoisen ja täydellisen Jumalan nimissä.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_EXIT_LEADER_T_ROOSEVELT_ANY">
+      <Text>Kiitos, että pidät rauhaa yllä mantereella. Hyvä sinulle!</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_EXIT_LEADER_TOMYRIS_ANY">
+      <Text>Kahden kansakuntamme välinen suhde ei ole koskaan ollut vahvempi. Toivotamme sinulle monia voittoja rauhan aikoina.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_EXIT_LEADER_TRAJAN_ANY">
+      <Text>Imperiumisi ulottuvuus on kuin Jupiterin taivaalla. Hyvin tehty.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_EXIT_LEADER_VICTORIA_ANY">
+      <Text>Ole hyvä ja ota vastaan lämpimimmät kiitokseni ystävällisistä ponnisteluistasi tällä mantereella, jonka jaamme.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_LEADER_CATHERINE_DE_MEDICI_REASON_ANY">
+      <Text>(Olet vahva diplomaattisessa näkyvyydessä ja vakoojissa)</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_LEADER_CLEOPATRA_REASON_ANY">
+      <Text>(Sinulla on vahva armeija)</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_LEADER_BARBAROSSA_REASON_ANY">
+      <Text>(Et hyökkää etkä liittoudu kaupunkivaltioiden kanssa)</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_LEADER_GANDHI_REASON_ANY">
+      <Text>(Sinä pidät rauhaa yllä)</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_LEADER_GILGAMESH_REASON_ANY">
+      <Text>(Olet yksi ystävistäni)</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_LEADER_GORGO_REASON_ANY">
+      <Text>(Olet taistellut kunniakkaasti etkä antautunut rauhansopimuksessa)</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_LEADER_HARDRADA_REASON_ANY">
+      <Text>(Sinulla on vahva laivasto)</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_LEADER_HOJO_REASON_ANY">
+      <Text>(Sinulla on vahva sotilaallinen voima ja myös uskonnossa ja kulttuurissa)</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_LEADER_MVEMBA_REASON_ANY">
+      <Text>(Olet perustanut uskonnon ja tuonut sen Kongoon)</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_LEADER_PEDRO_REASON_ANY">
+      <Text>(Et ole uhkaamassa saada enemmän Suuria Henkilöitä)</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_LEADER_PERICLES_REASON_ANY">
+      <Text>(Et kilpaile kaupunkivaltioiden kanssa)</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_LEADER_PETER_GREAT_REASON_ANY">
+      <Text>(Olet vahva tieteessä ja kulttuurissa)</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_LEADER_PHILIP_II_REASON_ANY">
+      <Text>(Sinulla on sama uskonto)</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_LEADER_QIN_REASON_ANY">
+      <Text>(Et uhkaa rakentaa enemmän ihmeitä)</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_LEADER_SALADIN_REASON_ANY">
+      <Text>(Sinulla on hänen uskonnollinen rakennuksensa imperiumissasi)</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_LEADER_T_ROOSEVELT_REASON_ANY">
+      <Text>(Olet pitänyt rauhan hänen kotimaanosallaan)</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_LEADER_TOMYRIS_REASON_ANY">
+      <Text>(Olet yksi hänen ystävistään)</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_LEADER_TRAJAN_REASON_ANY">
+      <Text>(Imperiumisi on laaja)</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_LEADER_VICTORIA_REASON_ANY">
+      <Text>(Sinulla on sama kotimanner)</Text>
+    </Row>
+    <!-- Generic kudos for random agendas -->
+    <Row Tag="LOC_DIPLO_KUDO_LEADER_ANY_REASON_ANY">
+      <Text>Kunnia - Syy tuntematon</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_LEADER_ANY_REASON_AGENDA_HIGH_CULTURE">
+      <Text>Olen vaikuttunut ainutlaatuisesta kulttuurista, jota kansanne on kehittämässä.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_LEADER_ANY_REASON_AGENDA_HIGH_HAPPINESS">
+      <Text>Kuulen puhetta, että kansasi haluaa juhlia hallintoasi. Hienoa työtä pitää heidät iloisina.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_LEADER_ANY_REASON_AGENDA_HIGH_INCOME">
+      <Text>Valtionvarainne täyttyy varsin mukavasti. On aina mukavaa, että tuloja on niin vahvasti, eikö olekin?</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_LEADER_ANY_REASON_AGENDA_HIGH_INDUSTRY">
+      <Text>Ojennan lämpimimmät onnitteluni kansasi tuotteliaisuudesta.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_LEADER_ANY_REASON_AGENDA_MODIFIER_NOT_COMPETING_MINORS">
+      <Text>Olemme todellisia ystäviä pienempien sivilisaatioiden kanssa. Arvostamme sitä, että tunnustat tämän tosiasian.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_LEADER_ANY_REASON_AGENDA_HIGH_POPULATION">
+      <Text>Väkimäärä, joka asuu valtakunnassasi, on todella vaikuttava.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_LEADER_ANY_REASON_AGENDA_HIGH_SCIENCE">
+      <Text>Olen vaikuttunut tieteellisen tutkimuksenne syvällisyydestä.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_LEADER_ANY_REASON_AGENDA_HIGH_STANDING_ARMY">
+      <Text>Rakastan johtajaa, jota ympäröi vaikuttava sotilasvoima.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_LEADER_ANY_REASON_AGENDA_ENJOYS_WAR">
+      <Text>Se on taistelussa, jossa sivilisaation todellinen sielu paljastuu. Parhaan miehen voittaa.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_LEADER_ANY_REASON_AGENDA_MODIFIER_GREAT_PERSON_ADVOCATE_LAG">
+      <Text>Olen iloinen nähdessäni, että maailman suuret mielet suosivat valtakuntaamme sinun sijaan.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_LEADER_ANY_REASON_AGENDA_MODIFIER_WONDER_ADVOCATE_LAG">
+      <Text>Se tekee minut iloiseksi, että annat meidän rakentaa ihmeen.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_LEADER_ANY_REASON_AGENDA_HIGH_PROTECT_CITY_STATES">
+      <Text>Sinun suojelusi kaupunkivaltion oikeudesta olemassaoloon on esimerkki, jota koko maailman tulisi seurata.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_LEADER_ANY_REASON_AGENDA_MED_PROTECT_CITY_STATES">
+      <Text>Vahvojen tulisi suojella heikkoja. On mukava nähdä, että olet samaa mieltä.</Text>
+    </Row>
+    <!--Kudos for future random agendas (not yet implemented)-->
+    <Row Tag="LOC_DIPLO_KUDO_LEADER_ANY_REASON_AGENDA_HIGH_AIRPOWER">
+      <Text>Täytyy sanoa, että ilmavoimiesi voima ei ole sellainen, jolla voi leikkiä. Erittäin mukavaa.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_LEADER_ANY_REASON_AGENDA_PROTECTS_CITY_STATES">
+      <Text>On ihailtavaa huolehtia niistä, jotka eivät voi huolehtia itsestään.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_LEADER_ANY_REASON_AGENDA_CLEARS_BARBARIAN_CAMPS">
+      <Text>Nämä barbaarit ovat olleet kiusa meille kaikille. Kiitos avustasi!</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_LEADER_ANY_REASON_AGENDA_ENVIRONMENT">
+      <Text>Meille on annettu vain yksi maapallo, ja olen iloinen, etten ole ainoa, joka kunnioittaa sitä.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_LEADER_ANY_REASON_AGENDA_EXPLOITATION">
+      <Text>Maailma on meidän valloitettavanamme! Ja sen olet valloittanut.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_LEADER_ANY_REASON_AGENDA_SAME_GOVERNMENT">
+      <Text>Huomaan, että olemme samanhenkisiä, ja minun täytyy kehua hallintotapojasi.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_LEADER_ANY_REASON_AGENDA_HIGH_NUKE_LOVE">
+      <Text>Suuret mielet ajattelevat samalla tavalla, huomaan. Tuolla teknologialla on niin monia käyttötarkoituksia...</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_LEADER_ANY_REASON_AGENDA_HIGH_FAITH">
+      <Text>Rauha sinulle ja omasillesi. On rohkaisevaa nähdä toinen yhtä hurskas kuin minäkin.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_LEADER_ANY_REASON_AGENDA_LOW_EXPLORATION">
+      <Text>Kyllä, erittäin hyvä. Jätä tutkiminen minun tehtäväkseni.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_LEADER_ANY_REASON_AGENDA_PARANOID">
+      <Text>Olen helpottunut huomatessani, että valtakuntasi ei muodosta uhkaa omallemme.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_AGENDA_EXPLANATION">
+      <Text>[NEWLINE](Olet tyydyttänyt {Name}:n agendan, {Agenda})</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_LEADER_ANY_REASON_AGENDA_ZEALOT">
+      <Text>Vaikka olemme tehneet kaikkemme, minua huolestuttaa yhä, että on joitakin sieluja, jotka eivät halua tulla pelastetuiksi</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_LEADER_MONTEZUMA_REASON_AGENDA_ZEALOT">
+      <Text>On hyvä, että olet valinnut oikean uskonnon. Teit sen todennäköisesti minua ihaillen. Se on ymmärrettävää.</Text>
+    </Row>
+    <!-- AI Warnings-->
+    <Row Tag="LOC_DIPLO_WARNING_EXIT_ANY_ANY">
+      <Text>POISTU</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_EXIT_LEADER_CATHERINE_DE_MEDICI_ANY">
+      <Text>Sinun todella kannattaisi alkaa kiinnittää huomiota ympärilläsi tapahtuviin asioihin. Täällä pelataan pelejä niin monella tasolla.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_EXIT_LEADER_CLEOPATRA_ANY">
+      <Text>Et ole arvokas nauttimaan läsnäolostamme. Voimasi on yhtä hauras kuin armeijasi on heikko.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_EXIT_LEADER_BARBAROSSA_ANY">
+      <Text>Tuhoan viholliseni, ja jos jatkat heidän auttamistaan, tuhoan sinutkin.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_EXIT_LEADER_GANDHI_ANY">
+      <Text>Jos olet niin verenhimoinen, ehkä on parempi panna loppu johtajuudellesi.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_EXIT_LEADER_GILGAMESH_ANY">
+      <Text>Jos vahingoitat ystäviäni, kohtaat Urukin voiman; tämän minä lupaan sinulle.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_EXIT_LEADER_GORGO_ANY">
+      <Text>Oletko todella niin pelkuri, että välttelet verenvuodatusta? Antaudutko noin helposti? Missä on kunniasi?</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_EXIT_LEADER_HARDRADA_ANY">
+      <Text>Merisi ovat suojattomia, ystävä. Niitä on liian helppo ryöstää.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_EXIT_LEADER_HOJO_ANY">
+      <Text>Seurata Bushidoa tarkoittaa kehon, mielen ja sielun harjoittamista... mutta missä teidän kansanne voi tehdä niin?</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_EXIT_LEADER_MVEMBA_ANY">
+      <Text>Voin vain olettaa, että haluttomuutesi levittää uskontoasi johtuu vakaumuksen puutteesta.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_EXIT_LEADER_PEDRO_ANY">
+      <Text>Parhaat insinöörisi ja arkkitehtisi olisivat onnellisempia paikassa, jossa he voisivat kasvaa. Esimerkiksi Brasiliassa.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_EXIT_LEADER_PERICLES_ANY">
+      <Text>Tuo kaupunki on meidän. Ehdotan, ettet sekaantuisi asiaan.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_EXIT_LEADER_PETER_GREAT_ANY">
+      <Text>Kansasi kaipaa tietoa ja kauneutta, ja kuitenkin jätät tieteen ja taiteen huomiotta. Miksi?</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_EXIT_LEADER_PHILIP_II_ANY">
+      <Text>Pikemminkin kuin katumuksellinen, olet rienaava. Jumalan kosto on tuleva sinun päällesi.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_EXIT_LEADER_QIN_ANY">
+      <Text>Mihin ihmeisiin sinun tarvitsee katsella, kun voit tarkastella Keskustan valtakunnan töitä?</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_EXIT_LEADER_SALADIN_ANY">
+      <Text>En siedä jumalanpilkkaa. Maksat pilkastasi korkeinta kohtaan, häntä jolla ei ole puutteita.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_EXIT_LEADER_T_ROOSEVELT_ANY">
+      <Text>Ei yksikään mies ole lain yläpuolella. Sinun on syytä muistaa se.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_EXIT_LEADER_TOMYRIS_ANY">
+      <Text>Uskollisuus on oma palkintonsa. Etkö tiedä tätä?</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_EXIT_LEADER_TRAJAN_ANY">
+      <Text>Olet jättänyt maan rikkaimmat osat vihollistesi valloitettavaksi. Pelkäätkö laajentumista niin paljon?</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_EXIT_LEADER_VICTORIA_ANY">
+      <Text>Astelet vaarallisilla vesillä Englannin ja sen uskollisten siirtokuntien edessä.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_LEADER_CATHERINE_DE_MEDICI_REASON_ANY">
+      <Text>(Olet heikko diplomaattisessa näkyvyydessä ja vakoojissa.)</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_LEADER_CLEOPATRA_REASON_ANY">
+      <Text>(Sinulla on heikko sotilasvoima.)</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_LEADER_BARBAROSSA_REASON_ANY">
+      <Text>(Valloitat tai liittoudut kaupunkivaltioiden kanssa.)</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_LEADER_GANDHI_REASON_ANY">
+      <Text>(Sinä harjoitat sotahulluutta.)</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_LEADER_GILGAMESH_REASON_ANY">
+      <Text>(Olet tuominnut yhden ystävistäni.)</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_LEADER_GORGO_REASON_ANY">
+      <Text>(Et ole koskaan käynyt sotaa tai antautunut rauhansopimuksessa.)</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_LEADER_HARDRADA_REASON_ANY">
+      <Text>(Sinulla on heikko laivasto.)</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_LEADER_HOJO_REASON_ANY">
+      <Text>(Olet vahva sotilaallisesti, mutta et uskon ja kulttuurin alalla.)</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_LEADER_MVEMBA_REASON_ANY">
+      <Text>(Olet perustanut uskonnon, mutta et ole tuonut sitä Kongoon.)</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_LEADER_PEDRO_REASON_ANY">
+      <Text>(Olet värvännyt lisää Suuria Ihmisiä.)</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_LEADER_PERICLES_REASON_ANY">
+      <Text>(Sinä kilpailet kaupunkivaltioiden yli.)</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_LEADER_PETER_GREAT_REASON_ANY">
+      <Text>(Olet heikko tieteessä ja kulttuurissa.)</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_LEADER_PHILIP_II_REASON_ANY">
+      <Text>(Sinä levität uskontoasi hänen kaupunkeihinsa.)</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_LEADER_QIN_REASON_ANY">
+      <Text>(Olet rakentanut enemmän ihmeitä.)</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_LEADER_SALADIN_REASON_ANY">
+      <Text>(Aloitit kilpailevan uskonnon, erityisesti jos olet sodassa sivilisaation kanssa, joka seuraa hänen uskontoaan.)</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_LEADER_T_ROOSEVELT_REASON_ANY">
+      <Text>(Olet hyökännyt jonkun kimppuun hänen kotimannermaallaan.)</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_LEADER_TOMYRIS_REASON_ANY">
+      <Text>(Olet selkäänpuukottanut ystävän tai julistanut yllätys sodan.)</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_LEADER_TRAJAN_REASON_ANY">
+      <Text>(Imperiumisi on pieni.)</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_LEADER_VICTORIA_REASON_ANY">
+      <Text>(Sinulla on läsnäoloa mantereella, jolle hän haluaa asettua.)</Text>
+    </Row>
+    <!-- Generic warnings for random agendas -->
+    <Row Tag="LOC_DIPLO_WARNING_LEADER_ANY_REASON_ANY">
+      <Text>Varoitus - Syy tuntematon</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_LEADER_ANY_REASON_AGENDA_LOW_CULTURE">
+      <Text>Ette tee paljoa kehittääksenne vahvaa kulttuuria. Mitä meidän tulisi muistaa kansastanne?</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_LEADER_ANY_REASON_AGENDA_LOW_HAPPINESS">
+      <Text>Saatat haluta tutkia muutamia lisämukavuuksia kansalaisillesi. En usko, että he nauttivat hallinnostasi.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_LEADER_ANY_REASON_AGENDA_LOW_INCOME">
+      <Text>Valtakuntasi on menossa kohti vararikkoa. Kuinka voit selvitä velkojen kasautuessa?</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_LEADER_ANY_REASON_AGENDA_MODIFIER_COMPETING_MINORS">
+      <Text>Astut vaaralliselle maaperälle tehdessäsi yhteistyötä kaupunkivaltioiden kanssa. Jätä ne meille.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_LEADER_ANY_REASON_AGENDA_LOW_INDUSTRY">
+      <Text>Kansasi on laiska ja kelvoton. Jos ette voi tuottaa mitään, sivistyksenne unohtuu pian.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_LEADER_ANY_REASON_AGENDA_LOW_POPULATION">
+      <Text>Imperiumissasi asuu niin vähän ihmisiä. Sen täytyy olla vaikea saada mitään aikaan.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_LEADER_ANY_REASON_AGENDA_LOW_SCIENCE">
+      <Text>Et käytä paljon aikaa tutkimukseen. Kuinka kansasi pysyy mukana?</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_LEADER_ANY_REASON_AGENDA_LOW_STANDING_ARMY">
+      <Text>Sinulla on niin vähän joukkoja. Etkö pelkää henkesi edestä?</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_LEADER_ANY_REASON_AGENDA_PARANOID">
+      <Text>Kaupunkisi ovat niin lähellä. Joukkosi ovat niin vahvoja. Teet minut hermostuneeksi!</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_LEADER_ANY_REASON_AGENDA_MODIFIER_GREAT_PERSON_ADVOCATE_LEAD">
+      <Text>Sinun suurten henkilöiden värvääminen, joita me tavoittelimme, on muodostumassa todelliseksi ongelmaksi.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_LEADER_ANY_REASON_AGENDA_MODIFIER_WONDER_ADVOCATE_LEAD">
+      <Text>Etkö tajua, että meidän on tarkoitus olla ihmeiden ylivoimaisia rakentajia?</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_LEADER_ANY_REASON_AGENDA_HIGH_ATTACK_CITY_STATES">
+      <Text>Vain pelkurit hyökkäävät maailman pienten valtojen kimppuun. Ette ole meille minkään arvoisia.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_LEADER_ANY_REASON_AGENDA_MED_ATACK_CITY_STATES">
+      <Text>Pidä tämä varoituksena. Älä hyökkää pienvaltojen kimppuun uudelleen.</Text>
+    </Row>
+    <!--Warnings for future random agendas (not yet implemented)-->
+    <Row Tag="LOC_DIPLO_WARNING_LEADER_ANY_REASON_AGENDA_LOW_AIRPOWER">
+      <Text>Ei ole kunniaa pitää jalkoja maassa. Sinun pitäisi todella kokeilla ilmavoimien rakentamista.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_LEADER_ANY_REASON_AGENDA_ATTACKS_CITY_STATES">
+      <Text>On surullista kiusata heikompia.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_LEADER_ANY_REASON_AGENDA_IGNORES_BARBARIAN_CAMPS">
+      <Text>Miten voit antaa noille barbaareille mellastaa niin lähellä kotiasi?</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_LEADER_ANY_REASON_AGENDA_ENVIRONMENT">
+      <Text>Minun täytyy kertoa teille, että maapallon tuhoaminen ei vaikuta vain teihin, vaan myös naapureihinne.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_LEADER_ANY_REASON_AGENDA_EXPLOITATION">
+      <Text>Runsaita maita ympäröi sinua! Kuinka voit jättää ne huomiotta?</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_LEADER_ANY_REASON_AGENDA_DIFFERENT_GOVERNMENT">
+      <Text>Eroavaisuutemme ideologiassa ovat vasta alkua. En voi hyväksyä tapaa, jolla hallitset kansaasi...</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_LEADER_ANY_REASON_AGENDA_LOW_NUKE_LOVE">
+      <Text>Ydinaseet ovat tulevaisuus! Kuinka et voi nähdä sitä?</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_LEADER_ANY_REASON_AGENDA_LOW_FAITH">
+      <Text>Mikä ohjaa sinua? Et varmasti voi uskoa tyhjään. Tule, näytä kansallesi valo!</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_LEADER_ANY_REASON_AGENDA_HIGH_EXPLORATION">
+      <Text>Vain tietty määrä voidaan löytää, ja pelkään, etten voi sietää ketään, joka lähtee liikkeelle omien tutkimusmatkailijoideni edellä.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_AGENDA_EXPLANATION">
+      <Text>[NEWLINE](Olet rikkonut {Name}:n agendaa, {Agenda})</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_LEADER_MONTEZUMA_REASON_AGENDA_ZEALOT">
+      <Text>Annan uskontoni sinulle lahjaksi! Miksi et hyväksy sitä? Häpäiset itsesi ja kohtaat tuhon tuonpuoleisessa!</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_LEADER_ANY_REASON_AGENDA_ZEALOT">
+      <Text>Aion nähdä sielusi pelastuksen, halusitpa sitä tai et!</Text>
+    </Row>
+  </BaseGameText>
+</GameData>

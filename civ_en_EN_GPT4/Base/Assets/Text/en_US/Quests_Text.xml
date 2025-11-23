@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- edited with XMLSPY v2004 rel. 2 U (http://www.xmlspy.com) by Anton Strenger (Firaxis Games) -->
+<GameData>
+  <BaseGameText>
+    <!--Instance Names-->
+    <Row Tag="LOC_QUEST_TRAIN_UNIT_TYPE_INSTANCE_NAME">
+      <Text>Kouluta {LOC_GRAMMAR_A_AN &lt;&lt; {1_UnitName}}.</Text>
+    </Row>
+    <Row Tag="LOC_QUEST_ZONE_DISTRICT_TYPE_INSTANCE_NAME">
+      <Text>Rakenna {LOC_GRAMMAR_A_AN &lt;&lt; {1_DistrictName}}.</Text>
+    </Row>
+    <Row Tag="LOC_QUEST_TRIGGER_TECH_BOOST_INSTANCE_NAME">
+      <Text>Laukaise [ICON_TechBoosted] Eureka {1_TechName} -tekniikalle.</Text>
+    </Row>
+    <Row Tag="LOC_QUEST_TRIGGER_CIVIC_BOOST_INSTANCE_NAME">
+      <Text>Laukaise [ICON_CivicBoosted] inspiraatio kohteelle {1_CivicName}.</Text>
+    </Row>
+    <Row Tag="LOC_QUEST_RECRUIT_GREAT_PERSON_CLASS_INSTANCE_NAME">
+      <Text>Rekrytoi {LOC_GRAMMAR_A_AN &lt;&lt; {1_GreatPersonClassName}}.</Text>
+    </Row>
+    <!--Descriptions-->
+    <Row Tag="LOC_QUEST_CONVERT_CAPITAL_TO_RELIGION_DESCRIPTION">
+      <Text>Muuta kaupunkivaltio omaksi [ICON_Religion] uskonnoksesi.</Text>
+    </Row>
+    <Row Tag="LOC_QUEST_SEND_TRADE_ROUTE_DESCRIPTION">
+      <Text>Lähetä [ICON_TradeRoute] kauppareitti kaupunkivaltioon.</Text>
+    </Row>
+    <Row Tag="LOC_QUEST_CLEAR_BARBARIAN_CAMP_DESCRIPTION">
+      <Text>Tuhoa yksi [ICON_Barbarian] barbaarisen leirin viiden ruudun säteellä kaupungista.</Text>
+    </Row>
+    <Row Tag="LOC_QUEST_TRAIN_UNIT_TYPE_DESCRIPTION">
+      <Text>Kouluta satunnaisesti valittu sotilaallinen [ICON_Unit] yksikkötyyppi.</Text>
+    </Row>
+    <Row Tag="LOC_QUEST_ZONE_DISTRICT_TYPE_DESCRIPTION">
+      <Text>Rakenna satunnaisesti valittu erikoistumisen [ICON_District] aluetype.</Text>
+    </Row>
+    <Row Tag="LOC_QUEST_TRIGGER_TECH_BOOST_DESCRIPTION">
+      <Text>Laukaise satunnaisesti valittu [ICON_TechBoosted] Eureka-hetki.</Text>
+    </Row>
+    <Row Tag="LOC_QUEST_TRIGGER_CIVIC_BOOST_DESCRIPTION">
+      <Text>Laukaise satunnaisesti valittu [ICON_CivicBoosted] inspiraatiohetki.</Text>
+    </Row>
+    <Row Tag="LOC_QUEST_RECRUIT_GREAT_PERSON_CLASS_DESCRIPTION">
+      <Text>Rekrytoi satunnaisesti valittu [ICON_GreatPerson] Suuren Henkilön luokka.</Text>
+    </Row>
+    <!--Instance Descriptions-->
+    <Row Tag="LOC_QUEST_TRAIN_UNIT_TYPE_INSTANCE_DESCRIPTION">
+      <Text>Kouluta {LOC_GRAMMAR_A_AN &lt;&lt; {1_UnitName}} sotilasyksikkö.</Text>
+    </Row>
+    <Row Tag="LOC_QUEST_ZONE_DISTRICT_TYPE_INSTANCE_DESCRIPTION">
+      <Text>Rakenna {LOC_GRAMMAR_A_AN &lt;&lt; {1_DistrictName}} alue.</Text>
+    </Row>
+    <Row Tag="LOC_QUEST_TRIGGER_TECH_BOOST_INSTANCE_DESCRIPTION">
+      <Text>Laukaise [ICON_TechBoosted] Eureka-hetki {1_TechnologyName} teknologialle.</Text>
+    </Row>
+    <Row Tag="LOC_QUEST_TRIGGER_CIVIC_BOOST_INSTANCE_DESCRIPTION">
+      <Text>Laukaise [ICON_CivicBoosted] inspiraatiohetki {1_CivicName} yhteiskuntaopille.</Text>
+    </Row>
+    <Row Tag="LOC_QUEST_RECRUIT_GREAT_PERSON_CLASS_INSTANCE_DESCRIPTION">
+      <Text>Värvää yksi {1_IconString} {2_GreatPersonClassName}.</Text>
+    </Row>
+    <!--Rewards-->
+    <Row Tag="LOC_QUEST_REWARD_ENVOYS">
+      <Text>[ICON_Envoy] Lähettiläät</Text>
+    </Row>
+    <!--Instance Rewards-->
+    <Row Tag="LOC_QUEST_REWARD_ENVOYS_NUMBER">
+      <Text>[ICON_Envoy] {1_Amount} {1_Amount : plural 1?Lähettiläs; other?Lähettiläät;}</Text>
+    </Row>
+  </BaseGameText>
+</GameData>

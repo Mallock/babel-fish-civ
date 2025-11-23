@@ -1,0 +1,854 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- edited with XMLSPY v2004 rel. 2 U (http://www.xmlspy.com) by Ed Beach (Firaxis Games) -->
+<GameData>
+  <BaseGameText>
+    <!-- Civics-->
+    <Row Tag="LOC_CIVIC_FOREIGN_TRADE_DESCRIPTION">
+      <Text>Mahdollistaa [ICON_TradeRoute] kauppareittien luomisen.</Text>
+    </Row>
+    <Row Tag="LOC_CIVIC_MILITARY_TRADITION_DESCRIPTION">
+      <Text>Myöntää sivuttais- ja tukitaistelubonukset kaikille taisteluyksiköille.</Text>
+    </Row>
+    <Row Tag="LOC_CIVIC_EARLY_EMPIRE_DESCRIPTION">
+      <Text>Avaa kyvyt valvoa rajoja ja myöntää avoimet rajat muille sivilisaatioille.</Text>
+    </Row>
+    <Row Tag="LOC_CIVIC_MYSTICISM_DESCRIPTION">
+      <Text>Palkitsee 1 [ICON_Envoy] Lähettilään.</Text>
+    </Row>
+    <Row Tag="LOC_CIVIC_MILITARY_TRAINING_DESCRIPTION">
+      <Text>Antaa 1 [ICON_Envoy] lähettiläs.</Text>
+    </Row>
+    <Row Tag="LOC_CIVIC_THEOLOGY_DESCRIPTION">
+      <Text>Myöntää 1 [ICON_Envoy] Lähettiläs.</Text>
+    </Row>
+    <Row Tag="LOC_CIVIC_NAVAL_TRADITION_DESCRIPTION">
+      <Text>Myöntää 1 [ICON_Envoy] Lähettiläs.</Text>
+    </Row>
+    <Row Tag="LOC_CIVIC_FEUDALISM_DESCRIPTION">
+      <Text>Maatalousparannukset saavat nyt +1 [ICON_Food] ruokaa jokaista kahta vierekkäistä maatalousparannusta kohti.</Text>
+    </Row>
+    <Row Tag="LOC_CIVIC_CIVIL_SERVICE_DESCRIPTION">
+      <Text>Sallii liittoutumat.</Text>
+    </Row>
+    <Row Tag="LOC_CIVIC_MERCENARIES_DESCRIPTION">
+      <Text>Palkitsee 1 [ICON_Envoy] Lähettilään.</Text>
+    </Row>
+    <Row Tag="LOC_CIVIC_EXPLORATION_DESCRIPTION">
+      <Text>Laidunparannukset saavat +1 [ICON_Food] ruokaa.</Text>
+    </Row>
+    <Row Tag="LOC_CIVIC_DIPLOMATIC_SERVICE_DESCRIPTION">
+      <Text>Antaa kyvyn rakentaa Vakooja.</Text>
+    </Row>
+    <Row Tag="LOC_CIVIC_MERCANTILISM_DESCRIPTION">
+      <Text>Leirin parannukset saavat +1 [ICON_Production] tuotantoa ja +1 [ICON_Food] ruokaa</Text>
+    </Row>
+    <Row Tag="LOC_CIVIC_THE_ENLIGHTENMENT_DESCRIPTION">
+      <Text>Uskonnolliset [ICON_Tourism] matkailuvaikutukset ovat puolitettuja verrattuna sivilisaatioosi.</Text>
+    </Row>
+    <Row Tag="LOC_CIVIC_COLONIALISM_DESCRIPTION">
+      <Text>Palkitsee 2 [ICON_Envoy] lähettiläällä.</Text>
+    </Row>
+    <Row Tag="LOC_CIVIC_CIVIL_ENGINEERING_DESCRIPTION">
+      <Text>Voi rakentaa maatiloja Ruohomäille ja Tasankomäille.</Text>
+    </Row>
+    <Row Tag="LOC_CIVIC_NATIONALISM_DESCRIPTION">
+      <Text>Myöntää mahdollisuuden rakentaa ylimääräisen vakoojan. Mahdollistaa kahden samanlaisen yksikön yhdistämisen Armeijakunnaksi tai Laivastoksi. Sallii yhden uuden Casus Bellin, jota voidaan käyttää sotien oikeuttamiseen: Siirtomaasota.</Text>
+    </Row>
+    <Row Tag="LOC_CIVIC_OPERA_BALLET_DESCRIPTION">
+      <Text>Palkitsee 2 [ICON_Envoy] lähettilästä.</Text>
+    </Row>
+    <Row Tag="LOC_CIVIC_NATURAL_HISTORY_DESCRIPTION">
+      <Text>Paljastaa [ICON_RESOURCE_ANTIQUITY_SITE] muinaiskohteet. Mahdollistaa arkeologien rakentamisen. Myöntää 2 [ICON_Envoy] lähettilästä.</Text>
+    </Row>
+    <Row Tag="LOC_CIVIC_SCORCHED_EARTH_DESCRIPTION">
+      <Text>Palkitsee 2 [ICON_Envoy] lähettiläällä.</Text>
+    </Row>
+    <Row Tag="LOC_CIVIC_CONSERVATION_DESCRIPTION">
+      <Text>Palkitsee 3 [ICON_Envoy] lähettiläällä. Mahdollistaa Kansallispuistojen rakentamisen ja Luonnontieteilijöiden ostamisen [ICON_Faith] Uskolla. Mahdollistaa Rakentajien istuttaa metsää (toisen kasvun). Sinun alueellasi olevat metsät, joita ei ole koskaan poistettu (vanha kasvu), saavat +1 Viehätysvoimaa. Saat [ICON_TOURISM] Matkailua Muureista.</Text>
+    </Row>
+    <Row Tag="LOC_CIVIC_MOBILIZATION_DESCRIPTION">
+      <Text>Mahdollistaa puolustussopimusten muodostamisen. Mahdollistaa kolmen samanlaisen yksikön yhdistämisen armeijaksi tai armadaksi. Mahdollistaa yhden uuden Casus Bellin, jota voidaan käyttää sotien oikeuttamiseen: alueellisen laajenemisen sota.</Text>
+    </Row>
+    <Row Tag="LOC_CIVIC_IDEOLOGY_DESCRIPTION">
+      <Text>Myöntää mahdollisuuden rakentaa ylimääräinen vakooja.</Text>
+    </Row>
+    <Row Tag="LOC_CIVIC_COLD_WAR_DESCRIPTION">
+      <Text>Antaa mahdollisuuden rakentaa yhden ylimääräisen vakoojan.</Text>
+    </Row>
+    <Row Tag="LOC_CIVIC_CULTURAL_HERITAGE_DESCRIPTION">
+      <Text>Paljastaa [ICON_RESOURCE_SHIPWRECK] Haaksirikot ja mahdollistaa arkeologien poimia [ICON_GreatWork_Artifact] Artefakteja niistä. Palkitsee 3 [ICON_Envoy] Lähettiläällä</Text>
+    </Row>
+    <Row Tag="LOC_CIVIC_RAPID_DEPLOYMENT_DESCRIPTION">
+      <Text>Mahdollistaa maayksiköiden kuljettamisen lentokenttien välillä, jotka sisältävät lentokoneiden pysäköintialueita.</Text>
+    </Row>
+    <Row Tag="LOC_CIVIC_GLOBALIZATION_DESCRIPTION">
+      <Text>+2 [ICON_Gold] kultaa plantaaseille.</Text>
+    </Row>
+    <Row Tag="LOC_CIVIC_FUTURE_CIVIC_DESCRIPTION">
+      <Text>Voidaan suorittaa useita kertoja, mikä lisää pisteitäsi kohti pisteytysvoittoa.</Text>
+    </Row>
+    <Row Tag="LOC_CIVIC_ENVOY_AWARDED_TOOLTIP">
+      <Text>Palkitsee {1_NumOfEnvoys} [ICON_Envoy] {1_NumOfEnvoys : plural 1?Lähettiläs; other?Lähettiläät;}</Text>
+    </Row>
+    <!-- Civic Boosts-->
+    <Row Tag="LOC_BOOST_TRIGGER_CRAFTSMANSHIP">
+      <Text>Paranna 3 laattaa.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_FOREIGN_TRADE">
+      <Text>Löydä toinen maanosa.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_MILITARY_TRADITION">
+      <Text>Puhdista barbaarien leiri.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_STATE_WORKFORCE">
+      <Text>Rakenna mikä tahansa erikoisaluetta.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_EARLY_EMPIRE">
+      <Text>Kasvata sivilisaatiosi vähintään 6 väestön suuruiseksi.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_MYSTICISM">
+      <Text>Perusta panteoni.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_GAMES_RECREATION">
+      <Text>Tutki Rakennusteknologia.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_POLITICAL_PHILOSOPHY">
+      <Text>Kohtaa 3 kaupunkivaltiota.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_DRAMA_POETRY">
+      <Text>Rakenna ihme.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_MILITARY_TRAINING">
+      <Text>Rakenna leiri.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_DEFENSIVE_TACTICS">
+      <Text>Ole sodanjulistuksen kohteena.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_RECORDED_HISTORY">
+      <Text>Rakenna 2 kampusaluetta.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_THEOLOGY">
+      <Text>Perusta uskonto.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_NAVAL_TRADITION">
+      <Text>Tuhoa yksikkö Quadriremellä.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_FEUDALISM">
+      <Text>Rakenna 6 maatilaa.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_CIVIL_SERVICE">
+      <Text>Kasvata kaupungin väkiluku 10 asukkaaseen.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_MERCENARIES">
+      <Text>Omista 8 maataisteluyksikköä sotilaallisessa arsenaalissasi.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_MEDIEVAL_FAIRES">
+      <Text>Ylläpidä 4 kauppareittiä.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_GUILDS">
+      <Text>Rakenna 2 toria.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_DIVINE_RIGHT">
+      <Text>Rakenna 2 temppeliä.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_EXPLORATION">
+      <Text>Rakenna 2 karavellia.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_HUMANISM">
+      <Text>Hanki Suuri Taiteilija.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_DIPLOMATIC_SERVICE">
+      <Text>Tee liitto toisen sivilisaation kanssa.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_REFORMED_CHURCH">
+      <Text>Omista 6 kaupunkia, jotka seuraavat uskontoasi.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_MERCANTILISM">
+      <Text>Hanki Suuri Kauppias.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_THE_ENLIGHTENMENT">
+      <Text>Hanki 3 suurta henkilöä.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_CIVIL_ENGINEERING">
+      <Text>Rakenna 7 erilaista erikoisaluetta.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_NATIONALISM">
+      <Text>Julista sota käyttäen casus bellin perusteluja.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_OPERA_BALLET">
+      <Text>Rakenna taidemuseo.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_COLONIALISM">
+      <Text>Tutki tähtitieteen teknologiaa.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_NATURAL_HISTORY">
+      <Text>Rakenna arkeologinen museo.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_URBANIZATION">
+      <Text>Kasvata kaupungin väkiluku 15:een.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_SCORCHED_EARTH">
+      <Text>Rakenna 2 kenttätykkiä.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_CONSERVATION">
+      <Text>Omista asuinalue, jolla on henkeäsalpaava viehätysvoima.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_MOBILIZATION">
+      <Text>Omista 3 armeijakuntaa sotilaallisessa.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_MASS_MEDIA">
+      <Text>Tutki Radio.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_CAPITALISM">
+      <Text>Rakenna 3 pörssikeskusta.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_NUCLEAR_PROGRAM">
+      <Text>Rakenna tutkimuslaboratorio.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_SUFFRAGE">
+      <Text>Rakenna 4 viemäriä.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_TOTALITARIANISM">
+      <Text>Rakenna 3 sotilasakatemiaa.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_CLASS_STRUGGLE">
+      <Text>Rakenna 3 tehdasta.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_COLD_WAR">
+      <Text>Tutki ydinfission teknologiaa.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_PROFESSIONAL_SPORTS">
+      <Text>Rakenna 4 viihdekompleksin aluetta.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_CULTURAL_HERITAGE">
+      <Text>Omista teemarakennus.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_RAPID_DEPLOYMENT">
+      <Text>Rakenna lentokenttä tai lentosuora vieraalle mantereelle.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_SPACE_RACE">
+      <Text>Rakenna avaruussatama-alue.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_GLOBALIZATION">
+      <Text>Rakenna 3 lentokenttää.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_SOCIAL_MEDIA">
+      <Text>Tutki telekommunikaatioteknologiaa.</Text>
+    </Row>
+    <!-- Civic Boosts Long Descriptions-->
+    <Row Tag="LOC_BOOST_TRIGGER_LONGDESC_CRAFTSMANSHIP">
+      <Text>Kun ensimmäisen kaupunkimme ympärillä oleva maa kehittyy mukavasti, voimme hienosäätää tuotantotekniikoitamme.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_LONGDESC_FOREIGN_TRADE">
+      <Text>Löydettyämme toisen mantereen ymmärrämme, että laaja maailma tarjoaa runsaasti kaupankäyntimahdollisuuksia.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_LONGDESC_MILITARY_TRADITION">
+      <Text>Sotilaasi toivovat, että voittosi barbaarien leiristä on alku pitkälle linjalle sotilaallisista menestyksistä.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_LONGDESC_STATE_WORKFORCE">
+      <Text>Ensimmäisen alueen käyttöönotto on osoittanut valtion projektien työntekijöiden värväämisen arvon.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_LONGDESC_EARLY_EMPIRE">
+      <Text>Kasvava määrä kansalaisia maassasi unelmoi imperiumin omistamisesta.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_LONGDESC_MYSTICISM">
+      <Text>Palvonta pantheon jumalistan on herättänyt lisää kysymyksiä henkisistä voimista maailmassamme.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_LONGDESC_GAMES_RECREATION">
+      <Text>Uudet rakennustaitosi auttavat varmasti luomaan paikkoja peleille ja viihteelle.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_LONGDESC_POLITICAL_PHILOSOPHY">
+      <Text>Yhteytesi muihin valtioihin on kiteyttänyt ajatuksiasi oman kansasi hallitsemisesta.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_LONGDESC_DRAMA_POETRY">
+      <Text>Kunnianhimon saavuttaminen ihmeen valmistumisesta on ladannut kansasi energialla. He kirjoittavat teoksia juhlistaakseen tätä suurta tapahtumaa.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_LONGDESC_MILITARY_TRAINING">
+      <Text>Kun leiri on nyt paikallaan, voimme virallistaa sotilaskoulutuksemme.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_LONGDESC_DEFENSIVE_TACTICS">
+      <Text>Kohdatessaan hyökkäyksen uhan, kansasi on valmis keksimään innovatiivisia puolustuskeinoja.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_LONGDESC_RECORDED_HISTORY">
+      <Text>Suunnitelmissa on säilyttää monia kirjakääröjä yliopistojenne kirjastoissa, ja kansanne alkaa tallentamaan valtakuntasi historiaa.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_LONGDESC_THEOLOGY">
+      <Text>Suuren profeettaasi perustaman uskonnon muodostuminen herättää syvällisempää pohdintaa jumalallisen luonteesta.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_LONGDESC_NAVAL_TRADITION">
+      <Text>Meren voittosi innoittaa kansasi pyrkimään kohti merivoiman suurvaltaa.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_LONGDESC_FEUDALISM">
+      <Text>Lordin ja vasallin järjestelmä muodostuu hallitsemaan koko valtakuntasi maatalousmaita.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_LONGDESC_CIVIL_SERVICE">
+      <Text>Suuri kaupunkikeskus tarvitsee pian byrokraattien joukon.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_LONGDESC_MERCENARIES">
+      <Text>Suuren seisovan armeijan kanssa saatat haluta harkita palkkasotilaiden lisäämistä, jos armeijasi tarvitsee laajentua entisestään.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_LONGDESC_MEDIEVAL_FAIRES">
+      <Text>Lisääntynyt kaupankäynti alueillasi houkuttelee pian kauppamessut.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_LONGDESC_GUILDS">
+      <Text>Kauppakortteleidesi menestys on lisännyt kauppakiltojen kasvua.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_LONGDESC_DIVINE_RIGHT">
+      <Text>Uskolliset kansalaiset uskovat vahvasti, että hallintosi on jumalallinen siunaus.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_LONGDESC_EXPLORATION">
+      <Text>Oppimasi oppitunnit karavellien tutkimuksesta ovat johtaneet uuteen tapaan hallita kansaasi.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_LONGDESC_HUMANISM">
+      <Text>Uuden, hankkimasi Suuren Taiteilijan antama inspiraatio herättää kansamme yksilön voiman arvostamiseen.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_LONGDESC_DIPLOMATIC_SERVICE">
+      <Text>Yhteistyösuhteen luomiseen tarvittava jalkatyö on kouluttanut ensimmäisen diplomatiajoukkosi.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_LONGDESC_REFORMED_CHURCH">
+      <Text>Uskontosi kasvu tuo mukanaan skisman vaaran. Korruptoituneiden kirkollisten käytäntöjen uudistaminen olisi parempi tapahtua pian!</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_LONGDESC_MERCANTILISM">
+      <Text>Uusi suuri kauppiasi jakaa ideoita siitä, kuinka voimme saada kilpailuedun taloudellisiin kilpailijoihimme nähden.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_LONGDESC_THE_ENLIGHTENMENT">
+      <Text>Ideat suurilta ihmisiltäsi ovat inspiroineet älyllistä keskustelua koko maassa.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_LONGDESC_COLONIALISM">
+      <Text>Uusi tietämyksesi taivaasta auttaa laivastoasi navigoimaan ja perustamaan maailmanlaajuisen valtakunnan.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_LONGDESC_CIVIL_ENGINEERING">
+      <Text>Rakennettuaan niin monia erityyppisiä alueita, insinöörisi ovat taitavia kaupunkirakentamisessa.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_LONGDESC_NATIONALISM">
+      <Text>Kansasi uskoo tämän sodan oikeudenmukaiseen luonteeseen. Se on muodostunut meille kansallisylpeyden asiaksi!</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_LONGDESC_OPERA_BALLET">
+      <Text>Uuden museon paljastaminen houkuttelee ihmisiä taiteiden pariin. Ehkä tanssi ja ooppera ovat seuraavaksi?</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_LONGDESC_NATURAL_HISTORY">
+      <Text>Museon ollessa nyt valmiina säilyttämään löytöjäsi, on aika nähdä, mitä voit löytää luonnollisesta maailmasta.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_LONGDESC_URBANIZATION">
+      <Text>Suuri kaupunkisi käy liian ahtaaksi. On aika alkaa suunnitella lähiöitä.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_LONGDESC_SCORCHED_EARTH">
+      <Text>Nykyaikainen sodankäynti on selvästi raakaa puuhaa. Sotilasoppiisi alkaa heijastua joitakin näistä täydellisen sodan periaatteista.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_LONGDESC_CONSERVATION">
+      <Text>Asukkaat upeassa uudessa naapurustossasi vaativat suunnitelmaa, jolla säilytetään kaikki maailman luonnon aarteet.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_LONGDESC_MASS_MEDIA">
+      <Text>Radion ilmestyminen merkitsee uuden viestinnän aikakauden alkua.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_LONGDESC_MOBILIZATION">
+      <Text>Sotilaallinen organisaatiosi on parempi. Nyt on aika viedä voimasi maailmannäyttämölle.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_LONGDESC_CAPITALISM">
+      <Text>Pörssien noustessa useissa kaupungeissa investointipääomaa on runsaasti saatavilla ja markkinatalous on valmis syntymään.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_LONGDESC_NUCLEAR_PROGRAM">
+      <Text>Omistautuneen tutkimuslaboratorion ollessa paikallaan, voit aloittaa aloitteen tiedemiesten rekrytoimiseksi ydinenergiatutkimusohjelmaan.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_LONGDESC_SUFFRAGE">
+      <Text>Imperiumisi naiset ovat vaatineet kunnollista sanitaatiota. Voitettuaan sen taistelun, he tarvitsevat nyt oikeuden äänestää.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_LONGDESC_TOTALITARIANISM">
+      <Text>Kurinalaisuus, jonka sotilasakatemianne ovat opettaneet, on nyt toinen luonto kansalaisillenne.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_LONGDESC_CLASS_STRUGGLE">
+      <Text>Tehtaan työntekijät vaativat parempia työoloja. On aika maailman työläisten yhdistyä!</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_LONGDESC_COLD_WAR">
+      <Text>Ydinaseiden tulo varmasti muuttaa aseellisten konfliktien luonnetta ympäri maailman.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_LONGDESC_PROFESSIONAL_SPORTS">
+      <Text>Kahdella kaupungillasi, joissa on viihdekeskuksia, on halu kilpailla uudessa ammattilaisten urheiluliigassa.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_LONGDESC_CULTURAL_HERITAGE">
+      <Text>Täydellisesti kuratoidulla museollaan kansasi vahva kulttuuriperintö on esillä kaikkien nähtävillä.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_LONGDESC_RAPID_DEPLOYMENT">
+      <Text>Ilmavoimien tukikohdat kattavat nyt koko maapallon, ja armeijamme on valmiina sijoitettavaksi mihin tahansa maailmassa hetkessä.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_LONGDESC_SPACE_RACE">
+      <Text>Paljastamalla uuden avaruussatamasi olet innostanut kansaasi laajentumaan avaruuteen.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_LONGDESC_GLOBALIZATION">
+      <Text>Niin monien lentokenttien ansiosta maailmasta on todella tulossa pienempi paikka.</Text>
+    </Row>
+    <Row Tag="LOC_BOOST_TRIGGER_LONGDESC_SOCIAL_MEDIA">
+      <Text>Kehittyneet viestintäteknologiasi mahdollistavat ihmisten kokoontumisen verkossa.</Text>
+    </Row>
+    <!-- Governments -->
+    <Row Tag="LOC_GOVERNMENT_OF">
+      <Text>Hallitus {1_civ}</Text>
+    </Row>
+    <Row Tag="LOC_CHANGE_GOVERNMENT">
+      <Text>Vaihda Hallitus</Text>
+    </Row>
+    <Row Tag="LOC_MY_GOVERNMENT">
+      <Text>Hallitukseni</Text>
+    </Row>
+    <Row Tag="LOC_policIES">
+      <Text>politiikat</Text>
+    </Row>
+    <Row Tag="LOC_GOVERNMENTS">
+      <Text>Hallitukset</Text>
+    </Row>
+    <Row Tag="LOC_CULTURE_PER_TURN">
+      <Text>Kulttuuria Vuorossa: +{1_Culture}</Text>
+    </Row>
+    <Row Tag="LOC_MILITARY">
+      <Text>Sotilaallinen</Text>
+    </Row>
+    <Row Tag="LOC_ECONOMIC">
+      <Text>Taloudellinen</Text>
+    </Row>
+    <Row Tag="LOC_DIPLOMATIC">
+      <Text>Diplomaattinen</Text>
+    </Row>
+    <Row Tag="LOC_WILDCARD">
+      <Text>Jokeri</Text>
+    </Row>
+    <Row Tag="LOC_EMPTY_POLICY_SLOT">
+      <Text>Tyhjä {1_policyType} -politiikkapaikka</Text>
+    </Row>
+    <Row Tag="LOC_NO_AVAIL_policIES">
+      <Text>Ei käytettävissä olevia politiikkoja</Text>
+    </Row>
+    <Row Tag="LOC_VIEW_LOCKED_policIES">
+      <Text>Näytä lukitut politiikat</Text>
+    </Row>
+    <!-- Government Effects-->
+    <Row Tag="LOC_GOVT_INHERENT_BONUS_CHIEFDOM">
+      <Text>Ei bonusta.</Text>
+    </Row>
+    <Row Tag="LOC_GOVT_INHERENT_BONUS_AUTOCRACY">
+      <Text>Pääkaupunki saa +1 lisäyksen kaikkiin tuotoksiin.</Text>
+    </Row>
+    <Row Tag="LOC_GOVT_INHERENT_BONUS_OLIGARCHY">
+      <Text>Kaikki maataisteluyksiköt saavat +4 [ICON_Strength] taisteluvoimaa.</Text>
+    </Row>
+    <Row Tag="LOC_GOVT_INHERENT_BONUS_CLASSREP">
+      <Text>Kaikki kaupungit, joissa on alue, saavat +1 [ICON_Amenities] mukavuutta.</Text>
+    </Row>
+    <Row Tag="LOC_GOVT_INHERENT_BONUS_MONARCHY">
+      <Text>+50% [ICON_Production] tuotantoa puolustusrakennuksia kohti. +1 [ICON_Housing] asumista jokaista muurin tasoa kohden.</Text>
+    </Row>
+    <Row Tag="LOC_GOVT_INHERENT_BONUS_THEOCRACY">
+      <Text>Voi ostaa maataisteluyksiköitä uskolla. Kaikilla yksiköillä on +5 [ICON_Religion] uskonnollista voimaa teologisessa taistelussa.</Text>
+    </Row>
+    <Row Tag="LOC_GOVT_INHERENT_BONUS_MERCHREP">
+      <Text>+2 [ICON_TradeRoute] Kauppareittiä.</Text>
+    </Row>
+    <Row Tag="LOC_GOVT_INHERENT_BONUS_FASCISM">
+      <Text>Kaikki taisteluyksiköt saavat +5 [ICON_Strength] taisteluvoimaa.</Text>
+    </Row>
+    <Row Tag="LOC_GOVT_INHERENT_BONUS_COMMUNISM">
+      <Text>Maa-yksiköt saavat +4 [ICON_Strength] puolustusvoimaa.</Text>
+    </Row>
+    <Row Tag="LOC_GOVT_INHERENT_BONUS_DEMOCRACY">
+      <Text>Suurten Ihmisten suosiminen maksaa 50% vähemmän kultaa.</Text>
+    </Row>
+    <Row Tag="LOC_GOVT_ACCUMULATED_BONUS_BRIEF_CHIEFDOM">
+      <Text>Ei bonusta.</Text>
+    </Row>
+    <Row Tag="LOC_GOVT_ACCUMULATED_BONUS_BRIEF_AUTOCRACY">
+      <Text>Lisäetu ihmeiden tuotannossa.</Text>
+    </Row>
+    <Row Tag="LOC_GOVT_ACCUMULATED_BONUS_BRIEF_OLIGARCHY">
+      <Text>Kokemus taisteluyksiköille.</Text>
+    </Row>
+    <Row Tag="LOC_GOVT_ACCUMULATED_BONUS_BRIEF_CLASSREP">
+      <Text>Bonusta suurille ihmisille pisteistä.</Text>
+    </Row>
+    <Row Tag="LOC_GOVT_ACCUMULATED_BONUS_BRIEF_MONARCHY">
+      <Text>Lisävaikutusvaltapisteitä.</Text>
+    </Row>
+    <Row Tag="LOC_GOVT_ACCUMULATED_BONUS_BRIEF_THEOCRACY">
+      <Text>Alennus uskonnon ostoksista.</Text>
+    </Row>
+    <Row Tag="LOC_GOVT_ACCUMULATED_BONUS_BRIEF_MERCHREP">
+      <Text>Alennus kultaostoksista.</Text>
+    </Row>
+    <Row Tag="LOC_GOVT_ACCUMULATED_BONUS_BRIEF_FASCISM">
+      <Text>Lisäys yksikkötuotannossa.</Text>
+    </Row>
+    <Row Tag="LOC_GOVT_ACCUMULATED_BONUS_BRIEF_COMMUNISM">
+      <Text>Bonusta kaikkeen tuotantoon.</Text>
+    </Row>
+    <Row Tag="LOC_GOVT_ACCUMULATED_BONUS_BRIEF_DEMOCRACY">
+      <Text>Lisäetu tuotoksista aluehankkeista.</Text>
+    </Row>
+    <Row Tag="LOC_GOVT_ACCUMULATED_BONUS_CHIEFDOM">
+      <Text>Ei bonusta.</Text>
+    </Row>
+    <Row Tag="LOC_GOVT_ACCUMULATED_BONUS_AUTOCRACY">
+      <Text>Bonus ihmeen [ICON_Production] tuotantoon (10%, plus 1% jokaista 20 vuoroa kohden Standard nopeudella).</Text>
+    </Row>
+    <Row Tag="LOC_GOVT_ACCUMULATED_BONUS_OLIGARCHY">
+      <Text>Lisää taistelukokemusta yksiköille (20%, plus 1% jokaista 5 vuoroa kohden standardinopeudella).</Text>
+    </Row>
+    <Row Tag="LOC_GOVT_ACCUMULATED_BONUS_CLASSREP">
+      <Text>Bonus [ICON_GreatPerson] suurten henkilöiden pisteet (15%, plus 1% jokaista 15 vuoroa kohden standardinopeudella).</Text>
+    </Row>
+    <Row Tag="LOC_GOVT_ACCUMULATED_BONUS_MONARCHY">
+      <Text>Lisävaikutuspisteitä kohti [ICON_Envoy] Lähettiläitä (20%, plus 1% jokaista 10 vuoroa kohti vakionopeudella).</Text>
+    </Row>
+    <Row Tag="LOC_GOVT_ACCUMULATED_BONUS_THEOCRACY">
+      <Text>Alennus [ICON_Faith] uskonnon hankinnoista (15%, plus 1% jokaista 15 vuoroa kohden Standard-nopeudella).</Text>
+    </Row>
+    <Row Tag="LOC_GOVT_ACCUMULATED_BONUS_MERCHREP">
+      <Text>Alennus [ICON_Gold] kultahankinnoista (15%, plus 1% jokaista 15 vuoroa kohden standardinopeudella).</Text>
+    </Row>
+    <Row Tag="LOC_GOVT_ACCUMULATED_BONUS_FASCISM">
+      <Text>Bonus yksikön [ICON_Production] tuotantoon (20%, lisäksi 1% jokaista 10 vuoroa kohden Standardinopeudella).</Text>
+    </Row>
+    <Row Tag="LOC_GOVT_ACCUMULATED_BONUS_COMMUNISM">
+      <Text>Bonus kaikille [ICON_Production] Tuotannolle (10%, plus 1% jokaista 20 vuoroa kohden Standardinopeudella).</Text>
+    </Row>
+    <Row Tag="LOC_GOVT_ACCUMULATED_BONUS_DEMOCRACY">
+      <Text>Lisäetuja aluehankkeista (30%, plus 1% jokaista 10 vuoroa kohden vakionopeudella).</Text>
+    </Row>
+    <Row Tag="LOC_GOVT_POLICIES_NO_REMAINING_PLACED">
+      <Text>Tälle hallitukselle ei voi asettaa enempää {1_policyName}.</Text>
+    </Row>
+    <Row Tag="LOC_GOVT_POLICIES_NO_TOTAL_PLACED">
+      <Text>Tätä hallitusta käyttäessä ei voida asettaa {1_policyName}.</Text>
+    </Row>
+    <Row Tag="LOC_GOVT_POLICIES_REMAINING_PLACED">
+      <Text>{1_Num: number #} lisää {1_Num : plural 1?politiikkaa; other?politiikkoja;} voidaan sijoittaa {2_policyName} alueelle.</Text>
+    </Row>
+    <Row Tag="LOC_GOVT_POLICIES_TOTAL_PLACED">
+      <Text>{1_Num: number #} {1_Num : plural 1?politiikka; other?politiikat;} voidaan asettaa {2_policyName} alueella.</Text>
+    </Row>
+    <Row Tag="LOC_GOVT_INFLUENCE_POINTS_TOWARDS_ENVOYS">
+      <Text>Saat {1_InfluencePointRate} vaikutusvalta{1_InfluencePointRate : plural 1?piste; other?pistettä;} jokaista [ICON_Turn] vuoroa kohden. Kun saavutat {2_InfluencePointThreshold} {2_InfluencePointThreshold : plural 1?piste; other?pisteet;}, saat {3_EnvoysPerThreshold} [ICON_Envoy] {3_EnvoysPerThreshold : plural 1?lähettiläs; other?lähettilästä;}.</Text>
+    </Row>
+    <!-- Policy Descriptions-->
+    <Row Tag="LOC_POLICY_PLACEHOLDER_DESC">
+      <Text>Paikkamerkki.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_AESTHETICS_DESCRIPTION">
+      <Text>+100% Teatteriaukion alueen vierekkäisyysbonukset.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_AGOGE_DESCRIPTION">
+      <Text>+50% [ICON_Production] tuotantoa antiikin ja klassisen aikakauden lähitaistelu-, vasta-kavaleria- ja kaukotaistelu-yksiköitä kohti.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_ARSENAL_OF_DEMOCRACY_DESCRIPTION">
+      <Text>Sinun [ICON_TradeRoute] kauppareitit liittolaisen kaupunkiin tuovat molemmille kaupungeille +2 [ICON_Food] ruokaa ja +2 [ICON_Production] tuotantoa.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_BASTIONS_DESCRIPTION">
+      <Text>+6 kaupungin [ICON_Strength] puolustusvoiman vahvuus. +5 kaupungin [ICON_Ranged] kantaman vahvuus.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_CARAVANSARIES_DESCRIPTION">
+      <Text>+2 [ICON_Gold] kultaa kaikista [ICON_TradeRoute] kauppareiteistä.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_CHARISMATIC_LEADER_DESCRIPTION">
+      <Text>+2 Vaikutuspistettä per vuoro kaupunkivaltion [ICON_Envoy] Lähettilään ansaitsemiseen.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_CHIVALRY_DESCRIPTION">
+      <Text>+50% [ICON_Production] tuotantoa teollisen aikakauden ja sitä aikaisempien raskaiden ja kevyiden ratsuväkiyksiköiden valmistamiseen.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_COLLECTIVE_ACTIVISM_DESCRIPTION">
+      <Text>+5% [ICON_Culture] Kulttuuria jokaisesta kaupunkivaltiosta, jonka suzerain olet.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_COLLECTIVIZATION_DESCRIPTION">
+      <Text>+4 [ICON_Food] Ruokaa kotimaan [ICON_TradeRoute] kauppareiteiltä.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_COLONIAL_OFFICES_DESCRIPTION">
+      <Text>+15% nopeampi kasvu kaupungeille, jotka eivät ole alkuperäisellä [ICON_Capital] Pääkaupungin mantereella.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_COLONIAL_TAXES_DESCRIPTION">
+      <Text>+25% [ICON_Gold] Kultaa kaupungeissa, jotka eivät ole alkuperäisen [ICON_Capital] Pääkaupungin mantereella.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_COLONIZATION_DESCRIPTION">
+      <Text>+50% [ICON_Production] tuotantoa kohti Siirtokuntalaisia.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_CONSCRIPTION_DESCRIPTION">
+      <Text>Yksikön ylläpidon kustannukset vähenevät 1 [ICON_Gold] kultaa vuoron per yksikkö.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_CONTAINMENT_DESCRIPTION">
+      <Text>Jokainen [ICON_Envoy] Lähettiläs, jonka lähetät kaupunkivaltioon, lasketaan kahdeksi, jos sen suzeraanilla on erilainen hallitusmuoto kuin sinulla.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_CORVEE_DESCRIPTION">
+      <Text>+15% [ICON_Production] tuotantoa kohti muinaisia ja klassisia ihmeitä.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_CRAFTSMEN_DESCRIPTION">
+      <Text>100% teollisuusalueen viereisyysbonukset.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_CRYPTOGRAPHY_DESCRIPTION">
+      <Text>Vihollisen vakoojatason alennus 2 yksikköä omilla mailla. Oma vakoojatasosi nousee 1 yksiköllä hyökkäystoimintoihin.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_DEFENSE_OF_MOTHERLAND_DESCRIPTION">
+      <Text>Ei sodan uupumusta taisteluista omalla alueellasi.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_DIPLOMATIC_LEAGUE_DESCRIPTION">
+      <Text>Ensimmäinen [ICON_Envoy] lähettiläs, jonka lähetät jokaiseen kaupunkivaltioon, lasketaan kahdeksi [ICON_Envoy] lähettilääksi.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_DISCIPLINE_DESCRIPTION">
+      <Text>+5 [ICON_Strength] Yksikön taisteluvoima, kun taistellaan barbaareja vastaan.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_ECOMMERCE_DESCRIPTION">
+      <Text>+5 [ICON_Production] Tuotantoa ja +10 [ICON_Gold] Kultaa kansainvälisistä [ICON_TradeRoute] Kauppareiteistä.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_ECONOMIC_UNION_DESCRIPTION">
+      <Text>+100% Kaupallisen keskuksen ja satama-alueen vierekkäisyysbonukset.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_EXPROPRIATION_DESCRIPTION">
+      <Text>+50% [ICON_Production] Tuotanto kohti Siirtolaisten. Tonttien ostohinta alennettu 20%.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_FEUDAL_CONTRACT_DESCRIPTION">
+      <Text>+50% [ICON_Production] tuotantoa kohti muinais-, klassisen-, keskiajan- ja renessanssiajan lähitaistelu-, vasta-ratsuväki- ja kaukotaistelu-yksiköitä.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_FINEST_HOUR_DESCRIPTION">
+      <Text>+50% [ICON_Production] tuotantoa kohti moderneja ja atomisia ilmayksiköitä.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_FIVE_YEAR_PLAN_DESCRIPTION">
+      <Text>+100% kampuksen ja teollisuusalueen läheisyysbonukset.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_FREE_MARKET_DESCRIPTION">
+      <Text>+100% [ICON_Gold] kultatuotto kaupallisista keskustan alueen rakennuksista.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_FRESCOES_DESCRIPTION">
+      <Text>+2 [ICON_GreatArtist] suurta taiteilijapistettä per vuoro.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_GOD_KING_DESCRIPTION">
+      <Text>+1 [ICON_Faith] Uskoa ja +1 [ICON_Gold] Kultaa [ICON_Capital] Pääkaupungissa.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_GOTHIC_ARCHITECTURE_DESCRIPTION">
+      <Text>+15% [ICON_Production] tuotantoa Renessanssin, Keski-Ajan, Klassisen ajan ja Antiikin ihmeisiin.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_GRANDE_ARMEE_DESCRIPTION">
+      <Text>+50% [ICON_Production] tuotanto teollisen aikakauden ja sitä aikaisempien lähitaistelu-, anti-ratsuväki- ja kaukotaistelu-yksiköiden valmistumisen nopeuteen.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_GRAND_OPERA_DESCRIPTION">
+      <Text>+100% [ICON_Culture] kulttuurituotto teatterineliöalueen rakennuksista.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_GUNBOAT_DIPLOMACY_DESCRIPTION">
+      <Text>Avaa rajat kaikkien kaupunkivaltioiden kanssa ja saa +4 vaikutuspistettä vuorossa ansaitaksesi [ICON_Envoy] Lähettiläitä.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_HERITAGE_TOURISM_DESCRIPTION">
+      <Text>+100% [ICON_Tourism] Matkailu [ICON_GreatWork_Landscape] Suurista taideteoksista ja [ICON_GreatWork_Artifact] Artefakteista.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_ILKUM_DESCRIPTION">
+      <Text>+30% [ICON_Production] tuotantoa kohti Rakentajia.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_INSPIRATION_DESCRIPTION">
+      <Text>+2 [ICON_GreatScientist] suurta tiedemiespistettä per vuoro.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_INSULAE_DESCRIPTION">
+      <Text>+1 [ICON_Housing] asumista kaikissa kaupungeissa, joissa on vähintään 2 erikoisaluetta.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_INTEGRATED_SPACE_CELL_DESCRIPTION">
+      <Text>+15% [ICON_Production] tuotantoa avaruuskilpailuprojekteihin, jos kaupungissa on joko sotilasakatemia tai satama.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_INTERNATIONAL_SPACE_AGENCY_DESCRIPTION">
+      <Text>+5% [ICON_Science] tiedettä jokaisesta kaupunkivaltiosta, jonka suzerain olet.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_INTERNATIONAL_WATERS_DESCRIPTION">
+      <Text>+100% [ICON_Production] tuotanto kaikkia meriyksiköitä kohtaan, lentotukialuksia lukuun ottamatta.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_INVENTION_DESCRIPTION">
+      <Text>+2 [ICON_GreatEngineer] Insinööripistettä suurta insinööriä kohti per vuoro.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_LAISSEZ_FAIRE_DESCRIPTION">
+      <Text>+4 [ICON_GreatMerchant] suurkauppiaan pistettä per vuoro.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_LAND_SURVEYORS_DESCRIPTION">
+      <Text>Vähentää ruudun ostamisen kustannuksia 20%.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_LEVEE_EN_MASSE_DESCRIPTION">
+      <Text>Yksikön ylläpitokustannukset vähenevät 2 [ICON_Gold] kultaa vuorossa, per yksikkö.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_LIBERALISM_DESCRIPTION">
+      <Text>+1 [ICON_Amenities] Lisämukavuus kaikille kaupungeille, joissa on vähintään 2 erikoisaluetta.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_LIGHTNING_WARFARE_DESCRIPTION">
+      <Text>+50% [ICON_Production] tuotanto kaikille raskaille ja kevyille ratsuväkiyksiköille.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_LIMES_DESCRIPTION">
+      <Text>+100% [ICON_Production] tuotantoa puolustusrakennuksiin.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_LITERARY_TRADITION_DESCRIPTION">
+      <Text>+2 [ICON_GreatWriter] suurkirjailijapisteitä vuorossa.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_LOGISTICS_DESCRIPTION">
+      <Text>+1 Liikkuminen, jos aloitat vuoron ystävällisessä alueella.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_MACHIAVELLIANISM_DESCRIPTION">
+      <Text>+50% [ICON_Production] tuotantoa vakoojien valmistamiseen. Vakoojaoperaatiot vievät 25% vähemmän aikaa.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_MANEUVER_DESCRIPTION">
+      <Text>+50% [ICON_Production] tuotantoa antiikin ja klassisen ajan raskaiden ja kevyiden ratsuväkiyksiköiden valmistukseen.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_MARITIME_INDUSTRIES_DESCRIPTION">
+      <Text>+100% [ICON_Production] tuotantoa kohti muinaisajan ja klassisen aikakauden meriyksiköitä.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_MARKET_ECONOMY_DESCRIPTION">
+      <Text>Kansainväliset [ICON_TradeRoute] kauppareittisi tuottavat +1 [ICON_Gold] kultaa jokaista luksus- ja strategista resurssia kohden määränpäässä, sekä +2 [ICON_Culture] kulttuuria ja +2 [ICON_Science] tiedettä.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_MARTIAL_LAW_DESCRIPTION">
+      <Text>Kerry 25% vähemmän sotaväsymystä kuin tavallisesti.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_MEDINA_QUARTER_DESCRIPTION">
+      <Text>+2 [ICON_Housing] asumista kaikissa kaupungeissa, joissa on vähintään 3 erikoisaluetta.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_MERCHANT_CONFEDERATION_DESCRIPTION">
+      <Text>+1 [ICON_Gold] kultaa jokaisesta [ICON_Envoy] lähettiläästäsi kaupunkivaltioissa.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_MERITOCRACY_DESCRIPTION">
+      <Text>Jokainen kaupunki saa +1 [ICON_Culture] kulttuuria jokaisesta erikoisaluetta, jonka se rakentaa.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_MILITARY_FIRST_DESCRIPTION">
+      <Text>+50% [ICON_Production] tuotanto kaikille jalkaväki-, vasta-ratsuväki- ja kaukotaistelu-yksiköille.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_MILITARY_ORGANIZATION_DESCRIPTION">
+      <Text>+4 [ICON_GreatGeneral] suuren kenraalin pistettä per vuoro.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_MILITARY_RESEARCH_DESCRIPTION">
+      <Text>Sotilasakatemiat ja satamat tuottavat +1 [ICON_Science] tiedettä.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_NATIONAL_IDENTITY_DESCRIPTION">
+      <Text>Yksiköillä on 50% pienempi [ICON_Strength] taisteluvoiman alennus loukkaantumisen vuoksi.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_NATIVE_CONQUEST_DESCRIPTION">
+      <Text>Taisteluvoitot aikaisempien aikakausien yksiköitä vastaan tuottavat [ICON_Gold] kultaa, joka on yhtä suuri kuin 50% voitetun yksikön [ICON_Strength] taisteluvoimasta. (normaalilla nopeudella)</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_NATURAL_PHILOSOPHY_DESCRIPTION">
+      <Text>+100% kampuksen alueen vierekkäisyysbonukset.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_NAVAL_INFRASTRUCTURE_DESCRIPTION">
+      <Text>+100% satamavyöhykkeen vierekkäisyysetujen bonukset.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_NAVIGATION_DESCRIPTION">
+      <Text>+2 [ICON_GreatAdmiral] suuren amiraalin pistettä per vuoro.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_NEW_DEAL_DESCRIPTION">
+      <Text>+4 [ICON_Housing] asumista, +2 [ICON_Amenities] mukavuutta, -8 [ICON_Gold] kultaa kaikille kaupungeille, joissa on vähintään 3 erikoisaluetta.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_NOBEL_PRIZE_DESCRIPTION">
+      <Text>+4 [ICON_GreatScientist] suurta tiedemiespistettä vuorossa.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_NUCLEAR_ESPIONAGE_DESCRIPTION">
+      <Text>Vakoojat, jotka varastavat teknologiaetua jäämättä kiinni, saavat ylimääräisen edun.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_ONLINE_COMMUNITIES_DESCRIPTION">
+      <Text>+50% [ICON_Tourism] matkailutuotto sivistyksille, joiden kanssa sinulla on [ICON_TradeRoute] kauppareitti.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_PATRIOTIC_WAR_DESCRIPTION">
+      <Text>+100% [ICON_Production] tuotantoa modernin, atomi- ja informaatioaikakauden tukiyksiköille.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_POLICE_STATE_DESCRIPTION">
+      <Text>Vihollisvakoilijoiden taso alenee 2 yksikköä omilla maillasi. Kuitenkin kaikki kaupungit kärsivät -1 [ICON_Amenities] mukavuudesta.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_PRESS_GANGS_DESCRIPTION">
+      <Text>100% [ICON_Production] tuotantoa teollisuuskauden ja sitä aikaisempien meriyksiköiden valmistukseen.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_PROFESSIONAL_ARMY_DESCRIPTION">
+      <Text>50% alennus kaikista yksikköpäivityksistä.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_PROPAGANDA_DESCRIPTION">
+      <Text>Kerry 25% vähemmän sotaväsymystä kuin yleensä.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_PUBLIC_TRANSPORT_DESCRIPTION">
+      <Text>Saat 50 [ICON_Gold] kultaa per laatan vetovoima, kun korvaat tilan farmilla asuinalueen korttelissa.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_PUBLIC_WORKS_DESCRIPTION">
+      <Text>+30% [ICON_Production] tuotantoa rakentajia kohti, ja uudet rakentajat saavat 2 ylimääräistä rakennustoimintoa.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_RAJ_DESCRIPTION">
+      <Text>+2 [ICON_Science] tiedettä, [ICON_Culture] kulttuuria, [ICON_Faith] uskoa ja [ICON_Gold] kultaa jokaisesta kaupunkivaltiosta, jonka suosikkina olet.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_RAID_DESCRIPTION">
+      <Text>Saaliit, jotka saadaan ryöstämällä, kaksinkertaistuvat parannuksia ryöstettäessä.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_RATIONALISM_DESCRIPTION">
+      <Text>+100% [ICON_Science] tiedettä Kampus-alueen rakennuksista.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_RELIGIOUS_ORDERS_DESCRIPTION">
+      <Text>Kaikki uskonnolliset yksiköt +5 [ICON_Religion] Uskonnollinen voima teologisessa taistelussa.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_RESOURCE_MANAGEMENT_DESCRIPTION">
+      <Text>1 kappale strategista resurssia mahdollistaa sen vaativien yksiköiden tuottamisen ja ostamisen missä tahansa kaupungissa.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_RETAINERS_DESCRIPTION">
+      <Text>+1 [ICON_Amenities] Viihtyisyys kaupungeille, joissa on varuskunnassa oleva yksikkö.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_REVELATION_DESCRIPTION">
+      <Text>+2 [ICON_GreatProphet] suurprofeetta pistettä per vuoro.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_SACK_DESCRIPTION">
+      <Text>Saalistetuista resursseista saatavat hyödyt ovat kaksinkertaiset alueita ryöstettäessä.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_SATELLITE_BROADCASTS_DESCRIPTION">
+      <Text>+200% [ICON_Tourism] Matkailu [ICON_GreatWork_Music] suurista musiikkiteoksista.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_SCRIPTURE_DESCRIPTION">
+      <Text>+100% Pyhäkön vierekkäisyysbonukset.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_SERFDOM_DESCRIPTION">
+      <Text>Uudet Rakentajat saavat 2 ylimääräistä rakennustoimintoa.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_SIMULTANEUM_DESCRIPTION">
+      <Text>Kaksinkertaistaa [ICON_Faith] uskon tuoton pyhäkön alueen rakennuksista.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_SKYSCRAPERS_DESCRIPTION">
+      <Text>+15% [ICON_Production] tuotantoa kaikkia ihmeitä kohti.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_SPORTS_MEDIA_DESCRIPTION">
+      <Text>+100% teatteriaukion alueen vierekkäisyysbonukset, ja stadionit tuottavat +1 [ICON_Amenities] mukavuutta.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_STRATEGIC_AIR_FORCE_DESCRIPTION">
+      <Text>+50% [ICON_Production] tuotanto kaikkiin ilma-aluksiin ja lentotukialuksiin.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_STRATEGOS_DESCRIPTION">
+      <Text>+2 [ICON_GreatGeneral] suurkenraalin pistettä per vuoro.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_SURVEY_DESCRIPTION">
+      <Text>Kaksinkertainen kokemus tiedusteluyksiköille.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_SYMPHONIES_DESCRIPTION">
+      <Text>+4 [ICON_GreatMusician] suurta muusikkoa per vuoro.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_THIRD_ALTERNATIVE_DESCRIPTION">
+      <Text>+4 [ICON_Gold] kultaa jokaisesta tutkimuslaboratoriosta, sotilasakatemiasta ja voimalaitoksesta.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_TOTAL_WAR_DESCRIPTION">
+      <Text>Saaliit, jotka saadaan ryöstämällä, kaksinkertaistuvat.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_TOWN_CHARTERS_DESCRIPTION">
+      <Text>+100% Kaupallisen keskuksen alueen viereisyysbonukset.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_TRADE_CONFEDERATION_DESCRIPTION">
+      <Text>+1 [ICON_Culture] Kulttuuri ja +1 [ICON_Science] Tiede kansainvälisistä [ICON_TradeRoute] kauppareiteistä.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_TRAVELING_MERCHANTS_DESCRIPTION">
+      <Text>+2 [ICON_GreatMerchant] suurkauppiaan pistettä per vuoro.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_TRIANGULAR_TRADE_DESCRIPTION">
+      <Text>+4 [ICON_Gold] kultaa ja +1 [ICON_Faith] uskoa kaikista [ICON_TradeRoute] kauppareiteistä.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_URBAN_PLANNING_DESCRIPTION">
+      <Text>+1 [ICON_Production] Tuotanto kaikissa kaupungeissa.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_VETERANCY_DESCRIPTION">
+      <Text>+30% [ICON_Production] tuotantoa leiri-alueisiin ja niiden rakennuksiin.</Text>
+    </Row>
+    <Row Tag="LOC_POLICY_WARS_OF_RELIGION_DESCRIPTION">
+      <Text>+4 [ICON_Strength] Taisteluvoimaa, kun ei-uskonnollinen yksikkö taistelee sivilisaatiota vastaan, joka seuraa toista uskontoa.</Text>
+    </Row>
+    <!-- Preview Text -->
+    <Row Tag="LOC_GOVT_OLIGARCHY_COMBAT_BONUS_DESCRIPTION">
+      <Text>+4 Oligarkia-bonus</Text>
+    </Row>
+    <!-- Temporary UI -->
+    <Row Tag="LOC_CIVIC_STARTED">
+      <Text>Edistystä saavutettu sivistysalueella: {1_CivicName}</Text>
+    </Row>
+    <Row Tag="LOC_CIVIC_COMPLETE">
+      <Text>Siviiliosaaminen valmis: {1_CivicName}</Text>
+    </Row>
+  </BaseGameText>
+</GameData>
